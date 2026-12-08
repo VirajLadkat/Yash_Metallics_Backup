@@ -1,0 +1,11 @@
+@EndUserText.label: 'Capacity Planning Service Definition'
+define service ZSD_CAPACITYPLANNING {
+  expose ZR_DTCAPACITYPLAN;
+  expose ZR_DTCAPACITYWD;
+  expose ZI_SALESPLANH;
+  expose ZI_SALESPLANI;
+  expose ZR_CBO1;
+  expose ZR_CBO2;
+  expose I_ProductPlantBasic;
+  expose ZI_BOMExplode;
+}

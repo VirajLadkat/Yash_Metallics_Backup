@@ -1,0 +1,53 @@
+managed implementation in class ZBP_R_REMARK_TECH unique;
+strict ( 2 );
+with draft;
+extensible;
+define behavior for ZR_REMARK_TECH alias ZrRemarkTech
+persistent table ZDT_REMARK_TECH
+extensible
+draft table ZDTREMARK_TECH_D
+etag master Lastchangedat
+lock master total etag Lastchangedat
+authorization master( global )
+{
+  field ( mandatory : create )
+   ReservationDocument,
+   ReservationItem;
+
+  field ( readonly )
+   Createdat,
+   Createdby,
+   Lastchangedby,
+   Lastchangedat;
+
+  field ( readonly : update )
+   ReservationDocument,
+   ReservationItem;
+
+
+  create;
+  update;
+  delete;
+
+  draft action Activate optimized;
+  draft action Discard;
+  draft action Edit;
+  draft action Resume;
+  draft determine action Prepare;
+
+  mapping for ZDT_REMARK_TECH corresponding extensible
+  {
+    ReservationDocument = RESERVATION_DOCUMENT;
+    ReservationItem = RESERVATION_ITEM;
+    Dept = DEPT;
+    Machine = MACHINE;
+    Remark = REMARK;
+    TechnicalSpecification = TECHNICAL_SPECIFICATION;
+    consumption  = CONSUMPTION;
+    Createdat = CREATEDAT;
+    Createdby = CREATEDBY;
+    Lastchangedby = LASTCHANGEDBY;
+    Lastchangedat = LASTCHANGEDAT;
+  }
+
+}

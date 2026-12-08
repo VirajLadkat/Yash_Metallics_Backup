@@ -1,0 +1,12 @@
+@EndUserText: {
+  label: 'Service Definition for ZC_POWERCON_P'
+}
+@ObjectModel: {
+  leadingEntity: {
+    name: 'ZC_POWERCON_P'
+  }
+}
+define service ZUI_POWERCON_P_O4
+  provider contracts odata_v4_ui {
+  expose ZC_POWERCON_P;
+}

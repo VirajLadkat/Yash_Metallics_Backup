@@ -1,0 +1,6 @@
+@EndUserText.label: 'ZC_GRNOPRTITM'
+@MappingRole: true
+define role ZC_GRNOPRTITM {
+  grant select on ZC_GRNOPRTITM
+  where INHERITING CONDITIONS FROM ENTITY ZR_GRNOPRTITM REPLACING { ROOT WITH _BaseEntity };
+}

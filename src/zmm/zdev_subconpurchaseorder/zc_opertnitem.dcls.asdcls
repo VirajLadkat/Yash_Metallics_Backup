@@ -1,0 +1,6 @@
+@EndUserText.label: 'ZC_OPERTNITEM'
+@MappingRole: true
+define role ZC_OPERTNITEM {
+  grant select on ZC_OPERTNITEM
+  where INHERITING CONDITIONS FROM ENTITY ZR_OPERTNITEM REPLACING { ROOT WITH _BaseEntity };
+}

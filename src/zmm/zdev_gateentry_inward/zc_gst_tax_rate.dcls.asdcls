@@ -1,0 +1,6 @@
+@EndUserText.label: 'ZC_GST_TAX_RATE'
+@MappingRole: true
+define role ZC_GST_TAX_RATE {
+  grant select on ZC_GST_TAX_RATE
+  where INHERITING CONDITIONS FROM ENTITY ZR_GST_TAX_RATE REPLACING { ROOT WITH _BaseEntity };
+}

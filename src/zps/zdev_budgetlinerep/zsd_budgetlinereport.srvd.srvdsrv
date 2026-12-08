@@ -1,0 +1,9 @@
+@EndUserText.label: 'Budget Line Report Service Definition'
+define service ZSD_BudgetLineReport {
+  expose ZI_BudgetRep_EntProj;
+  expose ZI_BudgetRep_PO;
+  expose ZI_BudgetRep_Material;
+  expose ZI_BudgetRep_Supplier;
+  expose ZI_BudgetRep_Asset;
+  expose ZI_BudgetRep_ActualPlan;
+}

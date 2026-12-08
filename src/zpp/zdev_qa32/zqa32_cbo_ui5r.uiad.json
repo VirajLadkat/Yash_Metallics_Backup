@@ -1,0 +1,35 @@
+{
+  "formatVersion": "2",
+  "header": {
+    "description": "An SAP Fiori application.",
+    "originalLanguage": "en",
+    "abapLanguageVersion": "cloudDevelopment"
+  },
+  "generalInformation": {
+    "appType": "ui5",
+    "catalogId": "SAP_TC_UI5_REPO_UIAD",
+    "targetMappingTitle": "QA32 Defect Record"
+  },
+  "ui5AppDetails": {
+    "appId": "zcustomqa32cbo"
+  },
+  "navigation": {
+    "targetMappingId": "UI5R_C2738F6F5E3B014E2D443AB8A2DFBEE12E7ADC55_TM",
+    "semanticObject": "QA32_Defect_CBO",
+    "action": "CBO",
+    "desktop": true,
+    "tablet": true,
+    "phone": true
+  },
+  "tiles": [
+    {
+      "id": "UI5R_C2738F6F5E3B014E2D443AB8A2DFBEE12E7ADC55_AL",
+      "tileType": "static",
+      "isDefault": true,
+      "standard": {
+        "title": "QA32 Defect Record",
+        "subtitle": "Custom Business Object"
+      }
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+managed implementation in class ZBP_R_PRUSER unique;
+strict ( 2 );
+with draft;
+extensible;
+define behavior for ZR_PRUSER alias ZrPruser
+persistent table ZDT_PRUSER
+extensible
+draft table ZPRUSER_D
+etag master Lastchangedat
+lock master total etag Lastchangedat
+authorization master( global )
+{
+  field ( mandatory : create )
+   Requisitionername;
+
+  field ( readonly )
+   Createdat,
+   Createdby,
+   Lastchangedby,
+   Lastchangedat;
+
+  field ( readonly : update )
+   Requisitionername;
+
+
+  create;
+  update;
+  delete;
+
+  draft action Activate optimized;
+  draft action Discard;
+  draft action Edit;
+  draft action Resume;
+  draft determine action Prepare;
+
+  mapping for ZDT_PRUSER corresponding extensible
+  {
+    Requisitionername = REQUISITIONERNAME;
+    Createdat = CREATEDAT;
+    Createdby = CREATEDBY;
+    Lastchangedby = LASTCHANGEDBY;
+    Lastchangedat = LASTCHANGEDAT;
+  }
+
+}

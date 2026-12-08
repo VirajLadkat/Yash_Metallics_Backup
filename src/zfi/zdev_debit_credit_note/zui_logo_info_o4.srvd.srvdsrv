@@ -1,0 +1,11 @@
+@EndUserText: {
+  label: 'Service Definition for ZC_LOGO_INFO'
+}
+@ObjectModel: {
+  leadingEntity: {
+    name: 'ZC_LOGO_INFO'
+  }
+}
+define service ZUI_LOGO_INFO_O4 provider contracts odata_v4_ui {
+  expose ZC_LOGO_INFO;
+}

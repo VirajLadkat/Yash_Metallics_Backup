@@ -1,0 +1,58 @@
+@Metadata.layer: #CUSTOMER
+@UI.headerInfo:
+{
+  typeName       : 'Form Template',
+  typeNamePlural : 'Form Templates',
+  title          : { type: #STANDARD, value: 'Templatename' },
+  description    : { type: #STANDARD, value: 'Templatename' }
+}
+annotate view ZC_FORM_TEMP with
+{
+  @UI.facet: [
+    {
+      id            : 'HeaderInfo',
+      type          : #IDENTIFICATION_REFERENCE,
+      label         : 'General Information',
+      position      : 10
+    },
+    {
+      id            : 'XDPVersions',
+      type          : #LINEITEM_REFERENCE,
+      label         : 'Template Versions',
+      position      : 20,
+      targetElement : '_XDP'
+    },
+    {
+      id            : 'XSDVersions',
+      type          : #LINEITEM_REFERENCE,
+      label         : 'Schema Versions',
+      position      : 30,
+      targetElement : '_XSD'
+    }
+  ]
+
+  @UI.lineItem:       [{ position: 10, label: 'Template Name' }]
+  @UI.identification: [{ position: 10, label: 'Template Name' }]
+  @UI.selectionField: [{ position: 10 }]
+  Templatename;
+
+  @UI.identification: [ { position: 20 } ]
+  @UI.lineItem: [ { position: 20 } ]
+  Createdby;
+
+  @UI.identification: [ { position: 30 } ]
+  @UI.lineItem: [ { position: 30 } ]
+  Createdat;
+
+  @UI.identification: [ { position: 40 } ]
+  @UI.lineItem: [ { position: 40 } ]
+  Lastchangedby;
+
+  @UI.identification: [ { position: 50 } ]
+  @UI.lineItem: [ { position: 50 } ]
+  Lastchangedat;
+
+  @UI.identification: [ { position: 60 } ]
+  @UI.lineItem: [ { position: 60 } ]
+  Locallastchangedat;
+}

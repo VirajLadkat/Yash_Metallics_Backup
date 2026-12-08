@@ -1,0 +1,11 @@
+@EndUserText: {
+  label: 'Service Definition for ZC_SUPPLIERAPI'
+}
+@ObjectModel: {
+  leadingEntity: {
+    name: 'ZC_SUPPLIERAPI'
+  }
+}
+define service ZUI_SUPPLIERAPI_O4 provider contracts odata_v4_ui {
+  expose ZC_SUPPLIERAPI;
+}

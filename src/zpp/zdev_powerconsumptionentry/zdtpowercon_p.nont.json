@@ -1,0 +1,11 @@
+{
+  "formatVersion": "1",
+  "header": {
+    "description": "SAP Object Node Type ZDTPOWERCON_P",
+    "originalLanguage": "en",
+    "abapLanguageVersion": "cloudDevelopment"
+  },
+  "name": "ZDTPOWERCON_P",
+  "sapObjectType": "ZDTPOWERCON_P",
+  "rootNode": true
+}

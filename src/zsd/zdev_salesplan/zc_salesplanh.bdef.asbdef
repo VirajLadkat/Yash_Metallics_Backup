@@ -1,0 +1,26 @@
+projection;
+strict ( 2 );
+use draft;
+
+define behavior for ZC_SALESPLANH alias ZR_SALESPLAN
+{
+  use create;
+  use update;
+  use delete;
+
+  use action Edit;
+  use action Activate;
+  use action Discard;
+  use action Resume;
+  use action Prepare;
+
+  use association _SalesItem { create; with draft; }
+}
+
+define behavior for ZC_SALESPLANI alias ZR_SALESPLANI
+{
+  use update;
+  use delete;
+
+  use association _Head { with draft; }
+}

@@ -1,0 +1,35 @@
+{
+  "formatVersion": "2",
+  "header": {
+    "description": "An SAP Fiori application.",
+    "originalLanguage": "en",
+    "abapLanguageVersion": "cloudDevelopment"
+  },
+  "generalInformation": {
+    "appType": "ui5",
+    "catalogId": "SAP_TC_UI5_REPO_UIAD",
+    "targetMappingTitle": "Project Budget Overview Report"
+  },
+  "ui5AppDetails": {
+    "appId": "budgetreport"
+  },
+  "navigation": {
+    "targetMappingId": "UI5R_2B89645D8646735C7B9E7544AD0C76D5B9BBFE15_TM",
+    "semanticObject": "budgetreport",
+    "action": "Overview",
+    "desktop": true,
+    "tablet": true,
+    "phone": true
+  },
+  "tiles": [
+    {
+      "id": "UI5R_2B89645D8646735C7B9E7544AD0C76D5B9BBFE15_AL",
+      "tileType": "static",
+      "isDefault": true,
+      "standard": {
+        "title": "Project Budget Overview Report",
+        "subtitle": "Advanced"
+      }
+    }
+  ]
+}

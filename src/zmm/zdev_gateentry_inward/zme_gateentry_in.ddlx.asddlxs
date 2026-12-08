@@ -1,0 +1,161 @@
+@Metadata.layer: #CORE
+@UI.headerInfo: {
+  typeName: 'Gate Entry',
+  typeNamePlural: 'Gate Entries',
+  title: { type: #STANDARD, value: 'Gateentrynumber' },
+  description: { type: #STANDARD, value: 'Suppliername' }
+}
+
+annotate view ZC_GATEENTRY_IN with
+{
+  @UI.facet: [
+    { id: 'GeneralInfo',
+      purpose: #STANDARD,
+      type: #IDENTIFICATION_REFERENCE,
+      label: 'General Information',
+      position: 10 },
+    { id: 'Items',
+      purpose: #STANDARD,
+      type: #LINEITEM_REFERENCE,
+      label: 'PO Items',
+      position: 20,
+      targetElement: '_Item' },
+    { id: 'Components',
+      purpose: #STANDARD,
+      type: #LINEITEM_REFERENCE,
+      label: 'Components',
+      position: 30,
+      targetElement: '_Component' }
+  ]
+
+  @UI.lineItem: [ { position: 10 } ]
+  @UI.identification: [ { position: 10 } ]
+  @UI.selectionField: [ { position: 10 } ]
+  Gateentrynumber;
+
+  @UI.lineItem: [ { position: 20 } ]
+  @UI.identification: [ { position: 20 } ]
+  @UI.selectionField: [ { position: 20 } ]
+  Purchaseorder;
+
+  @UI.lineItem: [ { position: 30 } ]
+  @UI.identification: [ { position: 30 } ]
+  Dcnumber;
+
+  @UI.lineItem: [ { position: 40 } ]
+  @UI.identification: [ { position: 40 } ]
+  @UI.selectionField: [ { position: 30 } ]
+  Plant;
+
+  @UI.lineItem: [ { position: 50 } ]
+  @UI.identification: [ { position: 50 } ]
+  Suppliername;
+
+  @UI.lineItem: [ { position: 60 } ]
+  @UI.identification: [ { position: 60 } ]
+  Gatenumber;
+
+  @UI.lineItem: [ { position: 70 } ]
+  @UI.identification: [ { position: 70 } ]
+  Shift;
+
+  @UI.lineItem: [ { position: 80 } ]
+  @UI.identification: [ { position: 80 } ]
+  @UI.selectionField: [ { position: 40 } ]
+  Gateentrydate;
+
+  @UI.lineItem: [ { position: 90 } ]
+  @UI.identification: [ { position: 90 } ]
+  Gateentrytime;
+
+  @UI.lineItem: [ { position: 100 } ]
+  @UI.identification: [ { position: 100 } ]
+  Gateperson;
+
+  @UI.lineItem: [ { position: 110 } ]
+  @UI.identification: [ { position: 110 } ]
+  Challandate;
+
+  @UI.lineItem: [ { position: 120 } ]
+  @UI.identification: [ { position: 120 } ]
+  Pucvalidity;
+
+  @UI.lineItem: [ { position: 130 } ]
+  @UI.identification: [ { position: 130 } ]
+  Drivername;
+
+  @UI.lineItem: [ { position: 140 } ]
+  @UI.identification: [ { position: 140 } ]
+  Transportername;
+
+  @UI.lineItem: [ { position: 150 } ]
+  @UI.identification: [ { position: 150 } ]
+  Supplierinvoicenumber;
+
+  @UI.lineItem: [ { position: 160 } ]
+  @UI.identification: [ { position: 160 } ]
+  Supplierinvoicedate;
+
+  @UI.lineItem: [ { position: 170 } ]
+  @UI.identification: [ { position: 170 } ]
+  Transporterinvoicenumber;
+
+  @UI.lineItem: [ { position: 180 } ]
+  @UI.identification: [ { position: 180 } ]
+  Insurancevalidity;
+
+  @UI.lineItem: [ { position: 190 } ]
+  @UI.identification: [ { position: 190 } ]
+  Drivermobilenumber;
+
+  @UI.lineItem: [ { position: 200 } ]
+  @UI.identification: [ { position: 200 } ]
+  Vehicletype;
+
+  @UI.lineItem: [ { position: 210 } ]
+  @UI.identification: [ { position: 210 } ]
+  Ewaybillnumber;
+
+  @UI.lineItem: [ { position: 220 } ]
+  @UI.identification: [ { position: 220 } ]
+  Ewaybilldate;
+
+  @UI.lineItem: [ { position: 230 } ]
+  @UI.identification: [ { position: 230 } ]
+  Einvoicenumber;
+
+  @UI.lineItem: [ { position: 240 } ]
+  @UI.identification: [ { position: 240 } ]
+  Einvoicedate;
+
+  @UI.lineItem: [ { position: 250 } ]
+  @UI.identification: [ { position: 250 } ]
+  Modeoftransport;
+
+  @UI.lineItem: [ { position: 260 } ]
+  @UI.identification: [ { position: 260 } ]
+  Fromdestination;
+
+  @UI.lineItem: [ { position: 270 } ]
+  @UI.identification: [ { position: 270 } ]
+  Vehiclenumber;
+
+  @UI.lineItem: [ { position: 280 } ]
+  @UI.identification: [ { position: 280 } ]
+  Createdby;
+
+  @UI.lineItem: [ { position: 290 } ]
+  @UI.identification: [ { position: 290 } ]
+  Createdat;
+
+  @UI.lineItem: [ { position: 300 } ]
+  @UI.identification: [ { position: 300 } ]
+  Lastchangedby;
+
+  @UI.lineItem: [ { position: 310 } ]
+  @UI.identification: [ { position: 310 } ]
+  Lastchangedat;
+
+  @UI.identification: [ { position: 320 } ]
+  Locallastchangedat;
+}

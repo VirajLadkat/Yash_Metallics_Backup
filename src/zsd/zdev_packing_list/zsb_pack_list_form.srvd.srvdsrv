@@ -1,0 +1,4 @@
+@EndUserText.label: 'Service Definiton for Pack List Form'
+define service ZSB_PACK_LIST_FORM {
+  expose ZI_PACKLIST_FORM;
+}

@@ -1,0 +1,6 @@
+@EndUserText.label: 'ZR_LOSSORDCONF'
+@MappingRole: true
+define role ZR_LOSSORDCONF {
+  grant select on ZR_LOSSORDCONF
+  where TRUE;
+}

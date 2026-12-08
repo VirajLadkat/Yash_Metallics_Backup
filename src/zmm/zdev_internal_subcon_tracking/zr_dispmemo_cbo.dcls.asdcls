@@ -1,0 +1,6 @@
+@EndUserText.label: 'ZR_DISPMEMO_CBO'
+@MappingRole: true
+define role ZR_DISPMEMO_CBO {
+  grant select on ZR_DISPMEMO_CBO
+  where TRUE;
+}

@@ -1,0 +1,128 @@
+@Metadata.layer: #CORE
+@UI.headerInfo.title.type: #STANDARD
+@UI.headerInfo.title.value: 'Companycode'
+@UI.headerInfo.description.type: #STANDARD
+@UI.headerInfo.description.value: 'Companycode'
+annotate view ZC_DTINCOMINGGLS000 with
+{
+  @UI.facet: [ {
+    label: 'General Information', 
+    id: 'GeneralInfo', 
+    purpose: #STANDARD, 
+    position: 10 , 
+    type: #IDENTIFICATION_REFERENCE
+  } ]
+  @EndUserText.label: 'Company Code'
+  @UI.identification: [ {
+    position: 10 , 
+    label: 'Company Code'
+  } ]
+  @UI.lineItem: [ {
+    position: 10 , 
+    label: 'Company Code'
+  } ]
+  @UI.selectionField: [ {
+    position: 10 
+  } ]
+  Companycode;
+  
+  @EndUserText.label: 'Incoming GL'
+  @UI.identification: [ {
+    position: 20 , 
+    label: 'Incoming GL'
+  } ]
+  @UI.lineItem: [ {
+    position: 20 , 
+    label: 'Incoming GL'
+  } ]
+  @UI.selectionField: [ {
+    position: 20 
+  } ]
+  Incominggl;
+  
+  @EndUserText.label: 'Main GL'
+  @UI.identification: [ {
+    position: 21 , 
+    label: 'Main GL'
+  } ]
+  @UI.lineItem: [ {
+    position: 21 , 
+    label: 'Main GL'
+  } ]
+  @UI.selectionField: [ {
+    position: 21 
+  } ]
+  MainGL;
+  
+  @EndUserText.label: 'House Bank'
+  @UI.identification: [ {
+    position: 30 , 
+    label: 'House Bank'
+  } ]
+  @UI.lineItem: [ {
+    position: 30 , 
+    label: 'House Bank'
+  } ]
+  @UI.selectionField: [ {
+    position: 30 
+  } ]
+  Housebank;
+  
+  @EndUserText.label: 'Housebank Account'
+  @UI.identification: [ {
+    position: 40 , 
+    label: 'Housebank Account'
+  } ]
+  @UI.lineItem: [ {
+    position: 40 , 
+    label: 'Housebank Account'
+  } ]
+  @UI.selectionField: [ {
+    position: 40 
+  } ]
+  Housebankaccount;
+  
+  @UI.identification: [ {
+    position: 50 
+  } ]
+  @UI.lineItem: [ {
+    position: 50 
+  } ]
+  @UI.selectionField: [ {
+    position: 50 
+  } ]
+  Createdat;
+  
+  @UI.identification: [ {
+    position: 60 
+  } ]
+  @UI.lineItem: [ {
+    position: 60 
+  } ]
+  @UI.selectionField: [ {
+    position: 60 
+  } ]
+  Createdby;
+  
+  @UI.identification: [ {
+    position: 70 
+  } ]
+  @UI.lineItem: [ {
+    position: 70 
+  } ]
+  @UI.selectionField: [ {
+    position: 70 
+  } ]
+  Lastchangedby;
+  
+  @UI.identification: [ {
+    position: 80 
+  } ]
+  @UI.lineItem: [ {
+    position: 80 
+  } ]
+  @UI.selectionField: [ {
+    position: 80 
+  } ]
+  Lastchangedat;
+}

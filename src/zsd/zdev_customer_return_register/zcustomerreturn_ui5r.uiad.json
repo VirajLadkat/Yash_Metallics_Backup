@@ -1,0 +1,36 @@
+{
+  "formatVersion": "2",
+  "header": {
+    "description": "An SAP Fiori application.",
+    "originalLanguage": "en",
+    "abapLanguageVersion": "cloudDevelopment"
+  },
+  "generalInformation": {
+    "appType": "ui5",
+    "catalogId": "SAP_TC_UI5_REPO_UIAD",
+    "targetMappingTitle": "Customer Return Register"
+  },
+  "ui5AppDetails": {
+    "appId": "zcustomerreturnregister.zsd"
+  },
+  "navigation": {
+    "targetMappingId": "ZCUSTOMERRETURN_UI5R_TM",
+    "semanticObject": "zcustomerreturnregister",
+    "action": "Application",
+    "desktop": true,
+    "tablet": true,
+    "phone": true
+  },
+  "tiles": [
+    {
+      "id": "ZCUSTOMERRETURN_UI5R_AL",
+      "tileType": "static",
+      "isDefault": true,
+      "standard": {
+        "title": "Customer Return Register",
+        "subtitle": "Report",
+        "icon": "sap-icon://manager-insight"
+      }
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "formatVersion": "2",
+  "header": {
+    "description": "An SAP Fiori application.",
+    "originalLanguage": "en",
+    "abapLanguageVersion": "cloudDevelopment"
+  },
+  "generalInformation": {
+    "appType": "ui5",
+    "catalogId": "SAP_TC_UI5_REPO_UIAD",
+    "targetMappingTitle": "Credit Debit Note"
+  },
+  "ui5AppDetails": {
+    "appId": "zcreditdebit"
+  },
+  "navigation": {
+    "targetMappingId": "UI5R_4B166F978469B07D2F9E830D50C5E761990D2481_TM",
+    "semanticObject": "creditdebit_note",
+    "action": "Form",
+    "desktop": true,
+    "tablet": true,
+    "phone": true
+  },
+  "tiles": [
+    {
+      "id": "UI5R_4B166F978469B07D2F9E830D50C5E761990D2481_AL",
+      "tileType": "static",
+      "isDefault": true,
+      "standard": {
+        "title": "Credit Debit Note",
+        "subtitle": "Print"
+      }
+    }
+  ]
+}

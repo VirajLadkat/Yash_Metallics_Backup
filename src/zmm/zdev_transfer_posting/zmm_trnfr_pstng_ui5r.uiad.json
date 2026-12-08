@@ -1,0 +1,36 @@
+{
+  "formatVersion": "2",
+  "header": {
+    "description": "An SAP Fiori application.",
+    "originalLanguage": "en",
+    "abapLanguageVersion": "cloudDevelopment"
+  },
+  "generalInformation": {
+    "appType": "ui5",
+    "catalogId": "SAP_TC_UI5_REPO_UIAD",
+    "targetMappingTitle": "Transfer Posting"
+  },
+  "ui5AppDetails": {
+    "appId": "transferposting"
+  },
+  "navigation": {
+    "targetMappingId": "UI5R_56FD861FBE24BF90F19E8A22466E62483E077850_TM",
+    "semanticObject": "TRANSFER_POSTING",
+    "action": "POSTING",
+    "desktop": true,
+    "tablet": true,
+    "phone": true
+  },
+  "tiles": [
+    {
+      "id": "UI5R_56FD861FBE24BF90F19E8A22466E62483E077850_AL",
+      "tileType": "static",
+      "isDefault": true,
+      "standard": {
+        "title": "Transfer Posting",
+        "subtitle": "541",
+        "icon": "sap-icon://home-share"
+      }
+    }
+  ]
+}

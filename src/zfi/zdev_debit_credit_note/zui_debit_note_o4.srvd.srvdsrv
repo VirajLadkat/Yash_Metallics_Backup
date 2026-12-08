@@ -1,0 +1,13 @@
+@EndUserText: {
+  label: 'Service Definition for ZC_DEBIT_NOTE'
+}
+@ObjectModel: {
+  leadingEntity: {
+    name: 'ZC_DEBIT_NOTE'
+  }
+}
+define service ZUI_DEBIT_NOTE_O4
+  provider contracts odata_v4_ui {
+  expose ZI_DBT_NOTE   as ZC_DEBIT_NOTE;
+  expose ZI_DEBIT_NOTE;
+}

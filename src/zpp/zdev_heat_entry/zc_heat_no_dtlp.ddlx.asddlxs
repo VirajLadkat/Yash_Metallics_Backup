@@ -1,0 +1,411 @@
+@Metadata.layer: #CORE
+@UI.headerInfo.title.type: #STANDARD
+@UI.headerInfo.title.value: 'UUID'
+@UI.headerInfo.description.type: #STANDARD
+@UI.headerInfo.description.value: 'UUID'
+annotate view ZC_HEAT_NO_DTLP with
+{
+  @EndUserText.label: 'UUID'
+  @UI.facet: [ {
+    label: 'General Information', 
+    id: 'GeneralInfo', 
+    purpose: #STANDARD, 
+    position: 10 , 
+    type: #IDENTIFICATION_REFERENCE
+  },
+   {
+      id            : 'childd',
+      type          : #LINEITEM_REFERENCE,
+      label         : 'HeatNoComponentss',
+      position      : 20,
+      targetElement : '_childd'
+    }]
+  @UI.identification: [ {
+    position: 10 , 
+    label: 'UUID'
+  } ]
+  @UI.lineItem: [ {
+    position: 10 , 
+    label: 'UUID'
+  } ]
+  @UI.selectionField: [ {
+    position: 10 
+  } ]
+  UUID;
+  
+  @EndUserText.label: 'Heatno1'
+  @UI.identification: [ {
+    position: 20 , 
+    label: 'Heatno1'
+  } ]
+  @UI.lineItem: [ {
+    position: 20 , 
+    label: 'Heatno1'
+  } ]
+  @UI.selectionField: [ {
+    position: 20 
+  } ]
+  Heatno1;
+  
+  @EndUserText.label: 'Date1'
+  @UI.identification: [ {
+    position: 30 , 
+    label: 'Date1'
+  } ]
+  @UI.lineItem: [ {
+    position: 30 , 
+    label: 'Date1'
+  } ]
+  @UI.selectionField: [ {
+    position: 30 
+  } ]
+  Date1;
+  
+  @UI.identification: [ {
+    position: 40 
+  } ]
+  @UI.lineItem: [ {
+    position: 40 
+  } ]
+  @UI.selectionField: [ {
+    position: 40 
+  } ]
+  Plant1;
+  
+  @UI.identification: [ {
+    position: 50 
+  } ]
+  @UI.lineItem: [ {
+    position: 50 
+  } ]
+  @UI.selectionField: [ {
+    position: 50 
+  } ]
+  Createdat;
+  
+  @UI.identification: [ {
+    position: 60 
+  } ]
+  @UI.lineItem: [ {
+    position: 60 
+  } ]
+  @UI.selectionField: [ {
+    position: 60 
+  } ]
+  Createdby;
+  
+  @UI.identification: [ {
+    position: 70 
+  } ]
+  @UI.lineItem: [ {
+    position: 70 
+  } ]
+  @UI.selectionField: [ {
+    position: 70 
+  } ]
+  Lastchangedby;
+  
+  @UI.identification: [ {
+    position: 80 
+  } ]
+  @UI.lineItem: [ {
+    position: 80 
+  } ]
+  @UI.selectionField: [ {
+    position: 80 
+  } ]
+  Lastchangedat;
+  
+  @UI.identification: [ {
+    position: 90 
+  } ]
+  @UI.lineItem: [ {
+    position: 90 
+  } ]
+  @UI.selectionField: [ {
+    position: 90 
+  } ]
+  Locallastchangedat;
+  
+  @UI.identification: [ {
+    position: 100 
+  } ]
+  @UI.lineItem: [ {
+    position: 100 
+  } ]
+  @UI.selectionField: [ {
+    position: 100 
+  } ]
+  Productionorderno1;
+  
+  @UI.identification: [ {
+    position: 110 
+  } ]
+  @UI.lineItem: [ {
+    position: 110 
+  } ]
+  @UI.selectionField: [ {
+    position: 110 
+  } ]
+  Material1;
+  
+  @UI.identification: [ {
+    position: 120 
+  } ]
+  @UI.lineItem: [ {
+    position: 120 
+  } ]
+  @UI.selectionField: [ {
+    position: 120 
+  } ]
+  Materialdesc1;
+  
+  @EndUserText.label: 'Heatqty1'
+  @UI.identification: [ {
+    position: 130 , 
+    label: 'Heatqty1'
+  } ]
+  @UI.lineItem: [ {
+    position: 130 , 
+    label: 'Heatqty1'
+  } ]
+  @UI.selectionField: [ {
+    position: 130 
+  } ]
+  Heatqty1;
+  
+  @UI.identification: [ {
+    position: 140 
+  } ]
+  @UI.lineItem: [ {
+    position: 140 
+  } ]
+  @UI.selectionField: [ {
+    position: 140 
+  } ]
+  Units1;
+  
+  @EndUserText.label: 'Noofheat1'
+  @UI.identification: [ {
+    position: 150 , 
+    label: 'Noofheat1'
+  } ]
+  @UI.lineItem: [ {
+    position: 150 , 
+    label: 'Noofheat1'
+  } ]
+  @UI.selectionField: [ {
+    position: 150 
+  } ]
+  Noofheat1;
+  
+  @EndUserText.label: 'User1'
+  @UI.identification: [ {
+    position: 160 , 
+    label: 'User1'
+  } ]
+  @UI.lineItem: [ {
+    position: 160 , 
+    label: 'User1'
+  } ]
+  @UI.selectionField: [ {
+    position: 160 
+  } ]
+  User1;
+  
+  @EndUserText.label: 'Time1'
+  @UI.identification: [ {
+    position: 170 , 
+    label: 'Time1'
+  } ]
+  @UI.lineItem: [ {
+    position: 170 , 
+    label: 'Time1'
+  } ]
+  @UI.selectionField: [ {
+    position: 170 
+  } ]
+  Time1;
+  
+  @EndUserText.label: 'Serialno1'
+  @UI.identification: [ {
+    position: 180 , 
+    label: 'Serialno1'
+  } ]
+  @UI.lineItem: [ {
+    position: 180 , 
+    label: 'Serialno1'
+  } ]
+  @UI.selectionField: [ {
+    position: 180 
+  } ]
+  Serialno1;
+  
+  @EndUserText.label: 'Heatunitconsumption1'
+  @UI.identification: [ {
+    position: 190 , 
+    label: 'Heatunitconsumption1'
+  } ]
+  @UI.lineItem: [ {
+    position: 190 , 
+    label: 'Heatunitconsumption1'
+  } ]
+  @UI.selectionField: [ {
+    position: 190 
+  } ]
+  Heatunitconsumption1;
+  
+  @EndUserText.label: 'Shift1'
+  @UI.identification: [ {
+    position: 200 , 
+    label: 'Shift1'
+  } ]
+  @UI.lineItem: [ {
+    position: 200 , 
+    label: 'Shift1'
+  } ]
+  @UI.selectionField: [ {
+    position: 200 
+  } ]
+  Shift1;
+  
+  @UI.identification: [ {
+    position: 210 
+  } ]
+  @UI.lineItem: [ {
+    position: 210 
+  } ]
+  @UI.selectionField: [ {
+    position: 210 
+  } ]
+  Storagelocation;
+  
+  @EndUserText.label: 'Isheatnoconfirmed'
+  @UI.identification: [ {
+    position: 220 , 
+    label: 'Isheatnoconfirmed'
+  } ]
+  @UI.lineItem: [ {
+    position: 220 , 
+    label: 'Isheatnoconfirmed'
+  } ]
+  @UI.selectionField: [ {
+    position: 220 
+  } ]
+  Isheatnoconfirmed;
+  
+  @EndUserText.label: 'Furnace'
+  @UI.identification: [ {
+    position: 221 , 
+    label: 'Furnace'
+  } ]
+  @UI.lineItem: [ {
+    position: 221 , 
+    label: 'Furnace'
+  } ]
+  @UI.selectionField: [ {
+    position: 221 
+  } ]
+  Furnace;
+  
+  @EndUserText.label: 'Shift Code'
+  @UI.identification: [ {
+    position: 222 , 
+    label: 'ShiftCode'
+  } ]
+  @UI.lineItem: [ {
+    position: 222 , 
+    label: 'ShiftCode'
+  } ]
+  @UI.selectionField: [ {
+    position: 222 
+  } ]
+  ShiftCode;
+  
+  @EndUserText.label: 'Temperature 1'
+  @UI.identification: [ { position: 223, label: 'Temperature 1' } ]
+  @UI.lineItem: [ { position: 223, label: 'Temperature 1' } ]
+  @UI.selectionField: [ { position: 223 } ]
+  Temprature1;
+
+  @EndUserText.label: 'Temperature 2'
+  @UI.identification: [ { position: 224, label: 'Temperature 2' } ]
+  @UI.lineItem: [ { position: 224, label: 'Temperature 2' } ]
+  @UI.selectionField: [ { position: 224 } ]
+  Temprature2;
+
+  @EndUserText.label: 'Temperature 3'
+  @UI.identification: [ { position: 225, label: 'Temperature 3' } ]
+  @UI.lineItem: [ { position: 225, label: 'Temperature 3' } ]
+  @UI.selectionField: [ { position: 225 } ]
+  Temprature3;
+
+  @EndUserText.label: 'Temperature 4'
+  @UI.identification: [ { position: 226, label: 'Temperature 4' } ]
+  @UI.lineItem: [ { position: 226, label: 'Temperature 4' } ]
+  @UI.selectionField: [ { position: 226 } ]
+  Temprature4;
+
+  @EndUserText.label: 'Cup Temperature'
+  @UI.identification: [ { position: 227, label: 'Cup Temperature' } ]
+  @UI.lineItem: [ { position: 227, label: 'Cup Temperature' } ]
+  @UI.selectionField: [ { position: 227 } ]
+  CupTemp;
+
+  @EndUserText.label: 'CE Reading'
+  @UI.identification: [ { position: 228, label: 'CE Reading' } ]
+  @UI.lineItem: [ { position: 228, label: 'CE Reading' } ]
+  @UI.selectionField: [ { position: 228 } ]
+  CEReading;
+
+  @EndUserText.label: 'C Reading'
+  @UI.identification: [ { position: 229, label: 'C Reading' } ]
+  @UI.lineItem: [ { position: 229, label: 'C Reading' } ]
+  @UI.selectionField: [ { position: 229 } ]
+  CReading;
+
+  @EndUserText.label: 'Si Reading'
+  @UI.identification: [ { position: 230, label: 'Si Reading' } ]
+  @UI.lineItem: [ { position: 230, label: 'Si Reading' } ]
+  @UI.selectionField: [ { position: 230 } ]
+  SiReading;
+
+  @EndUserText.label: 'Short Quantity'
+  @UI.identification: [ { position: 231, label: 'Short Quantity' } ]
+  @UI.lineItem: [ { position: 231, label: 'Short Quantity' } ]
+  @UI.selectionField: [ { position: 231 } ]
+  ShortQuantity;
+  
+  
+  @EndUserText.label: 'Box Weight'
+  @UI.identification: [ { position: 232, label: 'BoxWeight' } ]
+  @UI.lineItem: [ { position: 232, label: 'BoxWeight' } ]
+  @UI.selectionField: [ { position: 232 } ]
+  BoxWeight;
+
+  @EndUserText.label: 'Casting Weight'
+  @UI.identification: [ { position: 233, label: 'CastingWeight' } ]
+  @UI.lineItem: [ { position: 233, label: 'CastingWeight' } ]
+  @UI.selectionField: [ { position: 233 } ]
+  CastingWeight;
+
+  @EndUserText.label: 'Cavity'
+  @UI.identification: [ { position: 234, label: 'Cavity' } ]
+  @UI.lineItem: [ { position: 234, label: 'Cavity' } ]
+  @UI.selectionField: [ { position: 234 } ]
+  Cavity;
+
+  @EndUserText.label: '_BaseEntity'
+  @UI.identification: [ {
+    position: 240,
+    label: '_BaseEntity'
+  } ]
+  @UI.lineItem: [ {
+    position: 240,
+    label: '_BaseEntity'
+  } ]
+  @UI.selectionField: [ {
+    position: 240
+  } ]
+  _BaseEntity;
+}

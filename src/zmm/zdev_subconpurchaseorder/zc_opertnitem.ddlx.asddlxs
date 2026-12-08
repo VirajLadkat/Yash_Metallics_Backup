@@ -1,0 +1,198 @@
+@Metadata.layer: #CORE
+@UI.headerInfo.title.type: #STANDARD
+@UI.headerInfo.title.value: 'Material'
+@UI.headerInfo.description.type: #STANDARD
+@UI.headerInfo.description.value: 'Material'
+annotate view ZC_OPERTNITEM with
+{
+  @EndUserText.label: 'UUID'
+  @UI.identification: [ {
+    position: 10 ,
+    label: 'UUID'
+  } ]
+  @UI.lineItem: [ {
+    position: 10 ,
+    label: 'UUID'
+  } ]
+  @UI.selectionField: [ {
+    position: 10
+  } ]
+  UUID;
+
+  @UI.facet: [ {
+    label: 'General Information',
+    id: 'GeneralInfo',
+    purpose: #STANDARD,
+    position: 20 ,
+    type: #IDENTIFICATION_REFERENCE
+  } ]
+  @EndUserText.label: 'Material'
+  @UI.identification: [ {
+    position: 20 ,
+    label: 'Material'
+  } ]
+  @UI.lineItem: [ {
+    position: 20 ,
+    label: 'Material'
+  } ]
+  @UI.selectionField: [ {
+    position: 20
+  } ]
+  Material;
+  
+   @EndUserText.label: 'Supplier'
+  @UI.identification: [ {
+    position: 20 ,
+    label: 'Supplier'
+  } ]
+  @UI.lineItem: [ {
+    position: 20 ,
+    label: 'Supplier'
+  } ]
+  @UI.selectionField: [ {
+    position: 20
+  } ]
+  Supplier;
+  
+  
+   @EndUserText.label: 'Casting Vendor'
+  @UI.identification: [ {
+    position: 20 ,
+    label: 'Casting Vendor'
+  } ]
+  @UI.lineItem: [ {
+    position: 20 ,
+    label: 'Casting Vendor'
+  } ]
+  @UI.selectionField: [ {
+    position: 20
+  } ]
+  CastingVendor;
+  
+  
+  
+
+  @EndUserText.label: 'Operationsrno'
+  @UI.identification: [ {
+    position: 30 ,
+    label: 'Operationsrno'
+  } ]
+  @UI.lineItem: [ {
+    position: 30 ,
+    label: 'Operationsrno'
+  } ]
+  @UI.selectionField: [ {
+    position: 30
+  } ]
+  @UI.fieldGroup: [ {
+    position: 10 ,
+    qualifier: 'CreationParams'
+  } ]
+  Operationsrno;
+
+  @EndUserText.label: 'Operationdescription'
+  @UI.identification: [ {
+    position: 40 ,
+    label: 'Operationdescription'
+  } ]
+  @UI.lineItem: [ {
+    position: 40 ,
+    label: 'Operationdescription'
+  } ]
+  @UI.selectionField: [ {
+    position: 40
+  } ]
+  @UI.fieldGroup: [ {
+    position: 20 ,
+    qualifier: 'CreationParams'
+  } ]
+  Operationdescription;
+  
+  
+  @EndUserText.label: 'Boring Quantity'
+  @UI.identification: [ {
+    position: 51 ,
+    label: 'Boring Quantity'
+  } ]
+  @UI.lineItem: [ {
+    position: 51 ,
+    label: 'Boring Quantity' 
+  } ]
+  @UI.selectionField: [ {
+    position: 51
+  } ]
+  BoringQuantity;
+  
+  
+  @EndUserText.label: 'UoM'
+  @UI.identification: [ {
+    position: 52 ,
+    label: 'UoM'
+  } ]
+  @UI.lineItem: [ {
+    position: 52 ,
+    label: 'UoM' 
+  } ]
+  @UI.selectionField: [ {
+    position: 52
+  } ]
+  UoM;
+
+  @EndUserText.label: 'Price'
+  @UI.identification: [ {
+    position: 50 ,
+    label: 'Price'
+  } ]
+  @UI.lineItem: [ {
+    position: 50 ,
+    label: 'Price'
+  } ]
+  @UI.selectionField: [ {
+    position: 50
+  } ]
+  Price;
+
+  @UI.identification: [ {
+    position: 60
+  } ]
+  @UI.lineItem: [ {
+    position: 60
+  } ]
+  @UI.selectionField: [ {
+    position: 60
+  } ]
+  Createdby;
+
+  @UI.identification: [ {
+    position: 70
+  } ]
+  @UI.lineItem: [ {
+    position: 70
+  } ]
+  @UI.selectionField: [ {
+    position: 70
+  } ]
+  Createdat;
+
+  @UI.identification: [ {
+    position: 80
+  } ]
+  @UI.lineItem: [ {
+    position: 80
+  } ]
+  @UI.selectionField: [ {
+    position: 80
+  } ]
+  Lastchangedby;
+
+  @UI.identification: [ {
+    position: 90
+  } ]
+  @UI.lineItem: [ {
+    position: 90
+  } ]
+  @UI.selectionField: [ {
+    position: 90
+  } ]
+  Lastchangedat;
+}

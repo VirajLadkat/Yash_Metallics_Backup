@@ -1,0 +1,4 @@
+@EndUserText.label: 'Service Definition for Service Delivery Data'
+define service ZSD_SERVICEDELIVERYDATA {
+  expose ZC_ServiceDeliveryData as ServiceDeliveryData;
+}

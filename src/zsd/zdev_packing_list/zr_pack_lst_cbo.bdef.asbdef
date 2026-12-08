@@ -1,0 +1,49 @@
+managed implementation in class ZBP_R_PACK_LST_CBO unique;
+strict ( 2 );
+with draft;
+extensible;
+define behavior for ZR_PACK_LST_CBO alias ZrPackLstCbo
+persistent table ZDT_PACK_LST_CBO
+extensible
+draft table ZDT_PCK_LS_CBO_D
+etag master Lastchangedat
+lock master total etag Lastchangedat
+authorization master( global )
+{
+  field ( mandatory : create )
+   Boxname;
+
+  field ( readonly )
+   Createdat,
+   Createdby,
+   Lastchangedby,
+   Lastchangedat;
+
+  field ( readonly : update )
+   Boxname;
+
+
+  create;
+  update;
+  delete;
+
+  draft action Activate optimized;
+  draft action Discard;
+  draft action Edit;
+  draft action Resume;
+  draft determine action Prepare;
+
+  mapping for ZDT_PACK_LST_CBO corresponding extensible
+  {
+    Boxname = BOXNAME;
+    BoxWidth = BOX_WIDTH;
+    BoxHeight = BOX_HEIGHT;
+    BoxLength = BOX_LENGTH;
+    BoxWeight = BOX_WEIGHT;
+    Createdat = CREATEDAT;
+    Createdby = CREATEDBY;
+    Lastchangedby = LASTCHANGEDBY;
+    Lastchangedat = LASTCHANGEDAT;
+  }
+
+}

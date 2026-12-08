@@ -1,0 +1,35 @@
+{
+  "formatVersion": "2",
+  "header": {
+    "description": "An SAP Fiori application.",
+    "originalLanguage": "en",
+    "abapLanguageVersion": "cloudDevelopment"
+  },
+  "generalInformation": {
+    "appType": "ui5",
+    "catalogId": "SAP_TC_UI5_REPO_UIAD",
+    "targetMappingTitle": "Scrap Material"
+  },
+  "ui5AppDetails": {
+    "appId": "zscrapmaterial"
+  },
+  "navigation": {
+    "targetMappingId": "ZSCRAPMATCBO_UI5R_TM",
+    "semanticObject": "scrapmaterialcbo",
+    "action": "create",
+    "desktop": true,
+    "tablet": true,
+    "phone": true
+  },
+  "tiles": [
+    {
+      "id": "ZSCRAPMATCBO_UI5R_AL",
+      "tileType": "static",
+      "isDefault": true,
+      "standard": {
+        "title": "Scrap Material",
+        "subtitle": "CBO"
+      }
+    }
+  ]
+}

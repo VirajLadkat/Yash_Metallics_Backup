@@ -1,0 +1,30 @@
+projection implementation in class ZBP_C_JECLR_DATA unique;
+strict ( 2 );
+extensible;
+use draft;
+use side effects;
+define behavior for ZC_JECLR_DATA alias ZcJeclrData
+extensible
+use etag
+{
+  use create;
+  use update;
+  use delete;
+
+  use action Edit;
+  use action Activate;
+  use action Discard;
+  use action Resume;
+  use action Prepare;
+
+  use association _InvoiceItems { create; with draft; }
+
+}
+
+define behavior for ZC_INVOICEITEMS //alias <alias_name>
+{
+  use update;
+  use delete;
+
+  use association _Head  { with draft; }
+}

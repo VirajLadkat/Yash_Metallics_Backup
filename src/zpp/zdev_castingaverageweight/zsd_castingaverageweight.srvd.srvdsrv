@@ -1,0 +1,7 @@
+@EndUserText.label: 'Service Definition for Casting Average Weight'
+define service ZSD_CastingAverageWeight {
+  expose ZC_CASTING_HDR  as CastingHeader;
+  expose ZC_CASTING_ITM  as CastingItems;
+  expose I_Plant         as Plants;
+  expose ZI_MATERIALDATA as MaterialData;
+}

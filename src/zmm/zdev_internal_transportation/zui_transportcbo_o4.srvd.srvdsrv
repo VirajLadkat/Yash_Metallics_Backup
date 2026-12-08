@@ -1,0 +1,11 @@
+@EndUserText: {
+  label: 'Service Definition for ZC_TRANSPORTCBO'
+}
+@ObjectModel: {
+  leadingEntity: {
+    name: 'ZC_TRANSPORTCBO'
+  }
+}
+define service ZUI_TRANSPORTCBO_O4 provider contracts odata_v4_ui {
+  expose ZC_TRANSPORTCBO;
+}

@@ -1,0 +1,6 @@
+@EndUserText.label: 'ZC_SERVBILLDATA'
+@MappingRole: true
+define role ZC_SERVBILLDATA {
+  grant select on ZC_SERVBILLDATA
+  where INHERITING CONDITIONS FROM ENTITY ZR_SERVBILLDATA REPLACING { ROOT WITH _BaseEntity };
+}

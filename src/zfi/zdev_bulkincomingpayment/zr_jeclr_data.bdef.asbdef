@@ -1,0 +1,154 @@
+managed implementation in class ZBP_R_JECLR_DATA unique;
+strict ( 2 );
+with draft;
+extensible;
+define behavior for ZR_JECLR_DATA alias ZrJeclrData
+persistent table ZDT_JECLR_DATA
+extensible
+draft table ZJECLR_DATA_D
+etag master Locallastchangedat
+lock master total etag Locallastchangedat
+authorization master( global )
+{
+  field ( mandatory : create )
+   Companycode,
+   Journalentry;
+
+  field ( readonly )
+   UUID,
+   Createdat,
+   Createdby,
+   Lastchangedby,
+   Lastchangedat,
+   Locallastchangedat;
+
+  field ( numbering : managed )
+   UUID;
+
+  field ( readonly : update )
+   Companycode,
+   Journalentry;
+
+
+  create;
+  update;
+  delete;
+
+  draft action Activate optimized;
+  draft action Discard;
+  draft action Edit;
+  draft action Resume;
+  draft determine action Prepare;
+
+  association _InvoiceItems { create; with draft; }
+
+  mapping for ZDT_JECLR_DATA corresponding extensible
+  {
+    Companycode = COMPANYCODE;
+    UUID = UUID;
+    Journalentry = JOURNALENTRY;
+    Customer = CUSTOMER;
+    Clearingstatus = CLEARINGSTATUS;
+    Assignment = ASSIGNMENT;
+    Journalentrydate = JOURNALENTRYDATE;
+    Journalentrytype = JOURNALENTRYTYPE;
+    Specialglindicator = SPECIALGLINDICATOR;
+    DueDate = DUE_DATE;
+    Amount = AMOUNT;
+    Currencycode = CURRENCYCODE;
+    Clearingjournalentry = CLEARINGJOURNALENTRY;
+    Companyname = COMPANYNAME;
+    Journalentrycreatedby = JOURNALENTRYCREATEDBY;
+    Originalreference = ORIGINALREFERENCE;
+    ClearingText = CLEARINGTEXT;
+    Clearingdate = CLEARINGDATE;
+    Createdat = CREATEDAT;
+    Createdby = CREATEDBY;
+    Lastchangedby = LASTCHANGEDBY;
+    Lastchangedat = LASTCHANGEDAT;
+    Locallastchangedat = LOCALLASTCHANGEDAT;
+  }
+
+}
+define behavior for ZR_INVOICEITEMS alias ZrInvoiceitems
+persistent table ZDT_INVOICEITEMS
+extensible
+draft table ZNVOICEITEMS_D
+lock dependent by _Head
+authorization dependent by _Head
+{
+//  field ( mandatory : create )
+//   Companycode,
+//   Journalentry,
+//   InvoiceNumber;
+//
+//  field ( readonly )
+//   UUID,
+//   Createdat,
+//   Createdby,
+//   Lastchangedby,
+//   Lastchangedat,
+//   Locallastchangedat;
+//
+//  field ( numbering : managed )
+//   InvoiceNumber;
+//
+//  field ( readonly : update )
+//   Companycode,
+//   Journalentry,
+field ( mandatory : create )
+  Companycode,
+  Journalentry,
+  InvoiceNumber,
+  InvoiceItem;
+
+field ( readonly )
+  UUID,
+  Createdat,
+  Createdby,
+  Lastchangedby,
+  Lastchangedat,
+  Locallastchangedat;
+
+field ( readonly : update )
+  Companycode,
+  Journalentry,
+  InvoiceNumber,
+  InvoiceItem;
+
+
+
+//  create;
+  update;
+  delete;
+
+   association _Head { with draft; }
+
+//  draft action Activate optimized;
+//  draft action Discard;
+//  draft action Edit;
+//  draft action Resume;
+//  draft determine action Prepare;
+
+  mapping for ZDT_INVOICEITEMS corresponding extensible
+  {
+    Companycode = COMPANYCODE;
+    UUID = UUID;
+    Journalentry = JOURNALENTRY;
+    InvoiceNumber = INVOICE_NUMBER;
+    InvoiceItem = INVOICE_ITEM;
+    GrossAmount = GROSS_AMOUNT;
+    TdsAmount = TDS_AMOUNT;
+    NetAmount = NET_AMOUNT;
+    RoundOffAmount = ROUNDOFF_AMOUNT;
+    DiscountAmount = DISCOUNTAMOUNT;
+    JournalEntryDate1 = JOURNALENTRYDATE1;
+    DueDate1 = DUEDATE1;
+    Createdat = CREATEDAT;
+    Createdby = CREATEDBY;
+    Lastchangedby = LASTCHANGEDBY;
+    Lastchangedat = LASTCHANGEDAT;
+    Locallastchangedat = LOCALLASTCHANGEDAT;
+  }
+
+}

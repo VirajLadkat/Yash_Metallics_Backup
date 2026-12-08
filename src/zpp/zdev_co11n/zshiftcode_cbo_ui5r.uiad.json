@@ -1,0 +1,35 @@
+{
+  "formatVersion": "2",
+  "header": {
+    "description": "An SAP Fiori application.",
+    "originalLanguage": "en",
+    "abapLanguageVersion": "cloudDevelopment"
+  },
+  "generalInformation": {
+    "appType": "ui5",
+    "catalogId": "SAP_TC_UI5_REPO_UIAD",
+    "targetMappingTitle": "Shift Code"
+  },
+  "ui5AppDetails": {
+    "appId": "zshiftcodecbo"
+  },
+  "navigation": {
+    "targetMappingId": "UI5R_75029ACDC85FEA6E5C361DBE67F6A493803D6E16_TM",
+    "semanticObject": "zshiftcode_cbo",
+    "action": "shiftcode_cbo",
+    "desktop": true,
+    "tablet": true,
+    "phone": true
+  },
+  "tiles": [
+    {
+      "id": "UI5R_75029ACDC85FEA6E5C361DBE67F6A493803D6E16_AL",
+      "tileType": "static",
+      "isDefault": true,
+      "standard": {
+        "title": "Shift Code",
+        "subtitle": "CBO"
+      }
+    }
+  ]
+}

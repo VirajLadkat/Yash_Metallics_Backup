@@ -1,0 +1,38 @@
+@Metadata.layer: #CUSTOMER
+annotate entity ZC_MSMEItems
+  with
+{
+  @UI.selectionField: [{ position: 1 }]
+  Supplier;
+
+  @UI.lineItem: [{ position: 10, label: 'Supplier Name' }]
+  SupplierName;
+
+  @UI.selectionField: [{ position: 2 }]
+  @UI.lineItem: [{ position: 20, label: 'Profit Center' }]
+  ProfitCenter;
+  
+  @UI.selectionField: [{ position: 12 }]
+   @UI.lineItem: [{ position: 12, label: 'Posting Date' }]
+  @Consumption.filter.selectionType: #INTERVAL
+   PostingDate ;
+
+  @UI.lineItem: [{ position: 40, label: 'Overdue Amount' }]
+  OverDueAmount;
+
+  @UI.lineItem: [{ position: 50, label: 'Amount 1st Due Period' }]
+  Amount1stDuePeriod;
+
+  @UI.lineItem: [{ position: 60, label: 'Amount 2nd Due Period' }]
+  Amount2ndDuePeriod;
+
+  @UI.lineItem: [{ position: 70, label: 'Amount 3rd Due Period' }]
+  Amount3rdDuePeriod;
+
+  @UI.lineItem: [{ position: 80, label: 'Amount 4th Due Period' }]
+  Amount4thDuePeriod;
+  
+  @UI.lineItem: [{ position: 90, label: 'Total Amount' }]
+  TotalAmount;
+  
+}

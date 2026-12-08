@@ -1,0 +1,35 @@
+{
+  "formatVersion": "2",
+  "header": {
+    "description": "An SAP Fiori application.",
+    "originalLanguage": "en",
+    "abapLanguageVersion": "cloudDevelopment"
+  },
+  "generalInformation": {
+    "appType": "ui5",
+    "catalogId": "SAP_TC_UI5_REPO_UIAD",
+    "targetMappingTitle": "Communication User"
+  },
+  "ui5AppDetails": {
+    "appId": "zcommusercbo"
+  },
+  "navigation": {
+    "targetMappingId": "ZCOMMUSER_UI5R_TM",
+    "semanticObject": "commuser",
+    "action": "display",
+    "desktop": true,
+    "tablet": true,
+    "phone": true
+  },
+  "tiles": [
+    {
+      "id": "ZCOMMUSER_UI5R_AL",
+      "tileType": "static",
+      "isDefault": true,
+      "standard": {
+        "title": "Communication User",
+        "subtitle": "CBO"
+      }
+    }
+  ]
+}

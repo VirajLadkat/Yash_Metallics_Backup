@@ -1,0 +1,11 @@
+{
+  "formatVersion": "1",
+  "header": {
+    "description": "SAP Object Node Type ZDTPACK_LST_CBO",
+    "originalLanguage": "en",
+    "abapLanguageVersion": "cloudDevelopment"
+  },
+  "name": "ZDTPACK_LST_CBO",
+  "sapObjectType": "ZDTPACK_LST_CBO",
+  "rootNode": true
+}

@@ -1,0 +1,48 @@
+managed implementation in class ZBP_R_TAXRATE_CBO unique;
+strict ( 2 );
+with draft;
+extensible;
+define behavior for ZR_TAXRATE_CBO alias ZrTaxrateCbo
+persistent table ZDT_TAXRATE_CBO
+extensible
+draft table ZDTTAXRATE_CBO_D
+etag master Lastchangedat
+lock master total etag Lastchangedat
+authorization master( global )
+{
+  field ( mandatory : create )
+   Taxcode;
+
+  field ( readonly )
+   Createdat,
+   Createdby,
+   Lastchangedby,
+   Lastchangedat;
+
+  field ( readonly : update )
+   Taxcode;
+
+
+  create;
+  update;
+  delete;
+
+  draft action Activate optimized;
+  draft action Discard;
+  draft action Edit;
+  draft action Resume;
+  draft determine action Prepare;
+
+  mapping for ZDT_TAXRATE_CBO corresponding extensible
+  {
+    Taxcode = TAXCODE;
+    Igstrate = IGSTRATE;
+    Sgstrate = SGSTRATE;
+    Cgstrate = CGSTRATE;
+    Createdat = CREATEDAT;
+    Createdby = CREATEDBY;
+    Lastchangedby = LASTCHANGEDBY;
+    Lastchangedat = LASTCHANGEDAT;
+  }
+
+}

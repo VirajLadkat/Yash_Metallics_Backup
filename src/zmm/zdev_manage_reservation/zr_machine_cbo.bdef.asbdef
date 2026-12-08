@@ -1,0 +1,51 @@
+managed implementation in class ZBP_R_DTMACHINE_CBO unique;
+strict ( 2 );
+with draft;
+extensible;
+define behavior for ZR_MACHINE_CBO alias ZrMachineCbo
+persistent table ZDT_MACHINE_CBO
+extensible
+draft table ZDTMACHINE_CBO_D
+etag master Lastchangedat
+lock master total etag Lastchangedat
+authorization master( global )
+{
+  field ( mandatory : create )
+   Companycode,
+   Plant,
+   Machine;
+
+  field ( readonly )
+   Createdat,
+   Createdby,
+   Lastchangedby,
+   Lastchangedat;
+
+  field ( readonly : update )
+   Companycode,
+   Plant,
+   Machine;
+
+
+  create;
+  update;
+  delete;
+
+  draft action Activate optimized;
+  draft action Discard;
+  draft action Edit;
+  draft action Resume;
+  draft determine action Prepare;
+
+  mapping for ZDT_MACHINE_CBO corresponding extensible
+  {
+    Companycode = COMPANYCODE;
+    Plant = PLANT;
+    Machine = MACHINE;
+    Createdat = CREATEDAT;
+    Createdby = CREATEDBY;
+    Lastchangedby = LASTCHANGEDBY;
+    Lastchangedat = LASTCHANGEDAT;
+  }
+
+}

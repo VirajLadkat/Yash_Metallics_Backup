@@ -1,0 +1,131 @@
+@Metadata.layer: #CORE
+@UI.headerInfo.title.type: #STANDARD
+@UI.headerInfo.title.value: 'Gstin'
+@UI.headerInfo.description.type: #STANDARD
+@UI.headerInfo.description.value: 'Gstin'
+annotate view ZC_GSPPRTNR_CRD with
+{
+  @UI.facet: [ {
+    label: 'General Information', 
+    id: 'GeneralInfo', 
+    purpose: #STANDARD, 
+    position: 10 , 
+    type: #IDENTIFICATION_REFERENCE
+  } ]
+  @UI.identification: [ {
+    position: 10 
+  } ]
+  @UI.lineItem: [ {
+    position: 10 
+  } ]
+  @UI.selectionField: [ {
+    position: 10 
+  } ]
+  Gstin;
+  
+  @EndUserText.label: 'Client ID'
+  @UI.identification: [ {
+    position: 20 , 
+    label: 'Client ID'
+  } ]
+  @UI.lineItem: [ {
+    position: 20 , 
+    label: 'Client ID'
+  } ]
+  ClientID;
+  
+  @EndUserText.label: 'Client Secret'
+  @UI.identification: [ {
+    position: 30 , 
+    label: 'Client Secret'
+  } ]
+  @UI.lineItem: [ {
+    position: 30 , 
+    label: 'Client Secret'
+  } ]
+  ClientSecret;
+  
+  @EndUserText.label: 'GSP Partner User Name'
+  @UI.identification: [ {
+    position: 40 , 
+    label: 'GSP Partner User Name'
+  } ]
+  @UI.lineItem: [ {
+    position: 40 , 
+    label: 'GSP Partner User Name'
+  } ]
+  Username;
+  
+  @EndUserText.label: 'GSP Partner Password'
+  @UI.identification: [ {
+    position: 50 , 
+    label: 'GSP Partner Password'
+  } ]
+  @UI.lineItem: [ {
+    position: 50 , 
+    label: 'GSP Partner Password'
+  } ]
+  Password;
+  
+  @EndUserText.label: 'E-Invoice User ID'
+  @UI.identification: [ {
+    position: 60 , 
+    label: 'E-Invoice User ID'
+  } ]
+  @UI.lineItem: [ {
+    position: 60 , 
+    label: 'E-Invoice User ID'
+  } ]
+  EinvUserid;
+  
+  @EndUserText.label: 'E-Invoice Password'
+  @UI.identification: [ {
+    position: 70 , 
+    label: 'E-Invoice Password'
+  } ]
+  @UI.lineItem: [ {
+    position: 70 , 
+    label: 'E-Invoice Password'
+  } ]
+  EinvPassword;
+  
+  @UI.identification: [ {
+    position: 80 
+  } ]
+  @UI.lineItem: [ {
+    position: 80 
+  } ]
+  Createdat;
+  
+  @UI.identification: [ {
+    position: 90 
+  } ]
+  @UI.lineItem: [ {
+    position: 90 
+  } ]
+  Createdby;
+  
+  @UI.identification: [ {
+    position: 100 
+  } ]
+  @UI.lineItem: [ {
+    position: 100 
+  } ]
+  Lastchangedat;
+  
+  @UI.identification: [ {
+    position: 110 
+  } ]
+  @UI.lineItem: [ {
+    position: 110 
+  } ]
+  Lastchangedby;
+  
+  @UI.identification: [ {
+    position: 120 
+  } ]
+  @UI.lineItem: [ {
+    position: 120 
+  } ]
+  Locallastchangedat;
+}

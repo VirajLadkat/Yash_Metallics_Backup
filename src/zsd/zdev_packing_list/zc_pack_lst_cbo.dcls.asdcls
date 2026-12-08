@@ -1,0 +1,6 @@
+@EndUserText.label: 'ZC_PACK_LST_CBO'
+@MappingRole: true
+define role ZC_PACK_LST_CBO {
+  grant select on ZC_PACK_LST_CBO
+  where INHERITING CONDITIONS FROM ENTITY ZR_PACK_LST_CBO REPLACING { ROOT WITH _BaseEntity };
+}

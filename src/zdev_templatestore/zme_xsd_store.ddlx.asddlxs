@@ -1,0 +1,71 @@
+@Metadata.layer: #CUSTOMER
+@UI.headerInfo:
+{
+  typeName       : 'XSD Version',
+  typeNamePlural : 'XSD Versions',
+  title          : { type: #STANDARD, value: 'Version' },
+  description    : { type: #STANDARD, value: 'Templatename' }
+}
+@UI.presentationVariant:
+[{
+  sortOrder      : [{ by: 'Version', direction: #DESC }],
+  visualizations : [{ type: #AS_LINEITEM }]
+}]
+annotate view ZC_XSD_STORE with
+{
+  @UI.facet: [
+    {
+      id       : 'XSDDetails',
+      type     : #IDENTIFICATION_REFERENCE,
+      label    : 'XSD Version Details',
+      position : 10
+    }
+  ]
+
+  @UI.lineItem:       [{ position: 10, label: 'Template Name' }]
+  @UI.identification: [{ position: 10, label: 'Template Name' }]
+  Templatename;
+
+  @UI.lineItem:       [{ position: 20, label: 'Version' }]
+  @UI.identification: [{ position: 20, label: 'Version' }]
+  Version;
+
+  @UI.lineItem:       [{ position: 30, label: 'XSD File' }]
+  @UI.identification: [{ position: 30, label: 'XSD File' }]
+  Formtemplate;
+
+  @UI.hidden: true
+  Filename;
+
+  @UI.hidden: true
+  Mimetype;
+
+  @UI.lineItem:
+  [{
+    position   : 50,
+    label      : 'Active',
+    importance : #HIGH
+  }]
+  @UI.identification: [{ position: 50, label: 'Active' }]
+  Isactive;
+
+  @UI.identification: [ { position: 60 } ]
+  @UI.lineItem: [ { position: 60 } ]
+  Createdby;
+
+  @UI.identification: [ { position: 70 } ]
+  @UI.lineItem: [ { position: 70 } ]
+  Createdat;
+
+  @UI.identification: [ { position: 80 } ]
+  @UI.lineItem: [ { position: 80 } ]
+  Lastchangedby;
+
+  @UI.identification: [ { position: 90 } ]
+  @UI.lineItem: [ { position: 90 } ]
+  Lastchangedat;
+
+  @UI.identification: [ { position: 100 } ]
+  @UI.lineItem: [ { position: 100 } ]
+  Locallastchangedat;
+}

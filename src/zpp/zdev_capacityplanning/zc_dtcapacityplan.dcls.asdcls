@@ -1,0 +1,6 @@
+@EndUserText.label: 'ZC_DTCAPACITYPLAN'
+@MappingRole: true
+define role ZC_DTCAPACITYPLAN {
+  grant select on ZC_DTCAPACITYPLAN
+  where INHERITING CONDITIONS FROM ENTITY ZR_DTCAPACITYPLAN REPLACING { ROOT WITH _BaseEntity };
+}

@@ -1,0 +1,6 @@
+@EndUserText.label: 'ZC_WORKORD_CBO'
+@MappingRole: true
+define role ZC_WORKORD_CBO {
+  grant select on ZC_WORKORD_CBO
+  where INHERITING CONDITIONS FROM ENTITY ZR_WORKORD_CBO REPLACING { ROOT WITH _BaseEntity };
+}

@@ -1,0 +1,36 @@
+{
+  "formatVersion": "2",
+  "header": {
+    "description": "An SAP Fiori application.",
+    "originalLanguage": "en",
+    "abapLanguageVersion": "cloudDevelopment"
+  },
+  "generalInformation": {
+    "appType": "ui5",
+    "catalogId": "SAP_TC_UI5_REPO_UIAD",
+    "targetMappingTitle": "Auto Bill Passing"
+  },
+  "ui5AppDetails": {
+    "appId": "automiro"
+  },
+  "navigation": {
+    "targetMappingId": "UI5R_3948E768BDA586AF7F9BF2D808F215CA5435E86C_TM",
+    "semanticObject": "autobillpassing",
+    "action": "autoMIRO",
+    "desktop": true,
+    "tablet": true,
+    "phone": true
+  },
+  "tiles": [
+    {
+      "id": "UI5R_3948E768BDA586AF7F9BF2D808F215CA5435E86C_AL",
+      "tileType": "static",
+      "isDefault": true,
+      "standard": {
+        "title": "Auto Bill Passing",
+        "subtitle": "FI",
+        "icon": "sap-icon://per-diem"
+      }
+    }
+  ]
+}

@@ -1,0 +1,183 @@
+@Metadata.layer: #CORE
+@UI.headerInfo.title.type: #STANDARD
+@UI.headerInfo.title.value: 'Pono'
+@UI.headerInfo.description.type: #STANDARD
+@UI.headerInfo.description.value: 'Pono'
+annotate view ZC_PURCH_OP_I with
+{
+  @EndUserText.label: 'UUID'
+  @UI.identification: [ {
+    position: 10 , 
+    label: 'UUID'
+  } ]
+  @UI.lineItem: [ {
+    position: 10 , 
+    label: 'UUID'
+  } ]
+  @UI.selectionField: [ {
+    position: 10 
+  } ]
+  UUID;
+  
+  @UI.facet: [ {
+    label: 'General Information', 
+    id: 'GeneralInfo', 
+    purpose: #STANDARD, 
+    position: 20 , 
+    type: #IDENTIFICATION_REFERENCE
+  } ]
+  @UI.identification: [ {
+    position: 20 
+  } ]
+  @UI.lineItem: [ {
+    position: 20 
+  } ]
+  @UI.selectionField: [ {
+    position: 20 
+  } ]
+  Pono;
+  
+  @UI.identification: [ {
+    position: 30 
+  } ]
+  @UI.lineItem: [ {
+    position: 30 
+  } ]
+  @UI.selectionField: [ {
+    position: 30 
+  } ]
+  Polineitem;
+  
+  @EndUserText.label: 'Operationsrno'
+  @UI.identification: [ {
+    position: 40 , 
+    label: 'Operationsrno'
+  } ]
+  @UI.lineItem: [ {
+    position: 40 , 
+    label: 'Operationsrno'
+  } ]
+  @UI.selectionField: [ {
+    position: 40 
+  } ]
+  Operationsrno;
+  
+  @EndUserText.label: 'Operation'
+  @UI.identification: [ {
+    position: 50 , 
+    label: 'Operation'
+  } ]
+  @UI.lineItem: [ {
+    position: 50 , 
+    label: 'Operation'
+  } ]
+  @UI.selectionField: [ {
+    position: 50 
+  } ]
+  Operation;
+  
+  @UI.identification: [ {
+    position: 60 
+  } ]
+  @UI.lineItem: [ {
+    position: 60 
+  } ]
+  @UI.selectionField: [ {
+    position: 60 
+  } ]
+  Material;
+  
+  @EndUserText.label: 'Operationrate'
+  @UI.identification: [ {
+    position: 70 , 
+    label: 'Operationrate'
+  } ]
+  @UI.lineItem: [ {
+    position: 70 , 
+    label: 'Operationrate'
+  } ]
+  @UI.selectionField: [ {
+    position: 70 
+  } ]
+  Operationrate;
+  
+  @UI.identification: [ {
+    position: 80 
+  } ]
+  @UI.lineItem: [ {
+    position: 80 
+  } ]
+  @UI.selectionField: [ {
+    position: 80 
+  } ]
+  Castingvendor;
+  
+  @EndUserText.label: 'Boringweight'
+  @UI.identification: [ {
+    position: 90 , 
+    label: 'Boringweight'
+  } ]
+  @UI.lineItem: [ {
+    position: 90 , 
+    label: 'Boringweight'
+  } ]
+  @UI.selectionField: [ {
+    position: 90 
+  } ]
+  Boringweight;
+  
+  @UI.identification: [ {
+    position: 100 
+  } ]
+  @UI.lineItem: [ {
+    position: 100 
+  } ]
+  @UI.selectionField: [ {
+    position: 100 
+  } ]
+  UOM;
+  
+  @UI.identification: [ {
+    position: 110 
+  } ]
+  @UI.lineItem: [ {
+    position: 110 
+  } ]
+  @UI.selectionField: [ {
+    position: 110 
+  } ]
+  Createdby;
+  
+  @UI.identification: [ {
+    position: 120 
+  } ]
+  @UI.lineItem: [ {
+    position: 120 
+  } ]
+  @UI.selectionField: [ {
+    position: 120 
+  } ]
+  Createdat;
+  
+  @UI.identification: [ {
+    position: 130 
+  } ]
+  @UI.lineItem: [ {
+    position: 130 
+  } ]
+  @UI.selectionField: [ {
+    position: 130 
+  } ]
+  Lastchangedby;
+  
+  @UI.identification: [ {
+    position: 140 
+  } ]
+  @UI.lineItem: [ {
+    position: 140 
+  } ]
+  @UI.selectionField: [ {
+    position: 140 
+  } ]
+  Lastchangedat;
+}

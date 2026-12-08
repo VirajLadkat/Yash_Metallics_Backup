@@ -1,0 +1,58 @@
+managed implementation in class ZBP_R_DTLOSSORDCONF unique;
+strict ( 2 );
+with draft;
+extensible;
+define behavior for ZR_LOSSORDCONF alias ZrLossordconf
+persistent table ZDT_LOSSORDCONF
+extensible
+draft table ZLOSSORDCONF_D
+etag master Locallastchangedat
+lock master total etag Locallastchangedat
+authorization master( global )
+{
+  field ( mandatory : create )
+   Productionorderno1,
+   Operationno,
+   Workcenter;
+
+  field ( readonly )
+   Createdat,
+   Createdby,
+   Lastchangedby,
+   Lastchangedat,
+   Locallastchangedat;
+
+  field ( readonly : update )
+   Productionorderno1,
+   Operationno,
+   Workcenter;
+
+
+  create;
+  update;
+  delete;
+
+  draft action Activate optimized;
+  draft action Discard;
+  draft action Edit;
+  draft action Resume;
+  draft determine action Prepare;
+
+  mapping for ZDT_LOSSORDCONF corresponding extensible
+  {
+    Productionorderno1 = PRODUCTIONORDERNO1;
+    Operationno = OPERATIONNO;
+    Workcenter = WORKCENTER;
+    Confirmationno = CONFIRMATIONNO;
+    Confirmationgroup = CONFIRMATIONGROUP;
+    Lossname = LOSSNAME;
+    Losstime = LOSSTIME;
+    Remark = REMARK;
+    Createdat = CREATEDAT;
+    Createdby = CREATEDBY;
+    Lastchangedby = LASTCHANGEDBY;
+    Lastchangedat = LASTCHANGEDAT;
+    Locallastchangedat = LOCALLASTCHANGEDAT;
+  }
+
+}

@@ -1,0 +1,11 @@
+@EndUserText: {
+  label: 'Service Definition for ZC_GST_TAX_RATE'
+}
+@ObjectModel: {
+  leadingEntity: {
+    name: 'ZC_GST_TAX_RATE'
+  }
+}
+define service ZSD_GST_TAX_RATE_O4 provider contracts odata_v4_ui {
+  expose ZC_GST_TAX_RATE;
+}

@@ -1,0 +1,8 @@
+@EndUserText.label: 'Service Definiton for Job Work Challan SD'
+define service ZSB_DELIVERY_CHALLAN {
+  expose ZI_JOB_WORK_CHALLAN;
+  expose I_Plant;
+  expose I_CompanyCodeStdVH;
+  expose ZR_CHALLANNO_VH;
+  expose ZR_CHALLAN_CUSTOMER_VH;
+}

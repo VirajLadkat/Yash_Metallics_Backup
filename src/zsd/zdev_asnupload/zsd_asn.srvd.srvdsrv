@@ -1,0 +1,6 @@
+@EndUserText.label: 'ASN Upload Service Definition'
+define service ZSD_ASN {
+  expose ZI_ASN;
+  expose ZI_BillingDocument;
+  expose ZI_LRNO;
+}

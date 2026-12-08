@@ -1,0 +1,142 @@
+@Metadata.layer: #CORE
+@UI.headerInfo.title.type: #STANDARD
+@UI.headerInfo.title.value: 'UUID'
+@UI.headerInfo.description.type: #STANDARD
+@UI.headerInfo.description.value: 'UUID'
+annotate view ZC_ORDERLOSSC with
+{
+  @EndUserText.label: 'UUID'
+  @UI.facet: [ {
+    label: 'General Information', 
+    id: 'GeneralInfo', 
+    purpose: #STANDARD, 
+    position: 10 , 
+    type: #IDENTIFICATION_REFERENCE
+  } ]
+  @UI.identification: [ {
+    position: 10 , 
+    label: 'UUID'
+  } ]
+  @UI.lineItem: [ {
+    position: 10 , 
+    label: 'UUID'
+  } ]
+  @UI.selectionField: [ {
+    position: 10 
+  } ]
+  UUID;
+  
+  @EndUserText.label: 'Cuuid'
+  @UI.identification: [ {
+    position: 20 , 
+    label: 'Cuuid'
+  } ]
+  @UI.lineItem: [ {
+    position: 20 , 
+    label: 'Cuuid'
+  } ]
+  @UI.selectionField: [ {
+    position: 20 
+  } ]
+  Cuuid;
+  
+  @EndUserText.label: 'Lossname'
+  @UI.identification: [ {
+    position: 30 , 
+    label: 'Lossname'
+  } ]
+  @UI.lineItem: [ {
+    position: 30 , 
+    label: 'Lossname'
+  } ]
+  @UI.selectionField: [ {
+    position: 30 
+  } ]
+  Lossname;
+  
+  @EndUserText.label: 'Losstime'
+  @UI.identification: [ {
+    position: 40 , 
+    label: 'Losstime'
+  } ]
+  @UI.lineItem: [ {
+    position: 40 , 
+    label: 'Losstime'
+  } ]
+  @UI.selectionField: [ {
+    position: 40 
+  } ]
+  Losstime;
+  
+  @EndUserText.label: 'Remark'
+  @UI.identification: [ {
+    position: 50 , 
+    label: 'Remark'
+  } ]
+  @UI.lineItem: [ {
+    position: 50 , 
+    label: 'Remark'
+  } ]
+  @UI.selectionField: [ {
+    position: 50 
+  } ]
+  Remark;
+  
+  @UI.identification: [ {
+    position: 60 
+  } ]
+  @UI.lineItem: [ {
+    position: 60 
+  } ]
+  @UI.selectionField: [ {
+    position: 60 
+  } ]
+  CreatedBy;
+  
+  @UI.identification: [ {
+    position: 70 
+  } ]
+  @UI.lineItem: [ {
+    position: 70 
+  } ]
+  @UI.selectionField: [ {
+    position: 70 
+  } ]
+  CreatedAt;
+  
+  @UI.identification: [ {
+    position: 80 
+  } ]
+  @UI.lineItem: [ {
+    position: 80 
+  } ]
+  @UI.selectionField: [ {
+    position: 80 
+  } ]
+  LastChangedBy;
+  
+  @UI.identification: [ {
+    position: 90 
+  } ]
+  @UI.lineItem: [ {
+    position: 90 
+  } ]
+  @UI.selectionField: [ {
+    position: 90 
+  } ]
+  LastChangedAt;
+  
+  @EndUserText.label: '_BaseEntity'
+  @UI.identification: [ {
+    position: 100 , 
+    label: '_BaseEntity'
+  } ]
+  @UI.lineItem: [ {
+    position: 100 , 
+    label: '_BaseEntity'
+  } ]
+  @UI.selectionField: [ {
+    position: 100 
+  } ]
+  _BaseEntity;
+}

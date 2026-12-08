@@ -1,0 +1,14 @@
+@EndUserText: {
+  label: 'Service Definition for ZC_HEAT_PRD_ORDER'
+}
+@ObjectModel: {
+  leadingEntity: {
+    name: 'ZC_HEAT_PRD_ORDER'
+  }
+}
+define service ZUI_HEAT_PRD_ORDER_O4
+  provider contracts odata_v4_ui {
+  expose ZC_HEAT_PRD_ORDER;
+  expose I_ProductPlantBasic as ProductPlantData;
+  expose ZI_BomData          as BomData;
+}

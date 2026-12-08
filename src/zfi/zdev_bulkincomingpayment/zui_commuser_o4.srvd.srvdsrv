@@ -1,0 +1,11 @@
+@EndUserText: {
+  label: 'Service Definition for ZC_COMMUSER'
+}
+@ObjectModel: {
+  leadingEntity: {
+    name: 'ZC_COMMUSER'
+  }
+}
+define service ZUI_COMMUSER_O4 provider contracts odata_v4_ui {
+  expose ZC_COMMUSER;
+}

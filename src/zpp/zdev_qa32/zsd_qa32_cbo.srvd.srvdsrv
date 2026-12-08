@@ -1,0 +1,10 @@
+@EndUserText.label: 'QA32 CBO Service Definition'
+define service ZSD_QA32_CBO {
+  expose ZI_QA32_UsageDecision_CBO;
+  expose ZI_QA32_DefectRecord_CBO;
+  expose ZR_DTCHARGEUSER;
+  expose ZR_DTAPPROVAL;
+  expose zi_approver_cbo;
+  expose ZI_DEFECQTYUD;
+  expose ZI_QA32_Status_CBO;
+}

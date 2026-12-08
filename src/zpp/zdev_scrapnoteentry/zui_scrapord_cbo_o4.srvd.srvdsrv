@@ -1,0 +1,11 @@
+@EndUserText: {
+  label: 'Service Definition for ZC_SCRAPORD_CBO'
+}
+@ObjectModel: {
+  leadingEntity: {
+    name: 'ZC_SCRAPORD_CBO'
+  }
+}
+define service ZUI_SCRAPORD_CBO_O4 provider contracts odata_v4_ui {
+  expose ZC_SCRAPORD_CBO;
+}

@@ -1,0 +1,6 @@
+@EndUserText.label: 'ZC_DTCUSTRETURN'
+@MappingRole: true
+define role ZC_DTCUSTRETURN {
+  grant select on ZC_DTCUSTRETURN
+  where INHERITING CONDITIONS FROM ENTITY ZR_DTCUSTRETURN REPLACING { ROOT WITH _BaseEntity };
+}

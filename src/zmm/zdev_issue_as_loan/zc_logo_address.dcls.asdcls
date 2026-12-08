@@ -1,0 +1,6 @@
+@EndUserText.label: 'ZC_LOGO_ADDRESS'
+@MappingRole: true
+define role ZC_LOGO_ADDRESS {
+  grant select on ZC_LOGO_ADDRESS
+  where INHERITING CONDITIONS FROM ENTITY ZR_LOGO_ADDRESS REPLACING { ROOT WITH _BaseEntity };
+}

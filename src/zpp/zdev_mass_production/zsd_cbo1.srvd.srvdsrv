@@ -1,0 +1,11 @@
+@EndUserText: {
+  label: 'Service Definition for ZC_CBO1'
+}
+@ObjectModel: {
+  leadingEntity: {
+    name: 'ZC_CBO1'
+  }
+}
+define service ZSD_CBO1 provider contracts odata_v4_ui {
+  expose ZC_CBO1;
+}

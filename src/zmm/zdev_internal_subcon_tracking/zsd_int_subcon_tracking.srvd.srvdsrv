@@ -1,0 +1,5 @@
+@EndUserText.label: 'Service Definiton for Internal Subcon Tracking Report'
+define service ZSD_INT_SUBCON_TRACKING {
+  expose ZI_MATE_STOCK as FettMaterial;
+  expose I_Supplier_VH;
+}

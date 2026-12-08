@@ -1,0 +1,62 @@
+@Metadata.layer: #CUSTOMER
+@UI.headerInfo:
+{
+  typeName       : 'TOOLINGBOM Header',
+  typeNamePlural : 'TOOLINGBOM Headers',
+  title          : { type: #STANDARD, value: 'product' },
+  description    : { type: #STANDARD, value: 'productdescription' }
+}
+annotate entity ZC_TOOLINGBOM with
+{
+  @UI.facet: [
+      {
+        id            : 'HeaderInfo',
+        type          : #IDENTIFICATION_REFERENCE,
+        label         : 'Header Information',
+        position      : 10
+      },
+      {
+        id            : 'BOMComponent',
+        type          : #LINEITEM_REFERENCE,
+        label         : 'ToolingBOM Component',
+        position      : 20,
+        targetElement : '_BOMComponent'
+      }
+      ]
+  @UI.identification: [ { position: 10 } ]
+  @UI.lineItem: [ { position: 10 } ]
+  Headerid;
+
+  @UI.identification: [ { position: 20 } ]
+  @UI.lineItem: [ { position: 20 } ]
+  Bomno;
+
+  @UI.identification: [ { position: 30 } ]
+  @UI.lineItem: [ { position: 30 } ]
+  Product;
+
+  @UI.identification: [ { position: 40 } ]
+  @UI.lineItem: [ { position: 40 } ]
+  Productdescription;
+
+  @UI.identification: [ { position: 50 } ]
+  @UI.lineItem: [ { position: 50 } ]
+  Plant;
+
+  @UI.identification: [ { position: 60 } ]
+  @UI.lineItem: [ { position: 60 } ]
+  Createdat;
+
+  @UI.identification: [ { position: 70 } ]
+  @UI.lineItem: [ { position: 70 } ]
+  Createdby;
+
+  @UI.identification: [ { position: 80 } ]
+  @UI.lineItem: [ { position: 80 } ]
+  Lastchangedby;
+
+  @UI.identification: [ { position: 90 } ]
+  @UI.lineItem: [ { position: 90 } ]
+  Lastchangedat;
+
+}

@@ -1,0 +1,66 @@
+@Metadata.layer: #CUSTOMER
+@UI.headerInfo: {
+  typeName: 'Bank Reconciliation',
+  typeNamePlural: 'Bank Reconciliation'
+}
+annotate view ZC_BANKRECO_REPORT with
+{
+  @UI.hidden: false
+  @UI.selectionField: [{ position: 29 }]
+  CompanyCode;
+
+  @UI.lineItem: [{ position: 20, label: 'Document Number' }]
+  @UI.selectionField: [{ position: 30 }]
+  @EndUserText.label: 'Document Number'
+  AccountingDocument;
+
+  @UI.hidden: true
+  FiscalYear;
+
+  @UI.hidden: true
+  AccountingDocumentItem;
+
+  @UI.lineItem: [{ position: 10, label: 'Particulars' }]
+  @EndUserText.label: 'Particulars'
+  Particulars;
+
+  @UI.lineItem: [{ position: 15, label: 'House Bank' }]
+  @UI.selectionField: [{ position: 10 }]
+  @EndUserText.label: 'House Bank'
+  HouseBank;
+
+  @UI.lineItem: [{ position: 30, label: 'Clearing Date' }]
+  @UI.selectionField: [{ position: 40 }]
+  @EndUserText.label: 'Clearing Date'
+  ClearingDate;
+
+  @UI.lineItem: [{ position: 40, label: 'Posting Date' }]
+  @UI.selectionField: [{ position: 20 }]
+  @EndUserText.label: 'Posting Date'
+  PostingDate;
+
+  @UI.lineItem: [{ position: 50, label: 'Assignment Reference' }]
+  @UI.selectionField: [{ position: 50 }]
+  @EndUserText.label: 'Assignment Reference'
+  AssignmentReference;
+
+  @UI.lineItem: [{ position: 60, label: 'D/C' }]
+  @EndUserText.label: 'D/C'
+  DebitCreditCode;
+
+  @UI.hidden: true
+  TransactionCurrency;
+
+  @UI.lineItem: [{ position: 70, label: 'Payments' }]
+  @EndUserText.label: 'Payments'
+  Payments;
+
+  @UI.lineItem: [{ position: 80, label: 'Receipts' }]
+  @EndUserText.label: 'Receipts'
+  Receipts;
+
+  @UI.lineItem: [{ position: 90, label: 'Status' }]
+  @UI.selectionField: [{ position: 60 }]
+  @EndUserText.label: 'Status'
+  ClearingStatus;
+}

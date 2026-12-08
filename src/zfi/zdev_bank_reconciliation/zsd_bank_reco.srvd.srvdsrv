@@ -1,0 +1,6 @@
+@EndUserText.label: 'Bank Reconciliation Service Definition'
+define service ZSD_BANK_RECO {
+  expose ZI_BANKRECO_DETAILS;
+  expose ZI_HOUSEBANK_DETAILS;
+  expose ZI_JOURNALENTRYCLOSINGB;
+}

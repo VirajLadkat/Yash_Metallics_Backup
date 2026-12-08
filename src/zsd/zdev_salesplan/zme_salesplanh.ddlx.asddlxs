@@ -1,0 +1,96 @@
+@Metadata.layer: #CUSTOMER
+@UI.headerInfo:
+{
+  typeName       : 'Sales Plan Header',
+  typeNamePlural : 'Sales Plan Header',
+  title          : { type: #STANDARD, value: 'customer' },
+  description    : { type: #STANDARD, value: 'customername' }
+}
+annotate entity ZC_SALESPLANH with
+{
+
+  @UI.facet: [
+        {
+          id            : 'SalesPlanHeader',
+          type          : #IDENTIFICATION_REFERENCE,
+          label         : 'Header Information',
+          position      : 10
+        },
+        {
+          id            : 'SalesPlanItem',
+          type          : #LINEITEM_REFERENCE,
+          label         : 'Sales Plan Items',
+          position      : 20,
+          targetElement : '_SalesItem'
+        }
+        ]
+
+  @UI.identification: [ { position: 10 } ]
+  @UI.lineItem: [ { position: 10 } ]
+  Uuid;
+
+  @UI.identification: [ { position: 20 } ]
+  @UI.lineItem: [ { position: 20 } ]
+  Scheduleno;
+
+  @UI.identification: [ { position: 30 } ]
+  @UI.lineItem: [ { position: 30 } ]
+  Creationdate;
+
+  @UI.identification: [ { position: 40 } ]
+  @UI.lineItem: [ { position: 40 } ]
+  Customer;
+
+  @UI.identification: [ { position: 50 } ]
+  @UI.lineItem: [ { position: 50 } ]
+  Customername;
+
+  @UI.identification: [ { position: 60 } ]
+  @UI.lineItem: [ { position: 60 } ]
+  Referenceno;
+
+  @UI.identification: [ { position: 70 } ]
+  @UI.lineItem: [ { position: 70 } ]
+  Referencedate;
+
+  @UI.identification: [ { position: 80 } ]
+  @UI.lineItem: [ { position: 80 } ]
+  Salestype;
+
+  @UI.identification: [ { position: 90 } ]
+  @UI.lineItem: [ { position: 90 } ]
+  Schedulemonth;
+
+ @UI.identification: [ { position: 100 } ]
+  @UI.lineItem: [ { position: 100 } ]
+  SalesPlanMonth;
+  
+  @UI.identification: [ { position: 110 } ]
+  @UI.lineItem: [ { position: 110 } ]
+  TotalScheduleQty;
+
+  @UI.identification: [ { position: 120 } ]
+  @UI.lineItem: [ { position: 120 } ]
+  TotalPlannedQty;
+
+  @UI.identification: [ { position: 130 } ]
+  @UI.lineItem: [ { position: 130 } ]
+  Remarks;
+
+  @UI.identification: [ { position: 140 } ]
+  @UI.lineItem: [ { position: 140 } ]
+  Createdat;
+
+  @UI.identification: [ { position: 150 } ]
+  @UI.lineItem: [ { position: 150 } ]
+  Createdby;
+
+  @UI.identification: [ { position: 160 } ]
+  @UI.lineItem: [ { position: 160 } ]
+  Lastchangedby;
+
+  @UI.identification: [ { position: 170 } ]
+  @UI.lineItem: [ { position: 170 } ]
+  Lastchangedat;
+
+}

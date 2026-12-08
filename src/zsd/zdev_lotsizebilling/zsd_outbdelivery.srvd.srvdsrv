@@ -1,0 +1,7 @@
+@EndUserText.label: 'Service definition for  Outbound delivery'
+define service ZSD_outbdelivery {
+  expose I_OutboundDelivery;
+  expose ZI_SPLIT_BILLING   as deliveryData;
+  expose I_Customer_VH      as customerValueHelp;
+  expose I_Plant            as Plants;
+}

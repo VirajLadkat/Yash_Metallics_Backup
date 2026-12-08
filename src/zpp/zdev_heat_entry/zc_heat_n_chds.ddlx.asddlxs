@@ -1,0 +1,207 @@
+@Metadata.layer: #CORE
+@UI.headerInfo.title.type: #STANDARD
+@UI.headerInfo.title.value: 'UUID'
+@UI.headerInfo.description.type: #STANDARD
+@UI.headerInfo.description.value: 'UUID'
+annotate view ZC_HEAT_N_CHDS with
+{
+  @EndUserText.label: 'UUID'
+  @UI.facet: [ {
+    label: 'General Information',
+    id: 'GeneralInfo',
+    purpose: #STANDARD,
+    position: 10 ,
+    type: #IDENTIFICATION_REFERENCE
+  } ]
+  @UI.identification: [ {
+    position: 10 ,
+    label: 'UUID'
+  } ]
+  @UI.lineItem: [ {
+    position: 10 ,
+    label: 'UUID'
+  } ]
+  @UI.selectionField: [ {
+    position: 10
+  } ]
+  UUID;
+
+  @EndUserText.label: 'Cuuid'
+  @UI.identification: [ {
+    position: 20 ,
+    label: 'Cuuid'
+  } ]
+  @UI.lineItem: [ {
+    position: 20 ,
+    label: 'Cuuid'
+  } ]
+  @UI.selectionField: [ {
+    position: 20
+  } ]
+  Cuuid;
+
+ @EndUserText.label: 'Heatno'
+  @UI.identification: [ {
+    position: 21 ,
+    label: 'Heatno1'
+  } ]
+  @UI.lineItem: [ {
+    position: 21 ,
+    label: 'Heatno1'
+  } ]
+  @UI.selectionField: [ {
+    position: 21
+  } ]
+  Heatno1;
+
+ @EndUserText.label: 'Date'
+  @UI.identification: [ {
+    position: 22 ,
+    label: 'Date'
+  } ]
+  @UI.lineItem: [ {
+    position: 22 ,
+    label: 'Date'
+  } ]
+  @UI.selectionField: [ {
+    position: 22
+  } ]
+  Date1;
+
+  @EndUserText.label: 'Serial_No'
+  @UI.identification: [ {
+    position: 30 ,
+    label: 'Serial_No'
+  } ]
+  @UI.lineItem: [ {
+    position: 30 ,
+    label: 'Serial_No'
+  } ]
+  @UI.selectionField: [ {
+    position: 30
+  } ]
+  Serialno1;
+
+  @EndUserText.label: 'Chargemixcomponent'
+  @UI.identification: [ {
+    position: 40 ,
+    label: 'Chargemixcomponent'
+  } ]
+  @UI.lineItem: [ {
+    position: 40 ,
+    label: 'Chargemixcomponent'
+  } ]
+  @UI.selectionField: [ {
+    position: 40
+  } ]
+  Chargemixcomponent1;
+
+  @EndUserText.label: 'Cmixcompdesc'
+  @UI.identification: [ {
+    position: 50 ,
+    label: 'Cmixcompdesc1'
+  } ]
+  @UI.lineItem: [ {
+    position: 50 ,
+    label: 'Cmixcompdesc'
+  } ]
+  @UI.selectionField: [ {
+    position: 50
+  } ]
+  Cmixcompdesc1;
+
+  @EndUserText.label: 'Component_Qty'
+  @UI.identification: [ {
+    position: 60 ,
+    label: 'Component_Qty'
+  } ]
+  @UI.lineItem: [ {
+    position: 60 ,
+    label: 'Component_Qty'
+  } ]
+  @UI.selectionField: [ {
+    position: 60
+  } ]
+  Componentqty1;
+
+  @UI.identification: [ {
+    position: 70
+  } ]
+  @UI.lineItem: [ {
+    position: 70
+  } ]
+  @UI.selectionField: [ {
+    position: 70
+  } ]
+  Componentunit1;
+
+  @UI.identification: [ {
+    position: 80
+  } ]
+  @UI.lineItem: [ {
+    position: 80
+  } ]
+  @UI.selectionField: [ {
+    position: 80
+  } ]
+  CreatedBy;
+
+  @UI.identification: [ {
+    position: 90
+  } ]
+  @UI.lineItem: [ {
+    position: 90
+  } ]
+  @UI.selectionField: [ {
+    position: 90
+  } ]
+  CreatedAt;
+
+  @UI.identification: [ {
+    position: 100
+  } ]
+  @UI.lineItem: [ {
+    position: 100
+  } ]
+  @UI.selectionField: [ {
+    position: 100
+  } ]
+  LastChangedBy;
+
+  @UI.identification: [ {
+    position: 110
+  } ]
+  @UI.lineItem: [ {
+    position: 110
+  } ]
+  @UI.selectionField: [ {
+    position: 110
+  } ]
+  LastChangedAt;
+
+  @UI.identification: [ {
+    position: 111
+  } ]
+  @UI.lineItem: [ {
+    position: 111
+  } ]
+  @UI.selectionField: [ {
+    position: 111
+  } ]
+  StorageLocation;
+
+
+  @EndUserText.label: '_BaseEntity'
+  @UI.identification: [ {
+    position: 120 ,
+    label: '_BaseEntity'
+  } ]
+  @UI.lineItem: [ {
+    position: 120 ,
+    label: '_BaseEntity'
+  } ]
+  @UI.selectionField: [ {
+    position: 120
+  } ]
+  _BaseEntity;
+}

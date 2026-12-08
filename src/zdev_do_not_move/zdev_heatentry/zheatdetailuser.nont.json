@@ -1,0 +1,11 @@
+{
+  "formatVersion": "1",
+  "header": {
+    "description": "SAP Object Node Type ZHEATDETAILUSER",
+    "originalLanguage": "en",
+    "abapLanguageVersion": "cloudDevelopment"
+  },
+  "name": "ZHEATDETAILUSER",
+  "sapObjectType": "ZHEATDETAILUSER",
+  "rootNode": true
+}

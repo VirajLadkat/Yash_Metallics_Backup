@@ -1,0 +1,13 @@
+@EndUserText.label: 'CUSTOMER_SCRAP_POSTING Service Definition'
+define service ZSD_CUSTOMER_SCRAP_POSTING {
+  expose ZI_REWORKORDERTRANSFER3;
+  expose ZI_CustomerReturnData;
+  expose ZI_SCRAPTRANSFERTOUNRESPD;
+  expose ZI_ScrapTransUnStock2;
+  expose ZI_StockTransferReworkMat;
+  expose ZI_ReworkOrderTransfer4AP;
+  expose ZI_ScrapTransfertoUnrestr;
+  expose ZI_SCRPTOUNSTOK;
+  expose ZI_CUSTRETURN;
+  expose ZI_REWORKPROD;
+}

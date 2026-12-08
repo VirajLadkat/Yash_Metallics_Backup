@@ -1,0 +1,11 @@
+@EndUserText: {
+  label: 'Service Definition for ZC_WORKORD_CBO'
+}
+@ObjectModel: {
+  leadingEntity: {
+    name: 'ZC_WORKORD_CBO'
+  }
+}
+define service ZUI_DTWORKORD_CBO_O4 provider contracts odata_v4_ui {
+  expose ZC_WORKORD_CBO;
+}

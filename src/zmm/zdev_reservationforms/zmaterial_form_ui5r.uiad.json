@@ -1,0 +1,35 @@
+{
+  "formatVersion": "2",
+  "header": {
+    "description": "An SAP Fiori application.",
+    "originalLanguage": "en",
+    "abapLanguageVersion": "cloudDevelopment"
+  },
+  "generalInformation": {
+    "appType": "ui5",
+    "catalogId": "SAP_TC_UI5_REPO_UIAD",
+    "targetMappingTitle": "Material Issue"
+  },
+  "ui5AppDetails": {
+    "appId": "zmaterialwiseprint.reservationmaterialwise"
+  },
+  "navigation": {
+    "targetMappingId": "ZMATERIAL_FORM_UI5R_TM",
+    "semanticObject": "material_reservation",
+    "action": "Print",
+    "desktop": true,
+    "tablet": true,
+    "phone": true
+  },
+  "tiles": [
+    {
+      "id": "ZMATERIAL_FORM_UI5R_AL",
+      "tileType": "static",
+      "isDefault": true,
+      "standard": {
+        "title": "Material Issue",
+        "subtitle": "Print"
+      }
+    }
+  ]
+}

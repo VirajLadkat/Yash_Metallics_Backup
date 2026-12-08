@@ -1,0 +1,62 @@
+//projection implementation in class ZBP_C_DISPMEMO_CBO unique;
+//strict ( 2 );
+//extensible;
+//use draft;
+//use side effects;
+//define behavior for ZC_DISPMEMO_CBO alias ZcDispmemoCbo
+//extensible
+//use etag
+//{
+//  use create;
+//  use update;
+//  use delete;
+//
+//  use action Edit;
+//  use action Activate;
+//  use action Discard;
+//  use action Resume;
+//  use action Prepare;
+//
+//}
+projection implementation in class ZBP_C_DISPMEMO_CBO unique;
+strict ( 2 );
+extensible;
+use draft;
+use side effects;
+
+define behavior for ZC_DISPMEMO_CBO alias ZcDispmemoCbo
+extensible
+use etag
+{
+  use create;
+  use update;
+  use delete;
+
+  use action Edit;
+  use action Activate;
+  use action Discard;
+  use action Resume;
+  use action Prepare;
+
+  use association _Item { create; with draft; }
+}
+
+define behavior for ZC_DISPMEMO_ITM alias ZcDispmemoItm
+use etag
+{
+  use update;
+  use delete;
+
+  use association _header { with draft; }
+  use association _process { create; with draft; }
+}
+
+define behavior for ZC_DISPMEMO_PRC alias ZcDispmemoPrc
+use etag
+{
+  use update;
+  use delete;
+
+  use association _Item { with draft; }
+  use association _Header { with draft; }
+}

@@ -1,0 +1,6 @@
+@EndUserText.label: 'ZC_COMMUSER'
+@MappingRole: true
+define role ZC_COMMUSER {
+  grant select on ZC_COMMUSER
+  where INHERITING CONDITIONS FROM ENTITY ZR_COMMUSER REPLACING { ROOT WITH _BaseEntity };
+}

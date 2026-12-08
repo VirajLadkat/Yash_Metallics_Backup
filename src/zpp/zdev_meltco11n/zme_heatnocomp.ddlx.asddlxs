@@ -1,0 +1,46 @@
+@Metadata.layer: #CUSTOMER
+@UI.headerInfo:
+{
+  typeName       : 'Heat Component',
+  typeNamePlural : 'Heat Component',
+  title          : { type: #STANDARD, value: 'Serialno1' },
+  description    : { type: #STANDARD, value: 'Serialno1' }
+}
+annotate entity ZC_HEATNOCOMP with
+{
+@UI.facet: [
+    {
+      id       : 'ItemInfo',
+      type     : #IDENTIFICATION_REFERENCE,
+      label    : 'Heat Component',
+      position : 10
+    }
+   ]
+  @UI.identification: [{ position: 10, label: 'Header ID' }]
+  @UI.lineItem: [{ position: 10, label: 'Header ID' }]
+  Headerid;
+
+  @UI.identification: [{ position: 20, label: 'Child ID' }]
+  @UI.lineItem: [{ position: 20, label: 'Child ID' }]
+  Childid;
+
+  @UI.identification: [{ position: 30, label: 'Serial Number' }]
+  @UI.lineItem: [{ position: 30, label: 'Serial Number' }]
+  Serialno1;
+
+  @UI.identification: [{ position: 40, label: 'Charge Mix Component' }]
+  @UI.lineItem: [{ position: 40, label: 'Charge Mix Component' }]
+  Chargemixcomponent1;
+
+  @UI.identification: [{ position: 50, label: 'Component Description' }]
+  @UI.lineItem: [{ position: 50, label: 'Component Description' }]
+  Cmixcompdesc1;
+
+  @UI.identification: [{ position: 60, label: 'Component Quantity' }]
+  @UI.lineItem: [{ position: 60, label: 'Component Quantity' }]
+  Componentqty1;
+
+  @UI.identification: [{ position: 70, label: 'Component Unit' }]
+  @UI.lineItem: [{ position: 70, label: 'Component Unit' }]
+  Componentunit1;
+}

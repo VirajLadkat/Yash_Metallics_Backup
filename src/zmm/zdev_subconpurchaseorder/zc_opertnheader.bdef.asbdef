@@ -1,0 +1,33 @@
+projection implementation in class ZBP_C_OPERTNHEADER unique;
+strict ( 2 );
+extensible;
+use draft;
+use side effects;
+define behavior for ZC_OPERTNHEADER alias ZcOpertnheader
+extensible
+use etag
+{
+  use create;
+  use update;
+  use delete;
+
+  use action Edit;
+  use action Activate;
+  use action Discard;
+  use action Resume;
+  use action Prepare;
+  use action UploadExcel ;
+  use association _Operations { create; with draft; }
+
+}
+define behavior for ZC_OPERTNITEM alias ZcOpertnitem
+
+{
+//  use create;
+  use update;
+  use delete;
+
+
+  use association _Head { with draft; }
+
+}

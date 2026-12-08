@@ -1,0 +1,42 @@
+{
+  "formatVersion": "1",
+  "header": {
+    "description": "QA32 Status - Customer Data Browser Object",
+    "originalLanguage": "en",
+    "abapLanguageVersion": "cloudDevelopment"
+  },
+  "generalInformation": {
+    "objectType": "DDLS",
+    "objectName": "ZI_QA32_STATUS_CBO"
+  },
+  "fields": [
+    {
+      "name": "CREATEDAT",
+      "nature": "general"
+    },
+    {
+      "name": "CREATEDBY",
+      "nature": "general"
+    },
+    {
+      "name": "LASTCHANGEDBY",
+      "nature": "general"
+    },
+    {
+      "name": "LASTCHANGEDAT",
+      "nature": "general"
+    },
+    {
+      "name": "DEFECTRECORD",
+      "nature": "general"
+    },
+    {
+      "name": "RESULTRECORD",
+      "nature": "general"
+    },
+    {
+      "name": "USAGEDECISION",
+      "nature": "general"
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+managed implementation in class ZBP_R_HEAT_COMP unique;
+strict ( 2 );
+with draft;
+extensible;
+define behavior for ZR_HEAT_COMP alias ZrHeatComp
+persistent table ZDT_HEAT_COMP
+extensible
+draft table ZDT_HEAT_COMP_D
+etag master Lastchangedat
+lock master total etag Lastchangedat
+authorization master( global )
+{
+  field ( mandatory : create )
+   Product1;
+
+  field ( readonly )
+   Createdat,
+   Createdby,
+   Lastchangedby,
+   Lastchangedat;
+
+  field ( readonly : update )
+   Product1;
+
+
+  create;
+  update;
+  delete;
+
+  draft action Activate optimized;
+  draft action Discard;
+  draft action Edit;
+  draft action Resume;
+  draft determine action Prepare;
+
+  mapping for ZDT_HEAT_COMP corresponding extensible
+  {
+    Product1 = PRODUCT1;
+    Plant1 = PLANT1;
+    Createdat = CREATEDAT;
+    Createdby = CREATEDBY;
+    Lastchangedby = LASTCHANGEDBY;
+    Lastchangedat = LASTCHANGEDAT;
+    Prodname1 = PRODNAME1;
+    Units1 = UNITS1;
+  }
+
+}

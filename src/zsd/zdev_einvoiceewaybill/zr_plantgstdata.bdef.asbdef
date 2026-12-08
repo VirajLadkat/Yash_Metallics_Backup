@@ -1,0 +1,52 @@
+managed implementation in class ZBP_R_PLANTGSTDATA unique;
+strict ( 2 );
+with draft;
+extensible;
+define behavior for ZR_PLANTGSTDATA alias ZrPlantgstdata
+persistent table ZDT_PLANTGSTDATA
+extensible
+draft table ZPLNTGSTDATA_D
+etag master Locallastchangedat
+lock master total etag Locallastchangedat
+authorization master( global )
+{
+  field ( mandatory : create )
+   Companycode,
+   Plant;
+
+  field ( readonly )
+   Createdat,
+   Createdby,
+   Lastchangedby,
+   Lastchangedat,
+   Locallastchangedat;
+
+  field ( readonly : update )
+   Companycode,
+   Plant;
+
+
+  create;
+  update;
+  delete;
+
+  draft action Activate optimized;
+  draft action Discard;
+  draft action Edit;
+  draft action Resume;
+  draft determine action Prepare;
+
+  mapping for ZDT_PLANTGSTDATA corresponding extensible
+  {
+    Companycode = COMPANYCODE;
+    Plant = PLANT;
+    Gstin = GSTIN;
+    Region = REGION;
+    Createdat = CREATEDAT;
+    Createdby = CREATEDBY;
+    Lastchangedby = LASTCHANGEDBY;
+    Lastchangedat = LASTCHANGEDAT;
+    Locallastchangedat = LOCALLASTCHANGEDAT;
+  }
+
+}

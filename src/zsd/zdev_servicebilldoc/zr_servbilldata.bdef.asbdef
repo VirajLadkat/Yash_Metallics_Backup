@@ -1,0 +1,60 @@
+managed implementation in class ZBP_R_SERVBILLDATA unique;
+strict ( 2 );
+with draft;
+extensible;
+define behavior for ZR_SERVBILLDATA alias ZrServbilldata
+persistent table ZDT_SERVBILLDATA
+extensible
+draft table ZSRVBILLDATA_D
+etag master Lastchangedat
+lock master total etag Locallastchangedat
+authorization master( global )
+{
+  field ( mandatory : create )
+   Serviceorder,
+   Deliveryno,
+   Billingdocument;
+
+  field ( readonly )
+   Createdby,
+   Createdat,
+   Lastchangedby,
+   Lastchangedat,
+   Locallastchangedat;
+
+  field ( readonly : update )
+   Serviceorder,
+   Deliveryno,
+   Billingdocument;
+
+
+  create;
+  update;
+  delete;
+
+  draft action Activate optimized;
+  draft action Discard;
+  draft action Edit;
+  draft action Resume;
+  draft determine action Prepare;
+
+  mapping for ZDT_SERVBILLDATA corresponding extensible
+  {
+    Serviceorder = SERVICEORDER;
+    Deliveryno = DELIVERYNO;
+    Billingdocument = BILLINGDOCUMENT;
+    Customer = CUSTOMER;
+    Material = MATERIAL;
+    Orderdate = ORDERDATE;
+    Billingdate = BILLINGDATE;
+    Orderquantity = ORDERQUANTITY;
+    Orderquantityunit = ORDERQUANTITYUNIT;
+    Billingqty = BILLINGQTY;
+    Createdby = CREATEDBY;
+    Createdat = CREATEDAT;
+    Lastchangedby = LASTCHANGEDBY;
+    Lastchangedat = LASTCHANGEDAT;
+    Locallastchangedat = LOCALLASTCHANGEDAT;
+  }
+
+}

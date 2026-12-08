@@ -1,0 +1,35 @@
+{
+  "formatVersion": "2",
+  "header": {
+    "description": "An SAP Fiori application.",
+    "originalLanguage": "en",
+    "abapLanguageVersion": "cloudDevelopment"
+  },
+  "generalInformation": {
+    "appType": "ui5",
+    "catalogId": "SAP_TC_UI5_REPO_UIAD",
+    "targetMappingTitle": "ZMD61 Planning Report"
+  },
+  "ui5AppDetails": {
+    "appId": "planningreport"
+  },
+  "navigation": {
+    "targetMappingId": "UI5R_61067E70F7F4A24B46BDAF1910D4F233FCF99CD5_TM",
+    "semanticObject": "zmd61planningreport",
+    "action": "display",
+    "desktop": true,
+    "tablet": true,
+    "phone": true
+  },
+  "tiles": [
+    {
+      "id": "UI5R_61067E70F7F4A24B46BDAF1910D4F233FCF99CD5_AL",
+      "tileType": "static",
+      "isDefault": true,
+      "standard": {
+        "title": "ZMD61 Planning Report",
+        "subtitle": "Report"
+      }
+    }
+  ]
+}

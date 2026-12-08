@@ -1,0 +1,6 @@
+@EndUserText.label: 'ZMD61 Header UI'
+define service ZSD_ZMD61_O4 {
+  expose ZC_PP_ZMD61    as Header;
+  expose ZC_DAILYPLAN   as Daily;
+  expose ZC_MONTHLYPLAN as Monthly;
+}

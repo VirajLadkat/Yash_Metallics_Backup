@@ -1,0 +1,60 @@
+managed implementation in class ZBP_R_DTCAPACITYPLAN unique;
+strict ( 2 );
+with draft;
+extensible;
+define behavior for ZR_DTCAPACITYPLAN alias ZrDtcapacityplan
+persistent table zdt_capacityplan
+extensible
+draft table zdtcpacityplan_d
+etag master Lastchangedon
+lock master total etag Lastchangedon
+authorization master ( global )
+{
+  field ( mandatory : create )
+  Srno,
+  Plant,
+  Workcenter,
+  Material,
+  Operation;
+
+  field ( readonly )
+  Createdat,
+  Createdby,
+  Lastchangedby,
+  Lastchangedon;
+
+  field ( readonly : update )
+  Plant,
+  Workcenter,
+  Material,
+  Operation;
+
+
+  create;
+  update;
+  delete;
+
+  draft action Activate optimized;
+  draft action Discard;
+  draft action Edit;
+  draft action Resume;
+  draft determine action Prepare;
+
+  mapping for zdt_capacityplan corresponding extensible
+    {
+      Srno            = SRNO;
+      Plant           = PLANT;
+      Workcenter      = WORKCENTER;
+      Material        = MATERIAL;
+      Operation       = OPERATION;
+      Operationtext   = OPERATIONTEXT;
+      Workcentergroup = WORKCENTERGROUP;
+      Manualmachine   = MANUALMACHINE;
+      Rbcell          = RBCELL;
+      Createdat       = CREATEDAT;
+      Createdby       = CREATEDBY;
+      Lastchangedby   = LASTCHANGEDBY;
+      Lastchangedon   = LASTCHANGEDON;
+    }
+
+}

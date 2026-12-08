@@ -1,0 +1,35 @@
+{
+  "formatVersion": "2",
+  "header": {
+    "description": "An SAP Fiori application.",
+    "originalLanguage": "en",
+    "abapLanguageVersion": "cloudDevelopment"
+  },
+  "generalInformation": {
+    "appType": "ui5",
+    "catalogId": "SAP_TC_UI5_REPO_UIAD",
+    "targetMappingTitle": "Customer Return & Rework"
+  },
+  "ui5AppDetails": {
+    "appId": "customerscrap"
+  },
+  "navigation": {
+    "targetMappingId": "UI5R_7481BE0E6CEFB7FB0012805CF57E0D49878AD4E3_TM",
+    "semanticObject": "customerscrap",
+    "action": "application",
+    "desktop": true,
+    "tablet": true,
+    "phone": true
+  },
+  "tiles": [
+    {
+      "id": "UI5R_7481BE0E6CEFB7FB0012805CF57E0D49878AD4E3_AL",
+      "tileType": "static",
+      "isDefault": true,
+      "standard": {
+        "title": "Customer Return & Rework",
+        "subtitle": "Application"
+      }
+    }
+  ]
+}

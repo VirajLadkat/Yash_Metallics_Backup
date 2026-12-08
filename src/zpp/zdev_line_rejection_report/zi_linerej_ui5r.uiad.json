@@ -1,0 +1,34 @@
+{
+  "formatVersion": "2",
+  "header": {
+    "description": "An SAP Fiori application.",
+    "originalLanguage": "en",
+    "abapLanguageVersion": "cloudDevelopment"
+  },
+  "generalInformation": {
+    "appType": "ui5",
+    "catalogId": "SAP_TC_UI5_REPO_UIAD",
+    "targetMappingTitle": "Line Rejection Report"
+  },
+  "ui5AppDetails": {
+    "appId": "linerejectionreport"
+  },
+  "navigation": {
+    "targetMappingId": "UI5R_D2A1EF9812D779C305B2E0A860471A27A1D53C09_TM",
+    "semanticObject": "linerejectionreport",
+    "action": "Application",
+    "desktop": true,
+    "tablet": true,
+    "phone": true
+  },
+  "tiles": [
+    {
+      "id": "UI5R_D2A1EF9812D779C305B2E0A860471A27A1D53C09_AL",
+      "tileType": "static",
+      "isDefault": true,
+      "standard": {
+        "title": "Line Rejection Report"
+      }
+    }
+  ]
+}

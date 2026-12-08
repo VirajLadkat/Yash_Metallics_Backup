@@ -1,0 +1,11 @@
+@EndUserText: {
+  label: 'Service Definition for ZC_ORDERLOSS_NC'
+}
+@ObjectModel: {
+  leadingEntity: {
+    name: 'ZC_ORDERLOSS_NC'
+  }
+}
+define service ZUI_ORDERLOSS_NC_O4 provider contracts odata_v4_ui {
+  expose ZC_ORDERLOSS_NC;
+}

@@ -1,0 +1,6 @@
+@EndUserText.label: 'zc_supplierdtsd'
+@MappingRole: true
+define role zc_supplierdtsd {
+  grant select on zc_supplierdtsd
+  where INHERITING CONDITIONS FROM ENTITY zr_supplierdtsd REPLACING { ROOT WITH _BaseEntity };
+}

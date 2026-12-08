@@ -1,0 +1,49 @@
+managed implementation in class ZBP_R_DTCAPACITYWD unique;
+strict ( 2 );
+with draft;
+extensible;
+define behavior for ZR_DTCAPACITYWD alias ZrDtcapacitywd
+persistent table ZDT_CAPACITYWD
+extensible
+draft table ZDTCAPACITYWD_D
+etag master Lastchangedon
+lock master total etag Lastchangedon
+authorization master( global )
+{
+  field ( mandatory : create )
+   Month1,
+   Year1;
+
+  field ( readonly )
+   Createdat,
+   Createdby,
+   Lastchangedby,
+   Lastchangedon;
+
+  field ( readonly : update )
+   Month1,
+   Year1;
+
+
+  create;
+  update;
+  delete;
+
+  draft action Activate optimized;
+  draft action Discard;
+  draft action Edit;
+  draft action Resume;
+  draft determine action Prepare;
+
+  mapping for ZDT_CAPACITYWD corresponding extensible
+  {
+    Month1 = MONTH1;
+    Year1 = YEAR1;
+    Workingdays = WORKINGDAYS;
+    Createdat = CREATEDAT;
+    Createdby = CREATEDBY;
+    Lastchangedby = LASTCHANGEDBY;
+    Lastchangedon = LASTCHANGEDON;
+  }
+
+}

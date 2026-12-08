@@ -1,0 +1,35 @@
+{
+  "formatVersion": "2",
+  "header": {
+    "description": "An SAP Fiori application.",
+    "originalLanguage": "en",
+    "abapLanguageVersion": "cloudDevelopment"
+  },
+  "generalInformation": {
+    "appType": "ui5",
+    "catalogId": "SAP_TC_UI5_REPO_UIAD",
+    "targetMappingTitle": "zco11n"
+  },
+  "ui5AppDetails": {
+    "appId": "productionorderconfirmation"
+  },
+  "navigation": {
+    "targetMappingId": "UI5R_447E0F773540D9C34C41CDFCB16C150A4D1D9F58_TM",
+    "semanticObject": "zco11n",
+    "action": "co11n",
+    "desktop": true,
+    "tablet": true,
+    "phone": true
+  },
+  "tiles": [
+    {
+      "id": "UI5R_447E0F773540D9C34C41CDFCB16C150A4D1D9F58_AL",
+      "tileType": "static",
+      "isDefault": true,
+      "standard": {
+        "title": "zco11n",
+        "subtitle": "Production Order Confirmation"
+      }
+    }
+  ]
+}

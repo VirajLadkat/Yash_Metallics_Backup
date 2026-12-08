@@ -1,0 +1,6 @@
+@EndUserText.label: 'ZR_PRUSER'
+@MappingRole: true
+define role ZR_PRUSER {
+  grant select on ZR_PRUSER
+  where TRUE;
+}

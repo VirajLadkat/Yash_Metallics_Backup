@@ -1,0 +1,35 @@
+{
+  "formatVersion": "2",
+  "header": {
+    "description": "An SAP Fiori application.",
+    "originalLanguage": "en",
+    "abapLanguageVersion": "cloudDevelopment"
+  },
+  "generalInformation": {
+    "appType": "ui5",
+    "catalogId": "SAP_TC_UI5_REPO_UIAD",
+    "targetMappingTitle": "Melting Heat Number Details"
+  },
+  "ui5AppDetails": {
+    "appId": "heatnoentrybk"
+  },
+  "navigation": {
+    "targetMappingId": "UI5R_0482A40728912D93B8D98A766B266897847D297B_TM",
+    "semanticObject": "zheatnoentrybk",
+    "action": "heatnobook",
+    "desktop": true,
+    "tablet": true,
+    "phone": true
+  },
+  "tiles": [
+    {
+      "id": "UI5R_0482A40728912D93B8D98A766B266897847D297B_AL",
+      "tileType": "static",
+      "isDefault": true,
+      "standard": {
+        "title": "Melting Heat Number Details",
+        "subtitle": "App"
+      }
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+@EndUserText.label: 'ZC_PLANTGSTDATA'
+@MappingRole: true
+define role ZC_PLANTGSTDATA {
+  grant select on ZC_PLANTGSTDATA
+  where INHERITING CONDITIONS FROM ENTITY ZR_PLANTGSTDATA REPLACING { ROOT WITH _BaseEntity };
+}

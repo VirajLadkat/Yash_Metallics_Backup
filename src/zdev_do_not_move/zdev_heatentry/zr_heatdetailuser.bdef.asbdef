@@ -1,0 +1,48 @@
+managed implementation in class ZBP_R_HEATDETAILUSER unique;
+strict ( 2 );
+with draft;
+extensible;
+define behavior for ZR_HEATDETAILUSER alias ZrHeatdetailuser
+persistent table ZHEATDETAILUSER
+extensible
+draft table ZHATDETAILUSER_D
+etag master Lastchangedat
+lock master total etag Lastchangedat
+authorization master( global )
+{
+  field ( mandatory : create )
+   User1,
+   Plant1;
+
+  field ( readonly )
+   Createdat,
+   Createdby,
+   Lastchangedby,
+   Lastchangedat;
+
+  field ( readonly : update )
+   User1,
+   Plant1;
+
+
+  create;
+  update;
+  delete;
+
+  draft action Activate optimized;
+  draft action Discard;
+  draft action Edit;
+  draft action Resume;
+  draft determine action Prepare;
+
+  mapping for ZHEATDETAILUSER corresponding extensible
+  {
+    User1 = USER1;
+    Plant1 = PLANT1;
+    Createdat = CREATEDAT;
+    Createdby = CREATEDBY;
+    Lastchangedby = LASTCHANGEDBY;
+    Lastchangedat = LASTCHANGEDAT;
+  }
+
+}

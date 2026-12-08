@@ -1,0 +1,66 @@
+managed implementation in class ZBP_R_DTCUSTRETURN unique;
+strict ( 2 );
+with draft;
+extensible;
+define behavior for ZR_DTCUSTRETURN alias ZrDtcustreturn
+persistent table ZDT_CUSTRETURN
+extensible
+draft table ZDTCUSTRETURN_D
+etag master Lastchangedat
+lock master total etag Lastchangedat
+authorization master( global )
+{
+  field ( mandatory : create )
+   Salesdocument,
+   Salesdocumentitem,
+   Inspectionlot;
+
+  field ( readonly )
+   Uiid,
+   Createdat,
+   Createdby,
+   Lastchangedby,
+   Lastchangedat;
+
+  field ( numbering : managed )
+   Uiid;
+
+  field ( readonly : update )
+   Salesdocument,
+   Salesdocumentitem,
+   Inspectionlot;
+
+
+  create;
+  update;
+  delete;
+
+  draft action Activate optimized;
+  draft action Discard;
+  draft action Edit;
+  draft action Resume;
+  draft determine action Prepare;
+
+  mapping for ZDT_CUSTRETURN corresponding extensible
+  {
+    Uiid = UIID;
+    Salesdocument = SALESDOCUMENT;
+    Salesdocumentitem = SALESDOCUMENTITEM;
+    Inspectionlot = INSPECTIONLOT;
+    Customer = CUSTOMER;
+    Customername = CUSTOMERNAME;
+    Plant = PLANT;
+    Product = PRODUCT;
+    Productdes = PRODUCTDES;
+    Orderquantity = ORDERQUANTITY;
+    Date1 = DATE1;
+    Storagelocation = STORAGELOCATION;
+    Description = DESCRIPTION;
+    Materialdocument = MATERIALDOCUMENT;
+    Createdat = CREATEDAT;
+    Createdby = CREATEDBY;
+    Lastchangedby = LASTCHANGEDBY;
+    Lastchangedat = LASTCHANGEDAT;
+  }
+
+}

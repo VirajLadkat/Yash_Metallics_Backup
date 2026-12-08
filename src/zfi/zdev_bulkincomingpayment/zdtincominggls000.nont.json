@@ -1,0 +1,11 @@
+{
+  "formatVersion": "1",
+  "header": {
+    "description": "SAP Object Node Type ZDTINCOMINGGLS000",
+    "originalLanguage": "en",
+    "abapLanguageVersion": "cloudDevelopment"
+  },
+  "name": "ZDTINCOMINGGLS000",
+  "sapObjectType": "ZDTINCOMINGGLS000",
+  "rootNode": true
+}

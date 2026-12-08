@@ -1,0 +1,53 @@
+managed implementation in class ZBP_R_GSPPRTNR_CRD unique;
+strict ( 2 );
+with draft;
+extensible;
+define behavior for ZR_GSPPRTNR_CRD alias ZrGspprtnrCrd
+persistent table ZDT_GSPPRTNR_CRD
+extensible
+draft table ZDTGSPPRTNR_CR_D
+etag master Locallastchangedat
+lock master total etag Lastchangedat
+authorization master( global )
+{
+  field ( mandatory : create )
+   Gstin;
+
+  field ( readonly )
+   Createdat,
+   Createdby,
+   Lastchangedat,
+   Lastchangedby,
+   Locallastchangedat;
+
+  field ( readonly : update )
+   Gstin;
+
+
+  create;
+  update;
+  delete;
+
+  draft action Activate optimized;
+  draft action Discard;
+  draft action Edit;
+  draft action Resume;
+  draft determine action Prepare;
+
+  mapping for ZDT_GSPPRTNR_CRD corresponding extensible
+  {
+    Gstin = GSTIN;
+    ClientID = CLIENT_ID;
+    ClientSecret = CLIENT_SECRET;
+    Username = USERNAME;
+    Password = PASSWORD;
+    EinvUserid = EINV_USERID;
+    EinvPassword = EINV_PASSWORD;
+    Createdat = CREATEDAT;
+    Createdby = CREATEDBY;
+    Lastchangedat = LASTCHANGEDAT;
+    Lastchangedby = LASTCHANGEDBY;
+    Locallastchangedat = LOCALLASTCHANGEDAT;
+  }
+
+}

@@ -1,0 +1,42 @@
+managed implementation in class ZBP_R_DTQA32_USER unique;
+strict ( 2 );
+extensible;
+define behavior for ZR_DTQA32_USER alias ZrDtqa32User
+persistent table ZDT_QA32_USER
+extensible
+etag master Lastchangedat
+lock master
+authorization master( global )
+{
+  field ( mandatory : create )
+   Plant,
+   Employeeid;
+
+  field ( readonly )
+   Createdat,
+   Createdby,
+   Lastchangedby,
+   Lastchangedat;
+
+  field ( readonly : update )
+   Plant,
+   Employeeid;
+
+
+  create;
+  update;
+  delete;
+
+
+  mapping for ZDT_QA32_USER corresponding extensible
+  {
+    Plant = PLANT;
+    Employeeid = EMPLOYEEID;
+    Createdat = CREATEDAT;
+    Createdby = CREATEDBY;
+    Lastchangedby = LASTCHANGEDBY;
+    Lastchangedat = LASTCHANGEDAT;
+    Employeeanme = EMPLOYEEANME;
+  }
+
+}

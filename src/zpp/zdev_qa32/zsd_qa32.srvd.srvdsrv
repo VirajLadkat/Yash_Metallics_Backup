@@ -1,0 +1,14 @@
+@EndUserText.label: 'QA32 Service Definition'
+define service ZSD_QA32 {
+  expose ZI_QA32;
+  expose ZI_QA32UDCODE;
+  expose I_DefectCodeText;
+  expose I_InspectionLotStatus1;
+  expose I_CharcAttribSelectedSetCode;
+  expose I_Plant;
+  expose I_User;
+  expose I_ProductPlantBasic;
+  expose I_InspectionResult;
+  expose I_Supplier;
+  expose I_ProductStorageLocationBasic;
+}

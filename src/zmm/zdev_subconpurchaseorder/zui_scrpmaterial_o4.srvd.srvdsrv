@@ -1,0 +1,11 @@
+@EndUserText: {
+  label: 'Service Definition for ZC_SCRPMATERIAL'
+}
+@ObjectModel: {
+  leadingEntity: {
+    name: 'ZC_SCRPMATERIAL'
+  }
+}
+define service ZUI_SCRPMATERIAL_O4 provider contracts odata_v4_ui {
+  expose ZC_SCRPMATERIAL;
+}

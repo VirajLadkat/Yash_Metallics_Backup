@@ -1,0 +1,5 @@
+@EndUserText.label: 'Service Definition for Customer Aging'
+define service ZSD_CustomerAging {
+  expose ZI_CustomerAging;
+  expose ZI_CustomerAgingDetail;
+}

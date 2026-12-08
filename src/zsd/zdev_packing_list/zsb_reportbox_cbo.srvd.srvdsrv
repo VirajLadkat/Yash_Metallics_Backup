@@ -1,0 +1,10 @@
+@EndUserText.label: 'Service Definiton for Box Save CBO'
+@ObjectModel: {
+  leadingEntity: {
+    name: 'ZC_SAVEBOXINV'
+  }
+}
+define service ZSB_REPORTBOX_CBO {
+  expose ZC_SAVEBOXINV   as Parent;
+  expose ZC_SAVEBOXINV_C as child;
+}

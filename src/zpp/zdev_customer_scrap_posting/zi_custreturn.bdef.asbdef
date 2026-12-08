@@ -1,0 +1,26 @@
+managed implementation in class zbp_i_custreturn unique;
+strict ( 2 );
+with draft;
+define behavior for ZI_CUSTRETURN //alias <alias_name>
+persistent table zdt_custreturn
+draft table zdt_custreturn_d
+lock master
+total etag Lastchangedat
+authorization master ( instance )
+//etag master <field_name>
+{
+  create ( authorization : global );
+  update;
+  delete;
+
+  draft action Edit;
+  draft action Activate optimized;
+  draft action Discard;
+  draft action Resume;
+  draft determine action Prepare;
+
+  field ( readonly, numbering : managed ) Uiid;
+    field ( readonly) Inspectionlot;
+      field ( readonly) Salesdocumentitem;
+        field ( readonly) Salesdocument;
+}

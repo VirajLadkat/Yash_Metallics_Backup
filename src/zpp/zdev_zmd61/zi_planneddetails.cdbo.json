@@ -1,0 +1,66 @@
+{
+  "formatVersion": "1",
+  "header": {
+    "description": "CDBO for ZI_PLANNEDDETAILS",
+    "originalLanguage": "en",
+    "abapLanguageVersion": "cloudDevelopment"
+  },
+  "generalInformation": {
+    "objectType": "DDLS",
+    "objectName": "ZI_PLANNEDDETAILS"
+  },
+  "fields": [
+    {
+      "name": "PLNDINDEPRQMTINTERNALID",
+      "nature": "general"
+    },
+    {
+      "name": "PRODUCT",
+      "nature": "general"
+    },
+    {
+      "name": "PLANT",
+      "nature": "general"
+    },
+    {
+      "name": "PLNDINDEPRQMTVERSION",
+      "nature": "general"
+    },
+    {
+      "name": "PLNDINDEPRQMTTYPE",
+      "nature": "general"
+    },
+    {
+      "name": "PLNDINDEPRQMTPERIOD",
+      "nature": "general"
+    },
+    {
+      "name": "PLNDINDEPRQMTISACTIVE",
+      "nature": "general"
+    },
+    {
+      "name": "REQUIREMENTPLAN",
+      "nature": "general"
+    },
+    {
+      "name": "REQUIREMENTSEGMENT",
+      "nature": "general"
+    },
+    {
+      "name": "PRODUCTNAME",
+      "nature": "general"
+    },
+    {
+      "name": "PERIODTYPE",
+      "nature": "general"
+    },
+    {
+      "name": "BASEUNIT",
+      "nature": "general"
+    },
+    {
+      "name": "PLANNEDQUANTITY",
+      "nature": "general"
+    }
+  ]
+}

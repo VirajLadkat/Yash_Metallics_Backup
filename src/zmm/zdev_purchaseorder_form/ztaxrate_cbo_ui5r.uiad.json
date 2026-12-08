@@ -1,0 +1,35 @@
+{
+  "formatVersion": "2",
+  "header": {
+    "description": "An SAP Fiori application.",
+    "originalLanguage": "en",
+    "abapLanguageVersion": "cloudDevelopment"
+  },
+  "generalInformation": {
+    "appType": "ui5",
+    "catalogId": "SAP_TC_UI5_REPO_UIAD",
+    "targetMappingTitle": "Tax Rate CBO"
+  },
+  "ui5AppDetails": {
+    "appId": "ztaxratecbo"
+  },
+  "navigation": {
+    "targetMappingId": "ZTAXRATE_CBO_UI5R_TM",
+    "semanticObject": "taxratecbo",
+    "action": "cbo",
+    "desktop": true,
+    "tablet": true,
+    "phone": true
+  },
+  "tiles": [
+    {
+      "id": "ZTAXRATE_CBO_UI5R_AL",
+      "tileType": "static",
+      "isDefault": true,
+      "standard": {
+        "title": "Tax Rate CBO",
+        "subtitle": "Maintain Taxcode and Rates"
+      }
+    }
+  ]
+}

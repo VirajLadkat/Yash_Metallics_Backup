@@ -1,0 +1,34 @@
+{
+  "formatVersion": "2",
+  "header": {
+    "description": "Gate Entry Inward Application",
+    "originalLanguage": "en",
+    "abapLanguageVersion": "cloudDevelopment"
+  },
+  "generalInformation": {
+    "appType": "ui5",
+    "catalogId": "SAP_TC_ALV5_DEFAULT"
+  },
+  "ui5AppDetails": {
+    "appId": "gateentryinward"
+  },
+  "navigation": {
+    "targetMappingId": "ZLD_GATEENTRY_INWARD_TM",
+    "semanticObject": "GateEntryInward",
+    "action": "Entry",
+    "desktop": true,
+    "tablet": true,
+    "phone": true
+  },
+  "tiles": [
+    {
+      "id": "ZLD_GATEENTRY_INWARD_AL",
+      "tileType": "static",
+      "standard": {
+        "title": "Gate Entry Inward",
+        "subtitle": "MM",
+        "icon": "sap-icon://visits"
+      }
+    }
+  ]
+}

@@ -1,0 +1,162 @@
+@Metadata.layer: #CORE
+@UI.headerInfo.title.type: #STANDARD
+@UI.headerInfo.title.value: 'Taxcode'
+@UI.headerInfo.description.type: #STANDARD
+@UI.headerInfo.description.value: 'Taxcode'
+annotate view ZC_GST_TAX_RATE with
+{
+  @EndUserText.label: 'Taxcode'
+  @UI.facet: [ {
+    label: 'General Information',
+    id: 'GeneralInfo',
+    purpose: #STANDARD,
+    position: 10 ,
+    type: #IDENTIFICATION_REFERENCE
+  } ]
+  @UI.identification: [ {
+    position: 10 ,
+    label: 'Tax Code'
+  } ]
+  @UI.lineItem: [ {
+    position: 10 ,
+    label: 'Tax Code'
+  } ]
+  @UI.selectionField: [ {
+    position: 10
+  } ]
+  Taxcode;
+
+  @EndUserText.label: 'Tax Code Description'
+  @UI.identification: [ {
+    position: 20 ,
+    label: 'Tax Code Description'
+  } ]
+  @UI.lineItem: [ {
+    position: 20 ,
+    label: 'Tax Code Description'
+  } ]
+  TaxCodeDescription;
+
+  @EndUserText.label: 'IGST Rate'
+  @UI.identification: [ {
+    position: 30 ,
+    label: 'IGST Rate'
+  } ]
+  @UI.lineItem: [ {
+    position: 30 ,
+    label: 'IGST Rate'
+  } ]
+  Igst;
+
+  @EndUserText.label: 'CGST Rate'
+  @UI.identification: [ {
+    position: 40 ,
+    label: 'CGST Rate'
+  } ]
+  @UI.lineItem: [ {
+    position: 40 ,
+    label: 'CGST Rate'
+  } ]
+  Cgst;
+
+  @EndUserText.label: 'SGST Rate'
+  @UI.identification: [ {
+    position: 50 ,
+    label: 'SGST Rate'
+  } ]
+  @UI.lineItem: [ {
+    position: 50 ,
+    label: 'SGST Rate'
+  } ]
+  Sgst;
+
+  @EndUserText.label: 'TDS Rate'
+  @UI.identification: [ {
+    position: 51 ,
+    label: 'TDS Rate'
+  } ]
+  @UI.lineItem: [ {
+    position: 51 ,
+    label: 'TDS Rate'
+  } ]
+  TDS;
+
+  @EndUserText.label: 'Is RCM Applicable'
+  @UI.identification: [ {
+    position: 52,
+    label: 'Is RCM Applicable'
+  } ]
+  @UI.lineItem: [ {
+    position: 52 ,
+    label: 'Is RCM Applicable'
+  } ]
+  IsRCMApplicable;
+
+  @EndUserText.label: 'Is WIT Applicable'
+  @UI.identification: [ {
+    position: 53 ,
+    label: 'Is WIT Applicable'
+  } ]
+  @UI.lineItem: [ {
+    position: 53 ,
+    label: 'Is WIT Applicable'
+  } ]
+  IsWITApplicable;
+
+  @UI.identification: [ {
+    position: 60
+  } ]
+  @UI.lineItem: [ {
+    position: 60
+  } ]
+  @UI.selectionField: [ {
+    position: 60
+  } ]
+  Createdby;
+
+  @UI.identification: [ {
+    position: 70
+  } ]
+  @UI.lineItem: [ {
+    position: 70
+  } ]
+  @UI.selectionField: [ {
+    position: 70
+  } ]
+  Createdat;
+
+  @UI.identification: [ {
+    position: 80
+  } ]
+  @UI.lineItem: [ {
+    position: 80
+  } ]
+  Lastchangedby;
+
+  @UI.identification: [ {
+    position: 90
+  } ]
+  @UI.lineItem: [ {
+    position: 90
+  } ]
+  Lastchangedat;
+
+  @UI.identification: [ {
+    position: 100
+  } ]
+  @UI.lineItem: [ {
+    position: 100
+  } ]
+  Locallastchangedat;
+
+  @EndUserText.label: '_BaseEntity'
+  @UI.identification: [ {
+    position: 110 ,
+    label: '_BaseEntity'
+  } ]
+  @UI.lineItem: [ {
+    position: 110 ,
+    label: '_BaseEntity'
+  } ]
+  _BaseEntity;
+}

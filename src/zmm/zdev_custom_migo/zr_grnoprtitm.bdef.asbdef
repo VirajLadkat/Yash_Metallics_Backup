@@ -1,0 +1,66 @@
+managed implementation in class ZBP_R_GRNOPRTITM unique;
+strict ( 2 );
+with draft;
+extensible;
+define behavior for ZR_GRNOPRTITM alias ZrGrnoprtitm
+persistent table ZDT_GRNOPRTITM
+extensible
+draft table ZGRNOPRTITM_D
+etag master Lastchangedat
+lock master total etag Lastchangedat
+authorization master( global )
+{
+  field ( mandatory : create )
+   Plant,
+   Supplier,
+   Postingdate,
+   Purchaseorder,
+   Material,
+   Polineitem,
+   Operation;
+
+  field ( readonly )
+   Createdat,
+   Createdby,
+   Lastchangedby,
+   Lastchangedat;
+
+  field ( readonly : update )
+   Plant,
+   Supplier,
+   Postingdate,
+   Purchaseorder,
+   Material,
+   Polineitem,
+   Operation;
+
+
+  create;
+  update;
+  delete;
+
+  draft action Activate optimized;
+  draft action Discard;
+  draft action Edit;
+  draft action Resume;
+  draft determine action Prepare;
+
+  mapping for ZDT_GRNOPRTITM corresponding extensible
+  {
+    Plant = PLANT;
+    Supplier = SUPPLIER;
+    Postingdate = POSTINGDATE;
+    Purchaseorder = PURCHASEORDER;
+    Material = MATERIAL;
+    Polineitem = POLINEITEM;
+    Operation = OPERATION;
+    Boringweight = BORINGWEIGHT;
+    Boringqty = BORINGQTY;
+    UOM = UOM;
+    Createdat = CREATEDAT;
+    Createdby = CREATEDBY;
+    Lastchangedby = LASTCHANGEDBY;
+    Lastchangedat = LASTCHANGEDAT;
+  }
+
+}

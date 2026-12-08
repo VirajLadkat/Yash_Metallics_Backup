@@ -1,0 +1,6 @@
+@EndUserText.label: 'Gate Entry Inward TMG Service Definition'
+define service ZSD_GATEENTRY_TMG {
+  expose ZC_GATEENTRY_IN;
+  expose ZC_GTENTRY_ITEM;
+  expose ZC_GTNTRY_CMPNT;
+}

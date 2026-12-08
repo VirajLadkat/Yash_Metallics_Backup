@@ -1,0 +1,35 @@
+{
+  "formatVersion": "2",
+  "header": {
+    "description": "An SAP Fiori application.",
+    "originalLanguage": "en",
+    "abapLanguageVersion": "cloudDevelopment"
+  },
+  "generalInformation": {
+    "appType": "ui5",
+    "catalogId": "SAP_TC_UI5_REPO_UIAD",
+    "targetMappingTitle": "Create Dispatch Memo"
+  },
+  "ui5AppDetails": {
+    "appId": "internalsubcontracking.internalsubcontracking"
+  },
+  "navigation": {
+    "targetMappingId": "ZINT_SUB_TRACK_UI5R_TM",
+    "semanticObject": "Internal_subcon_tracking",
+    "action": "Report",
+    "desktop": true,
+    "tablet": true,
+    "phone": true
+  },
+  "tiles": [
+    {
+      "id": "ZINT_SUB_TRACK_UI5R_AL",
+      "tileType": "static",
+      "isDefault": true,
+      "standard": {
+        "title": "Create Dispatch Memo",
+        "subtitle": "The Application Creates Dispatch Memo"
+      }
+    }
+  ]
+}

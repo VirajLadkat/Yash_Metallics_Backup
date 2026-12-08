@@ -1,0 +1,11 @@
+@EndUserText: {
+  label: 'Service Definition for ZC_GATEPRSN_TMG'
+}
+@ObjectModel: {
+  leadingEntity: {
+    name: 'ZC_GATEPRSN_TMG'
+  }
+}
+define service ZUI_GATEPRSN_TMG_O4 provider contracts odata_v4_ui {
+  expose ZC_GATEPRSN_TMG;
+}

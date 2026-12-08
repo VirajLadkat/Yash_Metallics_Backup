@@ -1,0 +1,8 @@
+@EndUserText.label: 'Quantitative Inventory Analysis'
+define service ZSD_QUAN_TRAN_ANALYSIS {
+  expose ZCE_QUAN_TRAN_HDR as InventoryHeader;
+  expose I_MaterialBOMLink;
+  expose I_PlantStdVH;
+  expose I_ProductStdVH;
+  expose I_ProductTypeVH;
+}

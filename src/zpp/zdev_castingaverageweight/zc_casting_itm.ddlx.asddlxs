@@ -1,0 +1,173 @@
+@Metadata.layer: #CORE
+@UI.headerInfo.title.type: #STANDARD
+@UI.headerInfo.title.value: 'Castweightdate'
+@UI.headerInfo.description.type: #STANDARD
+@UI.headerInfo.description.value: 'Castweightdate'
+annotate view ZC_CASTING_ITM with
+{
+  @EndUserText.label: 'UUID'
+  @UI.identification: [ {
+    position: 10,
+    label: 'UUID'
+  } ]
+  @UI.lineItem: [ {
+    position: 10,
+    label: 'UUID'
+  } ]
+  @UI.selectionField: [ {
+    position: 10
+  } ]
+  UUID;
+
+  @UI.facet: [ {
+    label: 'General Information',
+    id: 'GeneralInfo',
+    purpose: #STANDARD,
+    position: 20,
+    type: #IDENTIFICATION_REFERENCE
+  } ]
+
+  @EndUserText.label: 'Casting Weight Date'
+  @UI.identification: [ {
+    position: 20,
+    label: 'Casting Weight Date'
+  } ]
+  @UI.lineItem: [ {
+    position: 20,
+    label: 'Casting Weight Date'
+  } ]
+  @UI.selectionField: [ {
+    position: 20
+  } ]
+  Castweightdate;
+
+  @EndUserText.label: 'Plant'
+  @UI.identification: [ {
+    position: 30,
+    label: 'Plant'
+  } ]
+  @UI.lineItem: [ {
+    position: 30,
+    label: 'Plant'
+  } ]
+  @UI.selectionField: [ {
+    position: 30
+  } ]
+  Plant;
+
+  @EndUserText.label: 'Material'
+  @UI.identification: [ {
+    position: 40,
+    label: 'Material'
+  } ]
+  @UI.lineItem: [ {
+    position: 40,
+    label: 'Material'
+  } ]
+  @UI.selectionField: [ {
+    position: 40
+  } ]
+  Material;
+
+  @EndUserText.label: 'Serial Number'
+  @UI.identification: [ {
+    position: 50,
+    label: 'Serial Number'
+  } ]
+  @UI.lineItem: [ {
+    position: 50,
+    label: 'Serial Number'
+  } ]
+  @UI.selectionField: [ {
+    position: 50
+  } ]
+  Srno;
+
+  @EndUserText.label: 'Weight'
+  @UI.identification: [ {
+    position: 60,
+    label: 'Weight'
+  } ]
+  @UI.lineItem: [ {
+    position: 60,
+    label: 'Weight'
+  } ]
+  @UI.selectionField: [ {
+    position: 60
+  } ]
+  Weight;
+
+  @EndUserText.label: 'Weight Unit'
+  @UI.identification: [ {
+    position: 70,
+    label: 'Weight Unit'
+  } ]
+  @UI.lineItem: [ {
+    position: 70,
+    label: 'Weight Unit'
+  } ]
+  @UI.selectionField: [ {
+    position: 70
+  } ]
+  Weightunit;
+
+  @EndUserText.label: 'Created At'
+  @UI.identification: [ {
+    position: 80
+  } ]
+  @UI.lineItem: [ {
+    position: 80
+  } ]
+  @UI.selectionField: [ {
+    position: 80
+  } ]
+  Createdat;
+
+  @EndUserText.label: 'Created By'
+  @UI.identification: [ {
+    position: 90
+  } ]
+  @UI.lineItem: [ {
+    position: 90
+  } ]
+  @UI.selectionField: [ {
+    position: 90
+  } ]
+  Createdby;
+
+  @EndUserText.label: 'Last Changed By'
+  @UI.identification: [ {
+    position: 100
+  } ]
+  @UI.lineItem: [ {
+    position: 100
+  } ]
+  @UI.selectionField: [ {
+    position: 100
+  } ]
+  Lastchangedby;
+
+  @EndUserText.label: 'Last Changed At'
+  @UI.identification: [ {
+    position: 110
+  } ]
+  @UI.lineItem: [ {
+    position: 110
+  } ]
+  @UI.selectionField: [ {
+    position: 110
+  } ]
+  Lastchangedat;
+
+  @EndUserText.label: 'Local Last Changed At'
+  @UI.identification: [ {
+    position: 120
+  } ]
+  @UI.lineItem: [ {
+    position: 120
+  } ]
+  @UI.selectionField: [ {
+    position: 120
+  } ]
+  Locallastchangedat;
+}

@@ -1,0 +1,8 @@
+@EndUserText.label: 'Tooling BOM service definition'
+define service ZSD_TOOLINGBOM {
+  expose ZC_TOOLINGBOM;
+  expose ZC_TOOLCOMBOMCOMP;
+  expose ZI_TOOLINGBOM;
+  expose ZI_TOOLBOMCOMP;
+  expose ZI_TOOLBOMPRODDATA;
+}

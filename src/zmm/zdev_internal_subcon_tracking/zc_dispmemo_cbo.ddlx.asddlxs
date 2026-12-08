@@ -1,0 +1,150 @@
+@Metadata.layer: #CORE
+@UI.headerInfo.title.type: #STANDARD
+@UI.headerInfo.title.value: 'MenUUID'
+@UI.headerInfo.description.type: #STANDARD
+@UI.headerInfo.description.value: 'MenUUID'
+annotate view ZC_DISPMEMO_CBO with
+{
+  @UI.facet: [ {
+    label: 'General Information',
+    id: 'GeneralInfo',
+    purpose: #STANDARD,
+    position: 10 ,
+    type: #IDENTIFICATION_REFERENCE
+  },
+     { id: 'Items', label: 'Materials', purpose: #STANDARD,
+      type: #LINEITEM_REFERENCE, position: 20, targetElement: '_Item' } ]
+      
+  @EndUserText.label: 'MenUUID'
+  @UI.identification: [ {
+    position: 10 ,
+    label: 'MenUUID'
+  } ]
+  @UI.lineItem: [ {
+    position: 10 ,
+    label: 'MenUUID'
+  } ]
+  @UI.selectionField: [ {
+    position: 10
+  } ]
+  MenUUID;
+
+  @EndUserText.label: 'MenoNo'
+  @UI.identification: [ {
+    position: 20 ,
+    label: 'MenoNo'
+  } ]
+  @UI.lineItem: [ {
+    position: 20 ,
+    label: 'MenoNo'
+  } ]
+  @UI.selectionField: [ {
+    position: 20
+  } ]
+  MenoNo;
+
+  @EndUserText.label: 'MemoDate'
+  @UI.identification: [ {
+    position: 30 ,
+    label: 'MemoDate'
+  } ]
+  @UI.lineItem: [ {
+    position: 30 ,
+    label: 'MemoDate'
+  } ]
+  @UI.selectionField: [ {
+    position: 30
+  } ]
+  MemoDate;
+  
+  @EndUserText.label: 'VendorName'
+  @Consumption.valueHelpDefinition: [ { entity: { name: 'I_Supplier_VH', element: 'Supplier' } } ]
+  @UI.identification: [ {
+    position: 40
+  } ]
+  @UI.lineItem: [ {
+    position: 40
+  } ]
+  @UI.selectionField: [ {
+    position: 40
+  } ]
+  VendorName;
+
+  @UI.identification: [ {
+    position: 50
+  } ]
+  @UI.lineItem: [ {
+    position: 50
+  } ]
+  @UI.selectionField: [ {
+    position: 50
+  } ]
+  Vehicleno;
+  
+  @EndUserText.label: 'Remark'
+  @UI.identification: [ {
+    position: 51
+  } ]
+  @UI.lineItem: [ {
+    position: 51
+  } ]
+  @UI.selectionField: [ {
+    position: 51
+  } ]
+  Remark;
+
+  @UI.identification: [ {
+    position: 60
+  } ]
+  @UI.lineItem: [ {
+    position: 60
+  } ]
+  @UI.selectionField: [ {
+    position: 60
+  } ]
+  Createdby;
+
+  @UI.identification: [ {
+    position: 70
+  } ]
+  @UI.lineItem: [ {
+    position: 70
+  } ]
+  @UI.selectionField: [ {
+    position: 70
+  } ]
+  Createdat;
+
+  @UI.identification: [ {
+    position: 80
+  } ]
+  @UI.lineItem: [ {
+    position: 80
+  } ]
+  @UI.selectionField: [ {
+    position: 80
+  } ]
+  Lastchangedby;
+
+  @UI.identification: [ {
+    position: 90
+  } ]
+  @UI.lineItem: [ {
+    position: 90
+  } ]
+  @UI.selectionField: [ {
+    position: 90
+  } ]
+  Lastchangedat;
+
+  @UI.identification: [ {
+    position: 100
+  } ]
+  @UI.lineItem: [ {
+    position: 100
+  } ]
+  @UI.selectionField: [ {
+    position: 100
+  } ]
+  Locallastchangedat;
+}

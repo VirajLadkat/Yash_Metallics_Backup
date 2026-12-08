@@ -1,0 +1,35 @@
+{
+  "formatVersion": "2",
+  "header": {
+    "description": "An SAP Fiori application.",
+    "originalLanguage": "en",
+    "abapLanguageVersion": "cloudDevelopment"
+  },
+  "generalInformation": {
+    "appType": "ui5",
+    "catalogId": "SAP_TC_UI5_REPO_UIAD",
+    "targetMappingTitle": "Supplier Aging"
+  },
+  "ui5AppDetails": {
+    "appId": "supplieragingreport"
+  },
+  "navigation": {
+    "targetMappingId": "UI5R_59C74956F216455E1B65AC1C7F872665EB90A54F_TM",
+    "semanticObject": "SupplierAging",
+    "action": "display",
+    "desktop": true,
+    "tablet": true,
+    "phone": true
+  },
+  "tiles": [
+    {
+      "id": "UI5R_59C74956F216455E1B65AC1C7F872665EB90A54F_AL",
+      "tileType": "static",
+      "isDefault": true,
+      "standard": {
+        "title": "Supplier Aging",
+        "subtitle": "Report"
+      }
+    }
+  ]
+}

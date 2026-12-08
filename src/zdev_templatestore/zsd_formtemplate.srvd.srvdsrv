@@ -1,0 +1,4 @@
+@EndUserText.label: 'Form Template Service Definition'
+define service ZSD_FORMTEMPLATE {
+  expose ZI_ACTIVE_FORMTEMPLATE;
+}

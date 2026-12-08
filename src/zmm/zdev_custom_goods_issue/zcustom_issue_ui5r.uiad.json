@@ -1,0 +1,36 @@
+{
+  "formatVersion": "2",
+  "header": {
+    "description": "An SAP Fiori application.",
+    "originalLanguage": "en",
+    "abapLanguageVersion": "cloudDevelopment"
+  },
+  "generalInformation": {
+    "appType": "ui5",
+    "catalogId": "SAP_TC_UI5_REPO_UIAD",
+    "targetMappingTitle": "Custom Goods Issue"
+  },
+  "ui5AppDetails": {
+    "appId": "customgoodsissue"
+  },
+  "navigation": {
+    "targetMappingId": "ZCUSTOM_ISSUE_UI5R_TM",
+    "semanticObject": "zcustom_issue",
+    "action": "application",
+    "desktop": true,
+    "tablet": true,
+    "phone": true
+  },
+  "tiles": [
+    {
+      "id": "ZCUSTOM_ISSUE_UI5R_AL",
+      "tileType": "static",
+      "isDefault": true,
+      "standard": {
+        "title": "Custom Goods Issue",
+        "subtitle": "Application",
+        "icon": "sap-icon://BusinessSuiteInAppSymbols/icon-box-truck"
+      }
+    }
+  ]
+}

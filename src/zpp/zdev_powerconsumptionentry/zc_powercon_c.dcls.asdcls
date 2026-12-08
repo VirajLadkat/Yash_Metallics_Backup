@@ -1,0 +1,6 @@
+@EndUserText.label: 'ZC_POWERCON_C'
+@MappingRole: true
+define role ZC_POWERCON_C {
+  grant select on ZC_POWERCON_C
+  where INHERITING CONDITIONS FROM ENTITY ZR_POWERCON_C REPLACING { ROOT WITH _BaseEntity };
+}

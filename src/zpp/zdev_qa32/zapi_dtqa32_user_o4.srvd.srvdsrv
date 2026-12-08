@@ -1,0 +1,11 @@
+@EndUserText: {
+  label: 'Service Definition for ZC_DTQA32_USER'
+}
+@ObjectModel: {
+  leadingEntity: {
+    name: 'ZC_DTQA32_USER'
+  }
+}
+define service ZAPI_DTQA32_USER_O4 provider contracts odata_v4_webapi {
+  expose ZC_DTQA32_USER;
+}

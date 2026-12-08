@@ -1,0 +1,60 @@
+managed implementation in class ZBP_R_DEFC_REC unique;
+strict ( 2 );
+extensible;
+define behavior for ZR_DEFC_REC alias ZrDefcRec
+persistent table ZDT_DEFC_REC
+extensible
+etag master Locallastchangedat
+lock master
+authorization master( global )
+{
+  field ( mandatory : create )
+   Material,
+   Plant,
+   Inspectionlot;
+
+  field ( readonly )
+   Createdat,
+   Createdby,
+   Lastchangedby,
+   Lastchangedat,
+   Locallastchangedat;
+
+  field ( readonly : update )
+   Material,
+   Plant,
+   Inspectionlot;
+
+
+  create;
+  update;
+  delete;
+
+  mapping for ZDT_DEFC_REC corresponding extensible
+  {
+    Material = MATERIAL;
+    Plant = PLANT;
+    Inspectionlot = INSPECTIONLOT;
+    Createdat = CREATEDAT;
+    Createdby = CREATEDBY;
+    Lastchangedby = LASTCHANGEDBY;
+    Lastchangedat = LASTCHANGEDAT;
+    Locallastchangedat = LOCALLASTCHANGEDAT;
+    Srno = SRNO;
+    Materialname = MATERIALNAME;
+    Lotqty = LOTQTY;
+    Defectcodegroup = DEFECTCODEGROUP;
+    Defectcode = DEFECTCODE;
+    Defectrecorddate = DEFECTRECORDDATE;
+    Defectivequantity = DEFECTIVEQUANTITY;
+    Chargehandname = CHARGEHANDNAME;
+    Defectcodename = DEFECTCODENAME;
+    Corerejectiontype = COREREJECTIONTYPE;
+    Corerejectiontypeqty = COREREJECTIONTYPEQTY;
+    Castingdefectdate = CASTINGDEFECTDATE;
+    Supplierdefect = SUPPLIERDEFECT;
+    Suppliernamedefect = SUPPLIERNAMEDEFECT;
+    Defectremark = DEFECTREMARK;
+  }
+
+}

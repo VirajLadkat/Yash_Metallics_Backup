@@ -1,0 +1,62 @@
+{
+  "formatVersion": "1",
+  "header": {
+    "description": "QA32 Supplier Rejection- Customer Data Browser Object",
+    "originalLanguage": "en",
+    "abapLanguageVersion": "cloudDevelopment"
+  },
+  "generalInformation": {
+    "objectType": "DDLS",
+    "objectName": "ZI_QA32_SR"
+  },
+  "fields": [
+    {
+      "name": "CREATEDAT",
+      "nature": "general"
+    },
+    {
+      "name": "CREATEDBY",
+      "nature": "general"
+    },
+    {
+      "name": "LASTCHANGEDBY",
+      "nature": "general"
+    },
+    {
+      "name": "LASTCHANGEDAT",
+      "nature": "general"
+    },
+    {
+      "name": "INSPECTIONLOT",
+      "nature": "general"
+    },
+    {
+      "name": "SUPPLIERNO",
+      "nature": "general"
+    },
+    {
+      "name": "MATERIALNO",
+      "nature": "general"
+    },
+    {
+      "name": "REJECTIONQTY",
+      "nature": "general"
+    },
+    {
+      "name": "DATE1",
+      "nature": "general"
+    },
+    {
+      "name": "PLANT1",
+      "nature": "general"
+    },
+    {
+      "name": "SUPPLIERDEFECT",
+      "nature": "general"
+    },
+    {
+      "name": "DEFECTREMARK",
+      "nature": "general"
+    }
+  ]
+}

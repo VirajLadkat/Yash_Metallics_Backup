@@ -1,0 +1,6 @@
+@EndUserText.label: 'ZC_DEFC_REC'
+@MappingRole: true
+define role ZC_DEFC_REC {
+  grant select on ZC_DEFC_REC
+  where INHERITING CONDITIONS FROM ENTITY ZR_DEFC_REC REPLACING { ROOT WITH _BaseEntity };
+}

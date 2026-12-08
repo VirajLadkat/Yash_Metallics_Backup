@@ -1,0 +1,6 @@
+@EndUserText.label: 'ZR_CASTING_HDR'
+@MappingRole: true
+define role ZR_CASTING_HDR {
+  grant select on ZR_CASTING_HDR
+  where TRUE;
+}

@@ -1,0 +1,11 @@
+@EndUserText.label: 'ZSD_MASSPRD'
+define service ZSD_MASSPRD {
+  expose ZR_CBO1;
+  expose ZR_CBO2;
+  expose ZI_ORDER_OPERATION;
+  expose ZI_PLANTCDS;
+  expose ZI_WORK_CENTER;
+  expose ZI_ORDER;
+  expose ZR_CBO3;
+  expose ZI_MFG_ORDER_STATUS;
+}

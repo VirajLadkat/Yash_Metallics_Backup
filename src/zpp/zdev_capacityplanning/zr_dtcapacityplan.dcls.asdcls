@@ -1,0 +1,6 @@
+@EndUserText.label: 'ZR_DTCAPACITYPLAN'
+@MappingRole: true
+define role ZR_DTCAPACITYPLAN {
+  grant select on ZR_DTCAPACITYPLAN
+  where TRUE;
+}

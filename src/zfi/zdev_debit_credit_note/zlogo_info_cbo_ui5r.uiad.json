@@ -1,0 +1,35 @@
+{
+  "formatVersion": "2",
+  "header": {
+    "description": "Logo And Info For all Forms",
+    "originalLanguage": "en",
+    "abapLanguageVersion": "cloudDevelopment"
+  },
+  "generalInformation": {
+    "appType": "ui5",
+    "catalogId": "SAP_TC_UI5_REPO_UIAD",
+    "targetMappingTitle": "COMPANY DETAILS"
+  },
+  "ui5AppDetails": {
+    "appId": "zalllogoinfocbo"
+  },
+  "navigation": {
+    "targetMappingId": "ZLOGO_INFO_CBO_UI5R_TM",
+    "semanticObject": "All_Logo_info",
+    "action": "CBO",
+    "desktop": true,
+    "tablet": true,
+    "phone": true
+  },
+  "tiles": [
+    {
+      "id": "ZLOGO_INFO_CBO_UI5R_AL",
+      "tileType": "static",
+      "isDefault": true,
+      "standard": {
+        "title": "COMPANY DETAILS",
+        "subtitle": "MAINTAIN LOGO AND DETAILS FOR CUSTOM FORMS"
+      }
+    }
+  ]
+}

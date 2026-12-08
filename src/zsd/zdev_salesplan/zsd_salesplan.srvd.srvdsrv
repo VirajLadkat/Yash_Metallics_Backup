@@ -1,0 +1,10 @@
+@EndUserText.label: 'Sales Plan Service Definition'
+define service ZSD_SALESPLAN {
+  expose ZI_SALESPLANH;
+  expose ZI_SALESPLANI;
+  expose ZC_SALESPLANH;
+  expose ZC_SALESPLANI;
+  expose ZI_CUSTOMER_DETAILS;
+  expose ZI_MATERIAL_DETAILS;
+  expose ZI_SALESPLAN_REPORT;
+}

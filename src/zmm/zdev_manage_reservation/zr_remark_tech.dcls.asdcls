@@ -1,0 +1,6 @@
+@EndUserText.label: 'ZR_REMARK_TECH'
+@MappingRole: true
+define role ZR_REMARK_TECH {
+  grant select on ZR_REMARK_TECH
+  where TRUE;
+}

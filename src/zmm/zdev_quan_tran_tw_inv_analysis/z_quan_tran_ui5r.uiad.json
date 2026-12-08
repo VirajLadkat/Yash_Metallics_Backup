@@ -1,0 +1,34 @@
+{
+  "formatVersion": "2",
+  "header": {
+    "description": "Transaction Base Quantitative Stock Analysis",
+    "originalLanguage": "en",
+    "abapLanguageVersion": "cloudDevelopment"
+  },
+  "generalInformation": {
+    "appType": "ui5",
+    "catalogId": "SAP_TC_UI5_REPO_UIAD",
+    "targetMappingTitle": "Transaction Base Quantitative Stock Analysis Report"
+  },
+  "ui5AppDetails": {
+    "appId": "quantrananalysis"
+  },
+  "navigation": {
+    "targetMappingId": "Z_QUAN_TRAN_UI5R_TM",
+    "semanticObject": "quan_tran_analysis",
+    "action": "Display",
+    "desktop": true,
+    "tablet": true,
+    "phone": true
+  },
+  "tiles": [
+    {
+      "id": "Z_QUAN_TRAN_UI5R_AL",
+      "tileType": "static",
+      "isDefault": true,
+      "standard": {
+        "title": "Transaction Base Quantitative Stock Analysis Report"
+      }
+    }
+  ]
+}

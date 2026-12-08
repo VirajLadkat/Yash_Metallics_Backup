@@ -1,0 +1,146 @@
+{
+  "formatVersion": "1",
+  "header": {
+    "description": "ZI_PAYMENT_ADVICE CDBO",
+    "originalLanguage": "en",
+    "abapLanguageVersion": "cloudDevelopment"
+  },
+  "generalInformation": {
+    "objectType": "DDLS",
+    "objectName": "ZI_PAYMENT_ADVICE"
+  },
+  "fields": [
+    {
+      "name": "COMPANYCODE",
+      "nature": "general"
+    },
+    {
+      "name": "ACCOUNTINGDOCUMENT",
+      "nature": "general"
+    },
+    {
+      "name": "FISCALYEAR",
+      "nature": "general"
+    },
+    {
+      "name": "ACCOUNTINGDOCUMENTITEM",
+      "nature": "general"
+    },
+    {
+      "name": "TRANSACTIONTYPEDETERMINATION",
+      "nature": "general"
+    },
+    {
+      "name": "GLACCOUNT",
+      "nature": "general"
+    },
+    {
+      "name": "HOUSEBANK",
+      "nature": "general"
+    },
+    {
+      "name": "PRODUCT",
+      "nature": "general"
+    },
+    {
+      "name": "HOUSEBANKACCOUNT",
+      "nature": "general"
+    },
+    {
+      "name": "AMOUNTINCOMPANYCODECURRENCY",
+      "nature": "general"
+    },
+    {
+      "name": "TRANSACTIONCURRENCY",
+      "nature": "general"
+    },
+    {
+      "name": "COMPANYCODECURRENCY",
+      "nature": "general"
+    },
+    {
+      "name": "ORIGINALREFERENCEDOCUMENT",
+      "nature": "general"
+    },
+    {
+      "name": "ACCOUNTINGDOCUMENTTYPE",
+      "nature": "general"
+    },
+    {
+      "name": "CLEARINGJOURNALENTRY_1",
+      "nature": "general"
+    },
+    {
+      "name": "COMPANYCODE_1",
+      "nature": "general"
+    },
+    {
+      "name": "CLEARINGJOURNALENTRYFISCALY_1",
+      "nature": "general"
+    },
+    {
+      "name": "AMOUNTINTRANSACTIONCURRENCY",
+      "nature": "general"
+    },
+    {
+      "name": "WITHHOLDINGTAXAMOUNT_1",
+      "nature": "general"
+    },
+    {
+      "name": "SUPPLIER_1",
+      "nature": "general"
+    },
+    {
+      "name": "BUSINESSPLACE",
+      "nature": "general"
+    },
+    {
+      "name": "POSTINGDATE_1",
+      "nature": "general"
+    },
+    {
+      "name": "DOCUMENTDATE_1",
+      "nature": "general"
+    },
+    {
+      "name": "DOCUMENTREFERENCEID",
+      "nature": "general"
+    },
+    {
+      "name": "SUPPLIERFULLNAME",
+      "nature": "general"
+    },
+    {
+      "name": "CLEARINGJOURNALENTRY",
+      "nature": "general"
+    },
+    {
+      "name": "CLEARINGDATE",
+      "nature": "general"
+    },
+    {
+      "name": "TAXITEMGROUP",
+      "nature": "general"
+    },
+    {
+      "name": "AMOUNTINTRANSACTIONCURRENCY_1",
+      "nature": "general"
+    },
+    {
+      "name": "AMOUNTINTRANSACTIONCURRENCY_2",
+      "nature": "general"
+    },
+    {
+      "name": "AMOUNTINTRANSACTIONCURRENCY_3",
+      "nature": "general"
+    },
+    {
+      "name": "PAYMENTREFERENCE",
+      "nature": "general"
+    },
+    {
+      "name": "ISREVERSED",
+      "nature": "general"
+    }
+  ]
+}

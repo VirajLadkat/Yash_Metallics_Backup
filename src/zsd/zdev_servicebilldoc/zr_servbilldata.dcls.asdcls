@@ -1,0 +1,6 @@
+@EndUserText.label: 'ZR_SERVBILLDATA'
+@MappingRole: true
+define role ZR_SERVBILLDATA {
+  grant select on ZR_SERVBILLDATA
+  where TRUE;
+}

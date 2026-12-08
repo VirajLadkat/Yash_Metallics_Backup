@@ -1,0 +1,35 @@
+{
+  "formatVersion": "2",
+  "header": {
+    "description": "ZHEAT_NO_DETAIL",
+    "originalLanguage": "en",
+    "abapLanguageVersion": "cloudDevelopment"
+  },
+  "generalInformation": {
+    "appType": "ui5",
+    "catalogId": "SAP_TC_UI5_REPO_UIAD",
+    "targetMappingTitle": "Heat No Details"
+  },
+  "ui5AppDetails": {
+    "appId": "znheatnodetailcbo"
+  },
+  "navigation": {
+    "targetMappingId": "UI5R_5D22816EB0A36134875F76E018887116E893EED6_TM",
+    "semanticObject": "zheatnodetailscbo",
+    "action": "create",
+    "desktop": true,
+    "tablet": true,
+    "phone": true
+  },
+  "tiles": [
+    {
+      "id": "UI5R_5D22816EB0A36134875F76E018887116E893EED6_AL",
+      "tileType": "static",
+      "isDefault": true,
+      "standard": {
+        "title": "Heat No Details",
+        "subtitle": "PP CBO"
+      }
+    }
+  ]
+}

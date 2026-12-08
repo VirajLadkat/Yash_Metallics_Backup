@@ -1,0 +1,141 @@
+@Metadata.layer: #CORE
+@UI.headerInfo.title.type: #STANDARD
+@UI.headerInfo.title.value: 'UUID'
+@UI.headerInfo.description.type: #STANDARD
+@UI.headerInfo.description.value: 'UUID'
+annotate view ZC_DISPMEMO_PRC with
+{
+  @UI.facet: [ {
+    label: 'General Information', 
+    id: 'GeneralInfo', 
+    purpose: #STANDARD, 
+    position: 10 , 
+    type: #IDENTIFICATION_REFERENCE
+  } ]
+  @EndUserText.label: 'UUID'
+  @UI.identification: [ {
+    position: 10 , 
+    label: 'UUID'
+  } ]
+  @UI.lineItem: [ {
+    position: 10 , 
+    label: 'UUID'
+  } ]
+  @UI.selectionField: [ {
+    position: 10 
+  } ]
+  UUID;
+  
+  @EndUserText.label: 'ItmUUID'
+  @UI.identification: [ {
+    position: 20 , 
+    label: 'ItmUUID'
+  } ]
+  @UI.lineItem: [ {
+    position: 20 , 
+    label: 'ItmUUID'
+  } ]
+  @UI.selectionField: [ {
+    position: 20 
+  } ]
+  ItmUUID;
+  
+  @EndUserText.label: 'PrcUUID'
+  @UI.identification: [ {
+    position: 30 , 
+    label: 'PrcUUID'
+  } ]
+  @UI.lineItem: [ {
+    position: 30 , 
+    label: 'PrcUUID'
+  } ]
+  @UI.selectionField: [ {
+    position: 30 
+  } ]
+  PrcUUID;
+  
+  @EndUserText.label: 'ProcessType'
+  @UI.identification: [ {
+    position: 40 , 
+    label: 'ProcessType'
+  } ]
+  @UI.lineItem: [ {
+    position: 40 , 
+    label: 'ProcessType'
+  } ]
+  @UI.selectionField: [ {
+    position: 40 
+  } ]
+  ProcessType;
+  
+  @EndUserText.label: 'Contractor Name'
+  @Consumption.valueHelpDefinition: [ { entity: { name: 'I_Supplier_VH', element: 'Supplier' } } ]
+  @UI.identification: [ {
+    position: 50 
+  } ]
+  @UI.lineItem: [ {
+    position: 50 
+  } ]
+  @UI.selectionField: [ {
+    position: 50 
+  } ]
+  Contractor;
+  
+  @EndUserText.label: 'Qty'
+  @UI.identification: [ {
+    position: 60 , 
+    label: 'Qty'
+  } ]
+  @UI.lineItem: [ {
+    position: 60 , 
+    label: 'Qty'
+  } ]
+  @UI.selectionField: [ {
+    position: 60 
+  } ]
+  Qty;
+  
+  @UI.identification: [ {
+    position: 70 
+  } ]
+  @UI.lineItem: [ {
+    position: 70 
+  } ]
+  @UI.selectionField: [ {
+    position: 70 
+  } ]
+  Createdat;
+  
+  @UI.identification: [ {
+    position: 80 
+  } ]
+  @UI.lineItem: [ {
+    position: 80 
+  } ]
+  @UI.selectionField: [ {
+    position: 80 
+  } ]
+  Createdby;
+  
+  @UI.identification: [ {
+    position: 90 
+  } ]
+  @UI.lineItem: [ {
+    position: 90 
+  } ]
+  @UI.selectionField: [ {
+    position: 90 
+  } ]
+  Lastchangedby;
+  
+  @UI.identification: [ {
+    position: 100 
+  } ]
+  @UI.lineItem: [ {
+    position: 100 
+  } ]
+  @UI.selectionField: [ {
+    position: 100 
+  } ]
+  Lastchangedat;
+}

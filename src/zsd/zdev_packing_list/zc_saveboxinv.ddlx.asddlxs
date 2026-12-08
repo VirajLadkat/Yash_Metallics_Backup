@@ -1,0 +1,210 @@
+@Metadata.layer: #CORE
+@UI.headerInfo.title.type: #STANDARD
+@UI.headerInfo.title.value: 'Invoice'
+@UI.headerInfo.description.type: #STANDARD
+@UI.headerInfo.description.value: 'Invoice'
+annotate view ZC_SAVEBOXINV with
+{
+  @EndUserText.label: 'UUID'
+  @UI.identification: [ {
+    position: 10 , 
+    label: 'UUID'
+  } ]
+  @UI.lineItem: [ {
+    position: 10 , 
+    label: 'UUID'
+  } ]
+  @UI.selectionField: [ {
+    position: 10 
+  } ]
+  UUID;
+  
+  @UI.facet: [ {
+    label: 'General Information', 
+    id: 'GeneralInfo', 
+    purpose: #STANDARD, 
+    position: 20 , 
+    type: #IDENTIFICATION_REFERENCE
+  },
+   {
+      id            : 'childd',
+      type          : #LINEITEM_REFERENCE,
+      label         : 'BoxItems',
+      position      : 21,
+      targetElement : '_childs'
+      
+    }] 
+    
+  @EndUserText.label: 'Invoice'
+  @UI.identification: [ {
+    position: 20 , 
+    label: 'Invoice'
+  } ]
+  @UI.lineItem: [ {
+    position: 20 , 
+    label: 'Invoice'
+  } ]
+  @UI.selectionField: [ {
+    position: 20 
+  } ]
+  Invoice;
+  
+    
+  @EndUserText.label: 'ItemNo'
+  @UI.identification: [ {
+    position: 22 , 
+    label: 'ItemNo'
+  } ]
+  @UI.lineItem: [ {
+    position: 22 , 
+    label: 'ItemNo'
+  } ]
+  @UI.selectionField: [ {
+    position: 22 
+  } ]
+  ItemNO;
+  
+   @EndUserText.label: 'No_of_boxes'
+  @UI.identification: [ {
+    position: 23 , 
+    label: 'No_of_boxes'
+  }]
+//  { type: #FOR_ACTION, dataAction: 'GenerateBoxes', label: 'Generate Boxes', iconUrl: 'sap-icon://close-command-field' } ]
+  @UI.lineItem: [ {
+    position: 23 , 
+    label: 'No_of_boxes'
+  }]
+  @UI.selectionField: [ {
+    position: 23 
+  } ]
+  No_of_boxes;
+  
+  @EndUserText.label: 'MaterialName'
+  @UI.identification: [ {
+    position: 30 , 
+    label: 'MaterialName'
+  } ]
+  @UI.lineItem: [ {
+    position: 30 , 
+    label: 'MaterialName'
+  } ]
+  @UI.selectionField: [ {
+    position: 30 
+  } ]
+  MaterialName;
+  
+  @EndUserText.label: 'UOM'
+  @UI.identification: [ {
+    position: 40 , 
+    label: 'UOM'
+  } ]
+  @UI.lineItem: [ {
+    position: 40 , 
+    label: 'UOM'
+  } ]
+  @UI.selectionField: [ {
+    position: 40 
+  } ]
+  UOM;
+  
+  @EndUserText.label: 'NetWeight'
+  @UI.identification: [ {
+    position: 41 , 
+    label: 'NetWeight'
+  } ]
+  @UI.lineItem: [ {
+    position: 41 , 
+    label: 'NetWeight'
+  } ]
+  @UI.selectionField: [ {
+    position: 41 
+  } ]
+  NetWeight;
+  
+  
+  @EndUserText.label: 'GrossWeight'
+  @UI.identification: [ {
+    position: 49 , 
+    label: 'GrossWeight'
+  } ]
+  @UI.lineItem: [ {
+    position: 49 , 
+    label: 'GrossWeight'
+  } ]
+  @UI.selectionField: [ {
+    position: 49 
+  } ]
+  GrossWeight;
+  
+  @EndUserText.label: 'TotalWeight'
+  @UI.identification: [ {
+    position: 50 , 
+    label: 'TotalWeight'
+  } ]
+  @UI.lineItem: [ {
+    position: 50 , 
+    label: 'TotalWeight'
+  } ]
+  @UI.selectionField: [ {
+    position: 50 
+  } ]
+  TotalWeight;
+  
+   @EndUserText.label: 'Remark'
+  @UI.identification: [ {
+    position: 51 , 
+    label: 'Remark'
+  } ]
+  @UI.lineItem: [ {
+    position: 51 , 
+    label: 'Remark'
+  } ]
+  @UI.selectionField: [ {
+    position: 51 
+  } ]
+  Remark;
+
+  @UI.identification: [ {
+    position: 60 
+  } ]
+  @UI.lineItem: [ {
+    position: 60 
+  } ]
+  @UI.selectionField: [ {
+    position: 60 
+  } ]
+  Createdat;
+  
+  @UI.identification: [ {
+    position: 70 
+  } ]
+  @UI.lineItem: [ {
+    position: 70 
+  } ]
+  @UI.selectionField: [ {
+    position: 70 
+  } ]
+  Createdby;
+  
+  @UI.identification: [ {
+    position: 80 
+  } ]
+  @UI.lineItem: [ {
+    position: 80 
+  } ]
+  @UI.selectionField: [ {
+    position: 80 
+  } ]
+  Lastchangedby;
+  
+  @UI.identification: [ {
+    position: 90 
+  } ]
+  @UI.lineItem: [ {
+    position: 90 
+  } ]
+  @UI.selectionField: [ {
+    position: 90 
+  } ]
+  Lastchangedat;
+}

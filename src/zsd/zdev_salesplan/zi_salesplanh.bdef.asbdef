@@ -1,0 +1,86 @@
+managed implementation in class zbp_i_salesplanh unique;
+strict ( 2 );
+with draft;
+
+define behavior for ZI_SALESPLANH alias ZR_SALESPLAN
+persistent table zdt_salesplanh
+draft table zdt_salesplanh_d
+lock master
+total etag Lastchangedat
+authorization master ( global )
+{
+  field ( readonly, numbering : managed )
+  Uuid;
+
+  field ( readonly )
+  Createdat,
+  Createdby,
+  Lastchangedby,
+  Lastchangedat;
+
+  create;
+  update;
+  delete;
+
+  draft action Edit;
+  draft action Activate optimized;
+  draft action Discard;
+  draft action Resume;
+  draft determine action Prepare;
+
+  association _SalesItem { create; with draft; }
+
+  mapping for zdt_salesplanh corresponding
+    {
+      Uuid             = UUID;
+      scheduleno       = SCHEDULENO;
+      customer         = CUSTOMER;
+      customername     = CUSTOMERNAME;
+      referenceno      = REFERENCENO;
+      referencedate    = REFERENCEDATE;
+      salestype        = SALESTYPE;
+      schedulemonth    = SCHEDULEMONTH;
+      salesplanmonth   = SALESPLANMONTH;
+      TotalScheduleQty = TOTALSCHEDULEQTY;
+      TotalPlannedQty  = TOTALPLANNEDQTY;
+      remarks          = REMARKS;
+      Createdat        = CREATEDAT;
+      Createdby        = CREATEDBY;
+      Lastchangedby    = LASTCHANGEDBY;
+      Lastchangedat    = LASTCHANGEDAT;
+    }
+}
+
+define behavior for ZI_SALESPLANI alias ZR_SALESPLANI
+persistent table zdt_salesplani
+draft table zdt_salesplani_d
+lock dependent by _Head
+authorization dependent by _Head
+{
+  field ( readonly, numbering : managed )
+  Uuid_Child;
+
+  field ( readonly )
+  Uuid,
+  Createdat,
+  Createdby,
+  Lastchangedby,
+  Lastchangedat;
+
+  update;
+  delete;
+
+  association _Head { with draft; }
+  mapping for zdt_salesplani corresponding
+    {
+      Srno          = SRNO;
+      Material      = MATERIAL;
+      Materialname  = MATERIALNAME;
+      Scheduleqty   = SCHEDULEQTY;
+      Planqty       = PLANQTY;
+      Createdat     = CREATEDAT;
+      Createdby     = CREATEDBY;
+      Lastchangedby = LASTCHANGEDBY;
+      Lastchangedat = LASTCHANGEDAT;
+    }
+}

@@ -1,0 +1,6 @@
+@EndUserText.label: 'PAYMENT_ADVICE_FORM service definition'
+define service ZSD_PAYMENT_ADVICE_FORM {
+  expose ZI_PAYMENT_ADVICE;
+  expose ZI_OUTGOING_CHECKS;
+  expose ZI_SA_SUPPLIER_PAYMENT;
+}

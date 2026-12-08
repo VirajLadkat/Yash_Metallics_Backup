@@ -1,0 +1,53 @@
+managed implementation in class ZBP_R_DTSUPPLIER_DTS unique;
+strict ( 2 );
+with draft;
+extensible;
+define behavior for zr_supplierdtsd alias zrSupplierdtsd
+persistent table ZDT_SUPPLIER_DTS
+extensible
+draft table zdt_supplierdtsd
+etag master Lastchangedat
+lock master total etag Lastchangedat
+authorization master( global )
+{
+  field ( readonly )
+   Uiid,
+   Createdat,
+   Createdby,
+   Lastchangedby,
+   Lastchangedat;
+
+  field ( numbering : managed )
+   Uiid;
+
+
+  create;
+  update;
+  delete;
+
+  draft action Activate optimized;
+  draft action Discard;
+  draft action Edit;
+  draft action Resume;
+  draft determine action Prepare;
+
+  mapping for ZDT_SUPPLIER_DTS corresponding extensible
+  {
+    Uiid = UIID;
+    Prdorder = PRDORDER;
+    Material = MATERIAL;
+    Supplier = SUPPLIER;
+    Operation = OPERATION;
+    Operationtext = OPERATIONTEXT;
+    Plant = PLANT;
+    Quantity = QUANTITY;
+    PostingDate = POSTINGDATE;
+    ConfirmationGroup = CONFIRMATIONGROUP;
+    ConfirmationNo = CONFIRMATIONNO;
+    Createdat = CREATEDAT;
+    Createdby = CREATEDBY;
+    Lastchangedby = LASTCHANGEDBY;
+    Lastchangedat = LASTCHANGEDAT;
+  }
+
+}

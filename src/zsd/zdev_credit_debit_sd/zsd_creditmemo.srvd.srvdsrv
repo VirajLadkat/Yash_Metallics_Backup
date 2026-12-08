@@ -1,0 +1,7 @@
+@EndUserText.label: 'ZSD_CREDITMEMO Service Definition'
+define service ZSD_CREDITMEMO {
+  expose ZI_CREDIT_NOTE_SD;
+  expose ZI_IRNEWAY_DETAILS;
+  expose ZI_EwbIRN_Details;
+  expose I_CompanyCodeStdVH;
+}

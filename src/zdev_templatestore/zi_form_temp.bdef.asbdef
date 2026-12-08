@@ -1,0 +1,129 @@
+managed implementation in class zbp_i_form_temp unique;
+strict;
+with draft;
+
+define behavior for ZI_FORM_TEMP
+persistent table zdt_form_temp
+draft table zdt_form_temp_d
+lock master
+total etag Lastchangedat
+authorization master ( global )
+{
+  field ( readonly ) Createdby, Createdat, Lastchangedby,
+  Lastchangedat, Locallastchangedat;
+
+  field ( mandatory : create, readonly : update ) Templatename;
+
+  draft action Edit;
+  draft action Activate;
+  draft action Discard;
+  draft action Resume;
+  draft determine action Prepare
+  {
+    validation zi_xdp_store~validateXdpSingleActive;
+    validation zi_xsd_store~validateXsdSingleActive;
+  }
+
+  create;
+  update;
+  delete;
+
+  association _XDP { create; with draft; }
+  association _XSD { create; with draft; }
+
+  mapping for zdt_form_temp
+    {
+      Templatename       = templatename;
+      Createdby          = createdby;
+      Createdat          = createdat;
+      Lastchangedby      = lastchangedby;
+      Lastchangedat      = lastchangedat;
+      Locallastchangedat = locallastchangedat;
+    }
+}
+
+
+define behavior for ZI_XDP_STORE
+persistent table zdt_xdp_store
+draft table zdt_xdp_store_d
+lock dependent by _Head
+authorization dependent by _Head
+{
+  update;
+  delete;
+
+  field ( readonly : update, numbering : managed ) Versionuuid;
+
+  field ( readonly ) Version, Templatename, Createdby, Createdat,
+  Lastchangedby, Lastchangedat, Locallastchangedat;
+
+  field ( features : instance ) Isactive, Filename, Mimetype;
+
+  determination determineXdpVersion on modify { create; }
+  determination deactivateOtherXdpVersions on modify { field Isactive; }
+  determination populateXdpFilename on modify { field Formtemplate; }
+  determination pruneOldestXdpVersion on modify { create; }
+  validation enforceXdpMaxVersions on save { create; }
+  validation validateXdpSingleActive on save { create; update; }
+
+  association _Head { with draft; }
+
+  mapping for zdt_xdp_store
+    {
+      Templatename       = templatename;
+      Versionuuid        = versionuuid;
+      Version            = version;
+      Formtemplate       = formtemplate;
+      Mimetype           = mimetype;
+      Filename           = filename;
+      Isactive           = isactive;
+      Createdby          = createdby;
+      Createdat          = createdat;
+      Lastchangedby      = lastchangedby;
+      Lastchangedat      = lastchangedat;
+      Locallastchangedat = locallastchangedat;
+    }
+}
+
+
+define behavior for ZI_XSD_STORE
+persistent table zdt_xsd_store
+draft table zdt_xsd_store_d
+lock dependent by _Head
+authorization dependent by _Head
+{
+  update;
+  delete;
+
+  field ( readonly : update, numbering : managed ) Versionuuid;
+
+  field ( readonly ) Version, Templatename, Createdby, Createdat,
+  Lastchangedby, Lastchangedat, Locallastchangedat;
+
+  field ( features : instance ) Isactive, Filename, Mimetype;
+
+  determination determineXsdVersion on modify { create; }
+  determination deactivateOtherXsdVersions on modify { field Isactive; }
+  determination populateXsdFilename on modify { field Formtemplate; }
+  determination pruneOldestXsdVersion on modify { create; }
+  validation enforceXsdMaxVersions on save { create; }
+  validation validateXsdSingleActive on save { create; update; }
+
+  association _Head { with draft; }
+
+  mapping for zdt_xsd_store
+    {
+      Templatename       = templatename;
+      Versionuuid        = versionuuid;
+      Version            = version;
+      Formtemplate       = formtemplate;
+      Mimetype           = mimetype;
+      Filename           = filename;
+      Isactive           = isactive;
+      Createdby          = createdby;
+      Createdat          = createdat;
+      Lastchangedby      = lastchangedby;
+      Lastchangedat      = lastchangedat;
+      Locallastchangedat = locallastchangedat;
+    }
+}

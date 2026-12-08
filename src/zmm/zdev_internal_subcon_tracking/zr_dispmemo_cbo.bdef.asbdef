@@ -1,0 +1,270 @@
+//managed implementation in class ZBP_R_DISPMEMO_CBO unique;
+//strict ( 2 );
+//with draft;
+//extensible;
+//
+//define behavior for ZR_DISPMEMO_CBO alias ZrDispmemoCbo
+//persistent table ZDT_DISPMEMO_CBO
+//extensible
+//draft table ZDTDSPMEMO_CBO_D
+//etag master Locallastchangedat
+//lock master total etag Locallastchangedat
+//authorization master( global )
+//{
+//  field ( readonly )
+//   MenUUID,
+//   MenoNo,
+//   Createdby,
+//   Createdat,
+//   Lastchangedby,
+//   Lastchangedat,
+//   Locallastchangedat;
+//
+//  field ( numbering : managed )
+//   MenUUID;
+//
+//  create;
+//  update;
+//  delete;
+//
+//  draft action Activate optimized;
+//  draft action Discard;
+//  draft action Edit;
+//  draft action Resume;
+//  draft determine action Prepare;
+//
+// determination setMemoNo on save { create; }
+//
+//  association _Item { create; with draft; }
+//
+//  mapping for ZDT_DISPMEMO_CBO corresponding extensible
+//  {
+//    MenUUID = MEN_UUID;
+//    MenoNo = MENO_NO;
+//    MemoDate = MEMO_DATE;
+//    VendorName = VENDOR_NAME;
+//    Remark = REMARK ;
+//    Vehicleno = VEHICLENO;
+//    Createdby = CREATEDBY;
+//    Createdat = CREATEDAT;
+//    Lastchangedby = LASTCHANGEDBY;
+//    Lastchangedat = LASTCHANGEDAT;
+//    Locallastchangedat = LOCALLASTCHANGEDAT;
+//  }
+//}
+//
+//define behavior for ZR_DISPMEMO_ITM alias ZrDispmemoItm
+//persistent table ZDT_DISPMEMO_ITM
+//draft table ZDTDSPMEMO_ITM_D
+//etag dependent by _header
+//lock dependent by _header
+//authorization dependent by _header
+//{
+//  field ( readonly )
+//   UUID,
+//   ItmUUID,
+//   Createdby,
+//   Createdat,
+//   Lastchangedby,
+//   Lastchangedat;
+//
+//  field ( numbering : managed )
+//   ItmUUID;
+//
+//  update;
+//  delete;
+//
+//  association _header { with draft; }
+//  association _process { create; with draft; }
+//
+//  mapping for ZDT_DISPMEMO_ITM
+//  {
+//    UUID = UUID;
+//    ItmUUID = ITM_UUID;
+//    ItemNo = ITEM_NO;
+//    Material = MATERIAL;
+//    UOM = UOM;
+//    Stock = STOCK;
+//    IssuedQty = ISSUED_QTY;
+//    Createdby = CREATEDBY;
+//    Createdat = CREATEDAT;
+//    Lastchangedby = LASTCHANGEDBY;
+//    Lastchangedat = LASTCHANGEDAT;
+//  }
+//}
+//
+//define behavior for ZR_DISPMEMO_PRC alias ZrDispmemoPrc
+//persistent table ZDT_DISPMEMO_PRC
+//draft table ZDTDSPMEMO_PRC_D
+//etag dependent by _Header
+//lock dependent by _Header
+//authorization dependent by _Header
+//{
+//  field ( readonly )
+//   UUID,
+//   ItmUUID,
+//   PrcUUID,
+//   Createdat,
+//   Createdby,
+//   Lastchangedby,
+//   Lastchangedat;
+//
+//  field ( numbering : managed )
+//   PrcUUID;
+//
+//  update;
+//  delete;
+//
+//  association _Item { with draft; }
+//  association _Header { with draft; }
+//
+//  mapping for ZDT_DISPMEMO_PRC
+//  {
+//    UUID = UUID;
+//    ItmUUID = ITM_UUID;
+//    PrcUUID = PRC_UUID;
+//    ProcessType = PROCESS_TYPE;
+//    Contractor = CONTRACTOR;
+//    UOM = UOM;
+//    Qty = QTY;
+//    Createdat = CREATEDAT;
+//    Createdby = CREATEDBY;
+//    Lastchangedby = LASTCHANGEDBY;
+//    Lastchangedat = LASTCHANGEDAT;
+//  }
+//}
+
+managed implementation in class ZBP_R_DISPMEMO_CBO unique;
+strict ( 2 );
+with draft;
+extensible;
+
+define behavior for ZR_DISPMEMO_CBO alias ZrDispmemoCbo
+with unmanaged save
+extensible
+draft table ZDTDSPMEMO_CBO_D
+etag master Locallastchangedat
+lock master total etag Locallastchangedat
+authorization master( global )
+{
+  field ( readonly )
+   MenUUID,
+   MenoNo,
+   Createdby,
+   Createdat,
+   Lastchangedby,
+   Lastchangedat,
+   Locallastchangedat;
+
+  field ( numbering : managed )
+   MenUUID;
+
+  create;
+  update;
+  delete;
+
+  draft action Activate optimized;
+  draft action Discard;
+  draft action Edit;
+  draft action Resume;
+  draft determine action Prepare;
+ determination setMemoNo on save { create; }
+
+  association _Item { create; with draft; }
+
+  mapping for ZDT_DISPMEMO_CBO corresponding extensible
+  {
+    MenUUID = MEN_UUID;
+    MenoNo = MENO_NO;
+    MemoDate = MEMO_DATE;
+    VendorName = VENDOR_NAME;
+    Vehicleno = VEHICLENO;
+    Remark = REMARK;
+    Createdby = CREATEDBY;
+    Createdat = CREATEDAT;
+    Lastchangedby = LASTCHANGEDBY;
+    Lastchangedat = LASTCHANGEDAT;
+    Locallastchangedat = LOCALLASTCHANGEDAT;
+  }
+}
+
+define behavior for ZR_DISPMEMO_ITM alias ZrDispmemoItm
+persistent table ZDT_DISPMEMO_ITM
+draft table ZDTDSPMEMO_ITM_D
+etag dependent by _header
+lock dependent by _header
+authorization dependent by _header
+{
+  field ( readonly )
+   UUID,
+   ItmUUID,
+   Createdby,
+   Createdat,
+   Lastchangedby,
+   Lastchangedat;
+
+  field ( numbering : managed )
+   ItmUUID;
+
+  update;
+  delete;
+
+  association _header { with draft; }
+  association _process { create; with draft; }
+
+  mapping for ZDT_DISPMEMO_ITM
+  {
+    UUID = UUID;
+    ItmUUID = ITM_UUID;
+    ItemNo = ITEM_NO;
+    Material = MATERIAL;
+    UOM = UOM;
+    Stock = STOCK;
+    IssuedQty = ISSUED_QTY;
+    Createdby = CREATEDBY;
+    Createdat = CREATEDAT;
+    Lastchangedby = LASTCHANGEDBY;
+    Lastchangedat = LASTCHANGEDAT;
+  }
+}
+
+define behavior for ZR_DISPMEMO_PRC alias ZrDispmemoPrc
+persistent table ZDT_DISPMEMO_PRC
+draft table ZDTDSPMEMO_PRC_D
+etag dependent by _Header
+lock dependent by _Header
+authorization dependent by _Header
+{
+  field ( readonly )
+   UUID,
+   ItmUUID,
+   PrcUUID,
+   Createdat,
+   Createdby,
+   Lastchangedby,
+   Lastchangedat;
+
+  field ( numbering : managed )
+   PrcUUID;
+
+  update;
+  delete;
+
+  association _Item { with draft; }
+  association _Header { with draft; }
+
+  mapping for ZDT_DISPMEMO_PRC
+  {
+    UUID = UUID;
+    ItmUUID = ITM_UUID;
+    PrcUUID = PRC_UUID;
+    ProcessType = PROCESS_TYPE;
+    Contractor = CONTRACTOR;
+    UOM = UOM;
+    Qty = QTY;
+    Createdat = CREATEDAT;
+    Createdby = CREATEDBY;
+    Lastchangedby = LASTCHANGEDBY;
+    Lastchangedat = LASTCHANGEDAT;
+  }
+}

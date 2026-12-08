@@ -1,0 +1,226 @@
+{
+  "formatVersion": "1",
+  "header": {
+    "description": "Customer Data Browser for Debit Note",
+    "originalLanguage": "en",
+    "abapLanguageVersion": "cloudDevelopment"
+  },
+  "generalInformation": {
+    "objectType": "DDLS",
+    "objectName": "ZI_DBT_NOTE"
+  },
+  "fields": [
+    {
+      "name": "COMPANYCODE",
+      "nature": "general"
+    },
+    {
+      "name": "ACCOUNTINGDOCUMENT",
+      "nature": "general"
+    },
+    {
+      "name": "FISCALYEAR",
+      "nature": "general"
+    },
+    {
+      "name": "PLANT",
+      "nature": "general"
+    },
+    {
+      "name": "COMPNAYNAME",
+      "nature": "general"
+    },
+    {
+      "name": "COMPNAYADDRESS",
+      "nature": "general"
+    },
+    {
+      "name": "GSTINNO",
+      "nature": "general"
+    },
+    {
+      "name": "COMPANYEMAIL",
+      "nature": "general"
+    },
+    {
+      "name": "COMPNAYLOGO",
+      "nature": "general"
+    },
+    {
+      "name": "COMPANYPAN",
+      "nature": "general"
+    },
+    {
+      "name": "SUPPLIER",
+      "nature": "general"
+    },
+    {
+      "name": "SUPPLIERNAME",
+      "nature": "general"
+    },
+    {
+      "name": "SUPPLIERFULLNAME",
+      "nature": "general"
+    },
+    {
+      "name": "TAXNUMBER3",
+      "nature": "general"
+    },
+    {
+      "name": "REGION",
+      "nature": "general"
+    },
+    {
+      "name": "CITYNAME",
+      "nature": "general"
+    },
+    {
+      "name": "POSTALCODE",
+      "nature": "general"
+    },
+    {
+      "name": "STREETNAME",
+      "nature": "general"
+    },
+    {
+      "name": "BUSINESSPARTNERPANNUMBER",
+      "nature": "general"
+    },
+    {
+      "name": "STREETPREFIXNAME1",
+      "nature": "general"
+    },
+    {
+      "name": "STREETPREFIXNAME2",
+      "nature": "general"
+    },
+    {
+      "name": "HOUSENUMBER",
+      "nature": "general"
+    },
+    {
+      "name": "BUILDING",
+      "nature": "general"
+    },
+    {
+      "name": "TAXABLE_VALUE",
+      "nature": "general"
+    },
+    {
+      "name": "CGST",
+      "nature": "general"
+    },
+    {
+      "name": "SGST",
+      "nature": "general"
+    },
+    {
+      "name": "IGST",
+      "nature": "general"
+    },
+    {
+      "name": "CGSTRATE",
+      "nature": "general"
+    },
+    {
+      "name": "SGSTRATE",
+      "nature": "general"
+    },
+    {
+      "name": "IGSTRATE",
+      "nature": "general"
+    },
+    {
+      "name": "INVOICE_AMOUNT",
+      "nature": "general"
+    },
+    {
+      "name": "TAXCODE",
+      "nature": "general"
+    },
+    {
+      "name": "GLACCOUNT",
+      "nature": "general"
+    },
+    {
+      "name": "INVOICEREFERENCE",
+      "nature": "general"
+    },
+    {
+      "name": "PRODUCT",
+      "nature": "general"
+    },
+    {
+      "name": "PURCHASINGDOCUMENT",
+      "nature": "general"
+    },
+    {
+      "name": "BUSINESSPLACE",
+      "nature": "general"
+    },
+    {
+      "name": "ORIGINALREFERENCEDOCUMENT",
+      "nature": "general"
+    },
+    {
+      "name": "POSTINGDATE",
+      "nature": "general"
+    },
+    {
+      "name": "DOCUMENTDATE",
+      "nature": "general"
+    },
+    {
+      "name": "ACCOUNTINGDOCUMENTTYPE",
+      "nature": "general"
+    },
+    {
+      "name": "AMOUNTINCOMPANYCODECURRENCY",
+      "nature": "general"
+    },
+    {
+      "name": "QUANTITYINENTRYUNIT",
+      "nature": "general"
+    },
+    {
+      "name": "CHARTOFACCOUNTS",
+      "nature": "general"
+    },
+    {
+      "name": "PURCHASINGDOCUMENTPRICEUNIT",
+      "nature": "general"
+    },
+    {
+      "name": "TRANSACTIONTYPEDETERMINATION",
+      "nature": "general"
+    },
+    {
+      "name": "BASEUNIT",
+      "nature": "general"
+    },
+    {
+      "name": "IN_HSNORSACCODE",
+      "nature": "general"
+    },
+    {
+      "name": "COMPANYCODECURRENCY",
+      "nature": "general"
+    },
+    {
+      "name": "GOODSMOVEMENTENTRYUNIT",
+      "nature": "general"
+    },
+    {
+      "name": "PRODUCTDESCRIPTION",
+      "nature": "general"
+    },
+    {
+      "name": "DOCUMENTREFERENCEID",
+      "nature": "general"
+    },
+    {
+      "name": "GLACCOUNTNAME",
+      "nature": "general"
+    }
+  ]
+}

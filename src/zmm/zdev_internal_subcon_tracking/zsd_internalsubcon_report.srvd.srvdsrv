@@ -1,0 +1,4 @@
+@EndUserText.label: 'Service Definition for Internal Subcon Tracking Report'
+define service Zsd_internalsubcon_report {
+  expose ZC_INTERNAL_TRASNPORT_REPORT;
+}

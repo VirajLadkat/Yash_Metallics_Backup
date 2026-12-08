@@ -1,0 +1,5 @@
+@EndUserText.label: 'Transfer Posting Service Definition'
+define service ZSD_TRANSFER_POSTING {
+  expose ZI_MATERIAL_VH;
+  expose ZI_SUPPLIERNAME;
+}

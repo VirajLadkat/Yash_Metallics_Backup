@@ -1,0 +1,53 @@
+managed implementation in class zbp_i_heatnodetail unique;
+strict ( 2 );
+with draft;
+define behavior for ZI_HEATNODETAIL //alias <alias_name>
+persistent table zdt_heatnodetail
+draft table zdt_heatnodet_d
+lock master
+total etag LastChangedAt
+authorization master ( global )
+//etag master <field_name>
+{
+  create;
+  update;
+  delete;
+
+  draft action Edit;
+  draft action Activate optimized;
+  draft action Discard;
+  draft action Resume;
+  draft determine action Prepare;
+
+  field ( readonly ,  numbering : managed ) Headerid;
+
+  field ( readonly )
+  Createdat,
+  Createdby,
+  Lastchangedby,
+  Lastchangedat;
+
+  association _Heatnocomponent { create; with draft;}
+}
+
+define behavior for ZI_HEATNOCOMP //alias <alias_name>
+persistent table zdt_heatnocomp
+draft table zdt_heatnocomp_d
+lock dependent by _Head
+authorization dependent by _Head
+//etag master <field_name>
+{
+  update;
+  delete;
+  field ( readonly, numbering : managed )
+  Childid;
+
+  field ( readonly )
+  Headerid,
+  Createdat,
+  Createdby,
+  Lastchangedby,
+  Lastchangedat;
+
+  association _Head{with draft;}
+}

@@ -1,0 +1,35 @@
+{
+  "formatVersion": "2",
+  "header": {
+    "description": "An SAP Fiori application.",
+    "originalLanguage": "en",
+    "abapLanguageVersion": "cloudDevelopment"
+  },
+  "generalInformation": {
+    "appType": "ui5",
+    "catalogId": "SAP_TC_UI5_REPO_UIAD",
+    "targetMappingTitle": "Subcontracting Purchase Order"
+  },
+  "ui5AppDetails": {
+    "appId": "subconpurchaseorder"
+  },
+  "navigation": {
+    "targetMappingId": "ZSUBCONPO_UI5R_TM",
+    "semanticObject": "subconpo",
+    "action": "create",
+    "desktop": true,
+    "tablet": true,
+    "phone": true
+  },
+  "tiles": [
+    {
+      "id": "ZSUBCONPO_UI5R_AL",
+      "tileType": "static",
+      "isDefault": true,
+      "standard": {
+        "title": "Subcontracting Purchase Order",
+        "subtitle": "Create"
+      }
+    }
+  ]
+}

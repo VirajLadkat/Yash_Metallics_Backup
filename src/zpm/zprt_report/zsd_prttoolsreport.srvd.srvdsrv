@@ -1,0 +1,5 @@
+@EndUserText.label: 'PRT Tools Report Service Definition'
+define service ZSD_PRTToolsReport {
+  expose ZI_PRTTools_2;
+  expose ZI_PRT;
+}

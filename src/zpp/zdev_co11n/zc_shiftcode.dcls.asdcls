@@ -1,0 +1,6 @@
+@EndUserText.label: 'ZC_SHIFTCODE'
+@MappingRole: true
+define role ZC_SHIFTCODE {
+  grant select on ZC_SHIFTCODE
+  where INHERITING CONDITIONS FROM ENTITY ZR_SHIFTCODE REPLACING { ROOT WITH _BaseEntity };
+}

@@ -1,0 +1,24 @@
+managed implementation in class zbp_i_scrptounstok unique;
+strict ( 2 );
+with draft;
+define behavior for ZI_SCRPTOUNSTOK //alias <alias_name>
+persistent table zdt_scrptounstok
+draft table ZDT_SCRPTOUNSTKD
+lock master
+total etag Lastchangedat
+authorization master ( instance )
+//etag master <field_name>
+{
+  create ( authorization : global );
+  update;
+  delete;
+
+  draft action Edit;
+  draft action Activate optimized;
+  draft action Discard;
+  draft action Resume;
+  draft determine action Prepare;
+
+  field ( readonly, numbering : managed ) Uiid;
+  field ( readonly) Inspectionlot;
+}

@@ -1,0 +1,98 @@
+{
+  "formatVersion": "1",
+  "header": {
+    "description": "ZI_SA_SUPPLIER_PAYMENT",
+    "originalLanguage": "en",
+    "abapLanguageVersion": "cloudDevelopment"
+  },
+  "generalInformation": {
+    "objectType": "DDLS",
+    "objectName": "ZI_SA_SUPPLIER_PAYMENT"
+  },
+  "fields": [
+    {
+      "name": "SUPPLIER",
+      "nature": "general"
+    },
+    {
+      "name": "SUPPLIERNAME",
+      "nature": "general"
+    },
+    {
+      "name": "SUPPLIERFULLNAME",
+      "nature": "general"
+    },
+    {
+      "name": "TAXNUMBER3",
+      "nature": "general"
+    },
+    {
+      "name": "REGION",
+      "nature": "general"
+    },
+    {
+      "name": "CITYNAME",
+      "nature": "general"
+    },
+    {
+      "name": "POSTALCODE",
+      "nature": "general"
+    },
+    {
+      "name": "STREETNAME",
+      "nature": "general"
+    },
+    {
+      "name": "COUNTRY",
+      "nature": "general"
+    },
+    {
+      "name": "PHONENUMBER1",
+      "nature": "general"
+    },
+    {
+      "name": "BUSINESSPARTNERPANNUMBER",
+      "nature": "general"
+    },
+    {
+      "name": "EMAILADDRESS",
+      "nature": "general"
+    },
+    {
+      "name": "ADDRESSID",
+      "nature": "general"
+    },
+    {
+      "name": "STREETPREFIXNAME1",
+      "nature": "general"
+    },
+    {
+      "name": "STREETPREFIXNAME2",
+      "nature": "general"
+    },
+    {
+      "name": "STREETSUFFIXNAME1",
+      "nature": "general"
+    },
+    {
+      "name": "STREETSUFFIXNAME2",
+      "nature": "general"
+    },
+    {
+      "name": "BPIDENTIFICATIONNUMBER",
+      "nature": "general"
+    },
+    {
+      "name": "DISTRICTNAME",
+      "nature": "general"
+    },
+    {
+      "name": "HOUSENUMBER",
+      "nature": "general"
+    },
+    {
+      "name": "BUILDING",
+      "nature": "general"
+    }
+  ]
+}

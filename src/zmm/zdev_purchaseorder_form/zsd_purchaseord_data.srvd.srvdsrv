@@ -1,0 +1,7 @@
+@EndUserText.label: 'Service Definiton for Purchase Order Data'
+define service ZSD_PURCHASEORD_DATA {
+  expose ZR_FINAL_PO_FORM;
+  expose ZI_OPERATIONWISE_FORM;
+  expose zi_po_vh;
+  expose ZI_POOPERATIONWISE_VH;
+}

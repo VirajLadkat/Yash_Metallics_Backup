@@ -1,0 +1,11 @@
+@EndUserText: {
+  label: 'Service Definition for ZC_CASTING_HDR'
+}
+@ObjectModel: {
+  leadingEntity: {
+    name: 'ZC_CASTING_HDR'
+  }
+}
+define service ZUI_CASTING_HDR000_O4 provider contracts odata_v4_ui {
+  expose ZC_CASTING_HDR;
+}

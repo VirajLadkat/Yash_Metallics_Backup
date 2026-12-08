@@ -1,0 +1,23 @@
+managed implementation in class zbp_i_reworkprod unique;
+strict ( 2 );
+with draft;
+define behavior for ZI_REWORKPROD //alias <alias_name>
+persistent table zdt_reworkprod
+draft table zdt_reworkprod_d
+lock master
+total etag Lastchangedat
+authorization master ( instance )
+//etag master <field_name>
+{
+  create ( authorization : global );
+  update;
+  delete;
+
+  draft action Edit;
+  draft action Activate optimized;
+  draft action Discard;
+  draft action Resume;
+  draft determine action Prepare;
+
+  field ( readonly, numbering : managed ) Uiid;
+}

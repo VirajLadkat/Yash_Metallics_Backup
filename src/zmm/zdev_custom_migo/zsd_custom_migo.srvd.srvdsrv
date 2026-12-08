@@ -1,0 +1,13 @@
+@EndUserText.label: 'Custom MIGO Service Definition'
+define service ZSD_CUSTOM_MIGO {
+  expose ZI_GATEENTRY_DATA;
+  expose ZI_GATEENTRY_ALLDATA;
+  expose ZI_FREIGHT_SUPPLIER;
+  expose ZI_MATDOC_FOR_MIGO;
+  expose ZI_SUPPLIERNAME;
+  expose ZI_STORAGELOC_VH;
+  expose ZI_OPERATION_DETAILS;
+  expose ZI_MATDOCWITHPO_AND_TAX;
+  expose ZI_PENDING_GATEENTRY;
+  expose I_POSubcontractingCompAPI01 as POSubconComponents;
+}

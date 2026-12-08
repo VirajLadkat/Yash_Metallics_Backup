@@ -1,0 +1,4 @@
+@EndUserText.label: 'Billing Document Service Definition'
+define service ZSD_BillingDocument {
+  expose ZI_BillingDocument;
+}

@@ -1,0 +1,27 @@
+@EndUserText.label: 'Service Definition for custom purchase requisition'
+define service ZSD_PurchaseRequisition {
+  expose ZI_Mat_Master;
+  expose I_StorageLocation          as StorageLocationVH;
+  expose I_PurchasingGroup          as PurchasingGroup;
+  expose I_UnitOfMeasureText        as UnitOfMeasureText;
+  expose I_CnsldtnMaterialGroupVH   as MaterialGroupVH;
+  expose ZI_CostCenter              as CostCenter;
+  expose ZI_GLAccounts              as GLAccounts;
+  expose I_TaxCode                  as TaxCodes;
+  expose I_Supplier                 as Suppliers;
+  expose I_PurchasingOrganization   as PurchasingOrganization;
+  expose I_MRPControllerVH          as MRPController;
+  expose ZI_WBSElement              as WBSElement;
+  expose ZI_PRData                  as PurchaseRequisition;
+  expose I_CurrencyStdVH            as CurrencyStdVH;
+  expose ZI_PurchaseRequisitionList as PurchaseRequisitionList;
+  expose ZI_PurchaseReqnAcctAssgmt  as PurchaseReqnAcctAssgmt;
+  expose ZI_AssetList               as AssetList;
+  expose ZI_PlantAddress            as PlantAddress;
+  expose ZI_GetAddressByPlant       as GetAddressByPlant;
+  expose ZI_OpenStockQuantity       as OpenQtySet;
+  expose ZI_PRAccountAssignment     as PRAccountAssignment;
+  expose ZI_WBSBudgetData           as BudgetEntitySet;
+  expose I_Plant                    as Plants;
+  expose I_ProductValuationBasic    as ProductValuation;
+}

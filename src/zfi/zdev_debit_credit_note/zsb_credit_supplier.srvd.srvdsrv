@@ -1,0 +1,4 @@
+@EndUserText.label: 'Service Definiton for Supplier Credit Note'
+define service ZSB_CREDIT_SUPPLIER {
+  expose ZI_CREDIT_SUPPLIER;
+}

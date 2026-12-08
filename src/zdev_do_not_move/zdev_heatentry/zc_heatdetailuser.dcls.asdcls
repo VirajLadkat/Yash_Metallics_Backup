@@ -1,0 +1,6 @@
+@EndUserText.label: 'ZC_HEATDETAILUSER'
+@MappingRole: true
+define role ZC_HEATDETAILUSER {
+  grant select on ZC_HEATDETAILUSER
+  where INHERITING CONDITIONS FROM ENTITY ZR_HEATDETAILUSER REPLACING { ROOT WITH _BaseEntity };
+}

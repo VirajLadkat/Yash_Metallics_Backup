@@ -1,0 +1,86 @@
+managed implementation in class zbp_i_toolingbom unique;
+strict ( 2 );
+with draft;
+
+define behavior for ZI_TOOLINGBOM alias ZrToolingBOM
+persistent table zdt_toolingbom
+draft table zdt_toolingbom_d
+lock master
+total etag Lastchangedat
+authorization master ( global )
+{
+  field ( readonly, numbering : managed )
+  Headerid;
+
+  field ( readonly )
+  Createdat,
+  Createdby,
+  Lastchangedby,
+  Lastchangedat;
+
+  create;
+  update;
+  delete;
+
+  draft action Edit;
+  draft action Activate optimized;
+  draft action Discard;
+  draft action Resume;
+  draft determine action Prepare;
+
+  association _BOMComponent { create; with draft; }
+
+  mapping for zdt_toolingbom corresponding
+    {
+      Headerid           = HEADERID;
+      Bomno              = BOMNO;
+      Product            = PRODUCT;
+      Productdescription = PRODUCTDESCRIPTION;
+      Plant              = PLANT;
+      Createdat          = CREATEDAT;
+      Createdby          = CREATEDBY;
+      Lastchangedby      = LASTCHANGEDBY;
+      Lastchangedat      = LASTCHANGEDAT;
+    }
+}
+
+define behavior for ZI_TOOLBOMCOMP alias ZrToolBomComp
+persistent table zdt_toolbomcomp
+draft table zdt_toolbomcompd
+lock dependent by _Head
+authorization dependent by _Head
+{
+  field ( readonly, numbering : managed )
+  Childid;
+
+  field ( readonly )
+  Headerid,
+  Createdat,
+  Createdby,
+  Lastchangedby,
+  Lastchangedat;
+
+
+  update;
+  delete;
+
+  association _Head { with draft; }
+  mapping for zdt_toolbomcomp corresponding
+    {
+      Headerid            = HEADERID;
+      Bomno               = BOMNO;
+      Product             = PRODUCT;
+      Plant               = PLANT;
+      Baseqty             = BASEQTY;
+      Component           = COMPONENT;
+      Componentdesc       = COMPONENTDESC;
+      Units               = UNITS;
+      Noofinserts         = NOOFINSERTS;
+      Toollifecuttingedge = TOOLLIFECUTTINGEDGE;
+      Noofcuttingedge     = NOOFCUTTINGEDGE;
+      Createdat           = CREATEDAT;
+      Createdby           = CREATEDBY;
+      Lastchangedby       = LASTCHANGEDBY;
+      Lastchangedat       = LASTCHANGEDAT;
+    }
+}

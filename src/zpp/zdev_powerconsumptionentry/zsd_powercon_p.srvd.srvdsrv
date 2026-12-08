@@ -1,0 +1,7 @@
+@EndUserText.label: 'Service definition for PowerCon'
+define service ZSD_POWERCON_P {
+  expose ZC_POWERCON_P      as Head;
+  expose ZC_POWERCON_C      as Furnaces;
+  expose I_Plant            as Plants;
+  expose ZI_POWERCON_REPORT as PowerconEntryList;
+}

@@ -1,0 +1,11 @@
+@EndUserText: {
+  label: 'Service Definition for ZC_PURCH_OP_I'
+}
+@ObjectModel: {
+  leadingEntity: {
+    name: 'ZC_PURCH_OP_I'
+  }
+}
+define service ZUI_PURCH_OP_I_O4 provider contracts odata_v4_ui {
+  expose ZC_PURCH_OP_I;
+}

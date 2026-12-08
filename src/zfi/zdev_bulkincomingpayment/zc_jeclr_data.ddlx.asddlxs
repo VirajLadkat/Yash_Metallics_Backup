@@ -1,0 +1,316 @@
+@Metadata.layer: #CORE
+@UI.headerInfo.title.type: #STANDARD
+@UI.headerInfo.title.value: 'Companycode'
+@UI.headerInfo.description.type: #STANDARD
+@UI.headerInfo.description.value: 'Companycode'
+annotate view ZC_JECLR_DATA with
+{
+  @UI.facet: [ {
+    label: 'General Information', 
+    id: 'GeneralInfo', 
+    purpose: #STANDARD, 
+    position: 10 , 
+    type: #IDENTIFICATION_REFERENCE
+  },
+  {
+      id            : 'InvoiceItems',
+      type          : #LINEITEM_REFERENCE,
+      label         : 'Invoice Items',
+      position      : 11,
+      targetElement : '_InvoiceItems'
+    }
+  
+  ]
+  @EndUserText.label: 'Companycode'
+  @UI.identification: [ {
+    position: 10 , 
+    label: 'Companycode'
+  } ]
+  @UI.lineItem: [ {
+    position: 10 , 
+    label: 'Companycode'
+  } ]
+  @UI.selectionField: [ {
+    position: 10 
+  } ]
+  Companycode;
+  
+  @EndUserText.label: 'UUID'
+  @UI.identification: [ {
+    position: 20 , 
+    label: 'UUID'
+  } ]
+  @UI.lineItem: [ {
+    position: 20 , 
+    label: 'UUID'
+  } ]
+  @UI.selectionField: [ {
+    position: 20 
+  } ]
+  UUID;
+  
+  @EndUserText.label: 'Journalentry'
+  @UI.identification: [ {
+    position: 30 , 
+    label: 'Journalentry'
+  } ]
+  @UI.lineItem: [ {
+    position: 30 , 
+    label: 'Journalentry'
+  } ]
+  @UI.selectionField: [ {
+    position: 30 
+  } ]
+  Journalentry;
+  
+  @EndUserText.label: 'Customer'
+  @UI.identification: [ {
+    position: 40 , 
+    label: 'Customer'
+  } ]
+  @UI.lineItem: [ {
+    position: 40 , 
+    label: 'Customer'
+  } ]
+  @UI.selectionField: [ {
+    position: 40 
+  } ]
+  Customer;
+  
+  @EndUserText.label: 'Clearingstatus'
+  @UI.identification: [ {
+    position: 50 , 
+    label: 'Clearingstatus'
+  } ]
+  @UI.lineItem: [ {
+    position: 50 , 
+    label: 'Clearingstatus'
+  } ]
+  @UI.selectionField: [ {
+    position: 50 
+  } ]
+  Clearingstatus;
+  
+  @EndUserText.label: 'Assignment'
+  @UI.identification: [ {
+    position: 60 , 
+    label: 'Assignment'
+  } ]
+  @UI.lineItem: [ {
+    position: 60 , 
+    label: 'Assignment'
+  } ]
+  @UI.selectionField: [ {
+    position: 60 
+  } ]
+  Assignment;
+  
+  @EndUserText.label: 'Journalentrydate'
+  @UI.identification: [ {
+    position: 70 , 
+    label: 'Journalentrydate'
+  } ]
+  @UI.lineItem: [ {
+    position: 70 , 
+    label: 'Journalentrydate'
+  } ]
+  @UI.selectionField: [ {
+    position: 70 
+  } ]
+  Journalentrydate;
+  
+  @EndUserText.label: 'Journalentrytype'
+  @UI.identification: [ {
+    position: 80 , 
+    label: 'Journalentrytype'
+  } ]
+  @UI.lineItem: [ {
+    position: 80 , 
+    label: 'Journalentrytype'
+  } ]
+  @UI.selectionField: [ {
+    position: 80 
+  } ]
+  Journalentrytype;
+  
+  @EndUserText.label: 'Specialglindicator'
+  @UI.identification: [ {
+    position: 90 , 
+    label: 'Specialglindicator'
+  } ]
+  @UI.lineItem: [ {
+    position: 90 , 
+    label: 'Specialglindicator'
+  } ]
+  @UI.selectionField: [ {
+    position: 90 
+  } ]
+  Specialglindicator;
+  
+  @EndUserText.label: 'DueDate'
+  @UI.identification: [ {
+    position: 100 , 
+    label: 'DueDate'
+  } ]
+  @UI.lineItem: [ {
+    position: 100 , 
+    label: 'DueDate'
+  } ]
+  @UI.selectionField: [ {
+    position: 100 
+  } ]
+  DueDate;
+  
+  @EndUserText.label: 'Amount'
+  @UI.identification: [ {
+    position: 110 , 
+    label: 'Amount'
+  } ]
+  @UI.lineItem: [ {
+    position: 110 , 
+    label: 'Amount'
+  } ]
+  @UI.selectionField: [ {
+    position: 110 
+  } ]
+  Amount;
+  
+  @EndUserText.label: 'Clearingjournalentry'
+  @UI.identification: [ {
+    position: 120 , 
+    label: 'Clearingjournalentry'
+  } ]
+  @UI.lineItem: [ {
+    position: 120 , 
+    label: 'Clearingjournalentry'
+  } ]
+  @UI.selectionField: [ {
+    position: 120 
+  } ]
+  Clearingjournalentry;
+  
+  @EndUserText.label: 'Companyname'
+  @UI.identification: [ {
+    position: 130 , 
+    label: 'Companyname'
+  } ]
+  @UI.lineItem: [ {
+    position: 130 , 
+    label: 'Companyname'
+  } ]
+  @UI.selectionField: [ {
+    position: 130 
+  } ]
+  Companyname;
+  
+  @EndUserText.label: 'Journalentrycreatedby'
+  @UI.identification: [ {
+    position: 140 , 
+    label: 'Journalentrycreatedby'
+  } ]
+  @UI.lineItem: [ {
+    position: 140 , 
+    label: 'Journalentrycreatedby'
+  } ]
+  @UI.selectionField: [ {
+    position: 140 
+  } ]
+  Journalentrycreatedby;
+  
+  @EndUserText.label: 'Originalreference'
+  @UI.identification: [ {
+    position: 150 , 
+    label: 'Originalreference'
+  } ]
+  @UI.lineItem: [ {
+    position: 150 , 
+    label: 'Originalreference'
+  } ]
+  @UI.selectionField: [ {
+    position: 150 
+  } ]
+  Originalreference;
+  
+  @EndUserText.label: 'Clearing Text'
+  @UI.identification: [ {
+    position: 151 , 
+    label: 'Clearing Text'
+  } ]
+  @UI.lineItem: [ {
+    position: 151 , 
+    label: 'ClearingText'
+  } ]
+  @UI.selectionField: [ {
+    position: 151 
+  } ]
+  ClearingText;
+  
+  @EndUserText.label: 'Clearingdate'
+  @UI.identification: [ {
+    position: 160 , 
+    label: 'Clearingdate'
+  } ]
+  @UI.lineItem: [ {
+    position: 160 , 
+    label: 'Clearingdate'
+  } ]
+  @UI.selectionField: [ {
+    position: 160 
+  } ]
+  Clearingdate;
+  
+  @UI.identification: [ {
+    position: 170 
+  } ]
+  @UI.lineItem: [ {
+    position: 170 
+  } ]
+  @UI.selectionField: [ {
+    position: 170 
+  } ]
+  Createdat;
+  
+  @UI.identification: [ {
+    position: 180 
+  } ]
+  @UI.lineItem: [ {
+    position: 180 
+  } ]
+  @UI.selectionField: [ {
+    position: 180 
+  } ]
+  Createdby;
+  
+  @UI.identification: [ {
+    position: 190 
+  } ]
+  @UI.lineItem: [ {
+    position: 190 
+  } ]
+  @UI.selectionField: [ {
+    position: 190 
+  } ]
+  Lastchangedby;
+  
+  @UI.identification: [ {
+    position: 200 
+  } ]
+  @UI.lineItem: [ {
+    position: 200 
+  } ]
+  @UI.selectionField: [ {
+    position: 200 
+  } ]
+  Lastchangedat;
+  
+  @UI.identification: [ {
+    position: 210 
+  } ]
+  @UI.lineItem: [ {
+    position: 210 
+  } ]
+  @UI.selectionField: [ {
+    position: 210 
+  } ]
+  Locallastchangedat;
+}

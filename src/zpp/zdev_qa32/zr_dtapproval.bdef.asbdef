@@ -1,0 +1,58 @@
+managed implementation in class ZBP_R_DTAPPROVAL unique;
+strict ( 2 );
+with draft;
+extensible;
+define behavior for ZR_DTAPPROVAL alias ZrDtapproval
+persistent table ZDT_APPROVAL
+extensible
+draft table ZDTAPPROVAL_D
+etag master Locallastchangedat
+lock master total etag Locallastchangedat
+authorization master( global )
+{
+  field ( mandatory : create )
+   Inspectionlot,
+   Plant,
+   Approvermailid;
+
+  field ( readonly )
+   Createdat,
+   Createdby,
+   Lastchangedby,
+   Lastchangedat,
+   Locallastchangedat;
+
+  field ( readonly : update )
+   Inspectionlot,
+   Plant,
+   Approvermailid;
+
+
+  create;
+  update;
+  delete;
+
+  draft action Activate optimized;
+  draft action Discard;
+  draft action Edit;
+  draft action Resume;
+  draft determine action Prepare;
+
+  mapping for ZDT_APPROVAL corresponding extensible
+  {
+    Inspectionlot = INSPECTIONLOT;
+    Plant = PLANT;
+    Approvermailid = APPROVERMAILID;
+    Approvername = APPROVERNAME;
+    Approverlevel = APPROVERLEVEL;
+    Approverleveldescription = APPROVERLEVELDESCRIPTION;
+    Status = STATUS;
+    RejectionReason = REJECTIONREASON;
+    Createdat = CREATEDAT;
+    Createdby = CREATEDBY;
+    Lastchangedby = LASTCHANGEDBY;
+    Lastchangedat = LASTCHANGEDAT;
+    Locallastchangedat = LOCALLASTCHANGEDAT;
+  }
+
+}

@@ -1,0 +1,45 @@
+managed implementation in class ZBP_R_DEPART_CBO unique;
+strict ( 2 );
+with draft;
+extensible;
+define behavior for ZR_DEPART_CBO alias ZrDepartCbo
+persistent table ZDT_DEPART_CBO
+extensible
+draft table ZDTDEPART_CBO_D
+etag master Lastchangedat
+lock master total etag Lastchangedat
+authorization master( global )
+{
+  field ( mandatory : create )
+   Dept;
+
+  field ( readonly )
+   Createdat,
+   Createdby,
+   Lastchangedby,
+   Lastchangedat;
+
+  field ( readonly : update )
+   Dept;
+
+
+  create;
+  update;
+  delete;
+
+  draft action Activate optimized;
+  draft action Discard;
+  draft action Edit;
+  draft action Resume;
+  draft determine action Prepare;
+
+  mapping for ZDT_DEPART_CBO corresponding extensible
+  {
+    Dept = DEPT;
+    Createdat = CREATEDAT;
+    Createdby = CREATEDBY;
+    Lastchangedby = LASTCHANGEDBY;
+    Lastchangedat = LASTCHANGEDAT;
+  }
+
+}

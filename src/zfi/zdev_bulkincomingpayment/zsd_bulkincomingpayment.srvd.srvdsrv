@@ -1,0 +1,12 @@
+@EndUserText.label: 'Service Definition for Bulk Incoming  Payment'
+define service ZSD_BulkIncomingPayment {
+  expose ZI_OpenItems1;
+  expose I_CompanyCode             as CompanyCode;
+  expose I_GLAccount               as GLAccounts;
+  expose I_Customer                as Customer;
+  expose I_Housebank               as HouseBank;
+  expose I_HouseBankAccountLinkage as HouseBankAccount;
+  expose I_ProfitCenter            as ProfitCenter;
+  expose ZI_ClearingData           as ClearingData;
+  expose I_ValuationArea           as Plants;
+}

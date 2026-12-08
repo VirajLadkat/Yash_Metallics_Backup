@@ -1,0 +1,69 @@
+managed implementation in class ZBP_R_SCRAPORD_CBO unique;
+strict ( 2 );
+with draft;
+extensible;
+define behavior for ZR_SCRAPORD_CBO alias ZrScrapordCbo
+persistent table ZDT_SCRAPORD_CBO
+extensible
+draft table ZDTSCRPORD_CBO_D
+etag master Lastchangedat
+lock master total etag Lastchangedat
+authorization master( global )
+{
+  field ( mandatory : create )
+   Plant,
+   OrderNo,
+   Component;
+
+  field ( readonly )
+   Createdat,
+   Createdby,
+   Lastchangedby,
+   Lastchangedat;
+
+  field ( readonly : update )
+   Plant,
+   OrderNo,
+   Component;
+
+
+  create;
+  update;
+  delete;
+
+  draft action Activate optimized;
+  draft action Discard;
+  draft action Edit;
+  draft action Resume;
+  draft determine action Prepare;
+
+  mapping for ZDT_SCRAPORD_CBO corresponding extensible
+  {
+    Plant = PLANT;
+    OrderNo = ORDER_NO;
+    Component = COMPONENT;
+    SapDescription = SAP_DESCRIPTION;
+    Date1 = DATE1;
+    Material = MATERIAL;
+    HeaderMaterialDesc = HEADER_MATERIAL_DESC;
+    OrderType = ORDER_TYPE;
+    BaseUnit = BASE_UNIT;
+    TotalWeightInKg = TOTAL_WEIGHT_IN_KG;
+    Item = ITEM;
+    ComponentDescription = COMPONENT_DESCRIPTION;
+    ComponentQuantity = COMPONENT_QUANTITY;
+    StorageLocation = STORAGE_LOCATION;
+    Weight = WEIGHT;
+    TotalWeight = TOTAL_WEIGHT;
+    SlipWeight  = SLIP_WEIGHT;
+    Remark = REMARK;
+    OrderConfirmed = ORDER_CONFIRMED;
+    Createdat = CREATEDAT;
+    Createdby = CREATEDBY;
+    Lastchangedby = LASTCHANGEDBY;
+    Lastchangedat = LASTCHANGEDAT;
+    AvailableStock = AVAILABLE_STOCK;
+    Batch = BATCH;
+  }
+
+}

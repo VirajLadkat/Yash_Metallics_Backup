@@ -1,0 +1,48 @@
+managed implementation in class ZBP_R_PLANTFURNACE unique;
+strict ( 2 );
+with draft;
+extensible;
+define behavior for ZR_PLANTFURNACE alias ZrPlantfurnace
+persistent table ZDT_PLANTFURNACE
+extensible
+draft table ZDTPLNTFURNACE_D
+etag master Lastchangedat
+lock master total etag Lastchangedat
+authorization master( global )
+{
+  field ( mandatory : create )
+   Plant,
+   Furnace;
+
+  field ( readonly )
+   Createdat,
+   Createdby,
+   Lastchangedby,
+   Lastchangedat;
+
+  field ( readonly : update )
+   Plant,
+   Furnace;
+
+
+  create;
+  update;
+  delete;
+
+  draft action Activate optimized;
+  draft action Discard;
+  draft action Edit;
+  draft action Resume;
+  draft determine action Prepare;
+
+  mapping for ZDT_PLANTFURNACE corresponding extensible
+  {
+    Plant = PLANT;
+    Furnace = FURNACE;
+    Createdat = CREATEDAT;
+    Createdby = CREATEDBY;
+    Lastchangedby = LASTCHANGEDBY;
+    Lastchangedat = LASTCHANGEDAT;
+  }
+
+}

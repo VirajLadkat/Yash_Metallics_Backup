@@ -1,0 +1,34 @@
+{
+  "formatVersion": "2",
+  "header": {
+    "description": "Gate Person TMG",
+    "originalLanguage": "en",
+    "abapLanguageVersion": "cloudDevelopment"
+  },
+  "generalInformation": {
+    "appType": "ui5",
+    "catalogId": "SAP_TC_ALV5_DEFAULT"
+  },
+  "ui5AppDetails": {
+    "appId": "gatepersontmg"
+  },
+  "navigation": {
+    "targetMappingId": "ZLD_GATEPERSON_TMG_TM",
+    "semanticObject": "GATE_PERSON_TMG",
+    "action": "manage",
+    "desktop": true,
+    "tablet": true,
+    "phone": true
+  },
+  "tiles": [
+    {
+      "id": "ZLD_GATEPERSON_TMG_AL",
+      "tileType": "static",
+      "standard": {
+        "title": "Gate Person TMG",
+        "subtitle": "MM",
+        "icon": "sap-icon://person-placeholder"
+      }
+    }
+  ]
+}

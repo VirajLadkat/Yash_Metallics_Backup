@@ -1,0 +1,36 @@
+{
+  "formatVersion": "2",
+  "header": {
+    "description": "An SAP Fiori application.",
+    "originalLanguage": "en",
+    "abapLanguageVersion": "cloudDevelopment"
+  },
+  "generalInformation": {
+    "appType": "ui5",
+    "catalogId": "SAP_TC_UI5_REPO_UIAD",
+    "targetMappingTitle": "Lot Size Billing"
+  },
+  "ui5AppDetails": {
+    "appId": "zlotsizebilling"
+  },
+  "navigation": {
+    "targetMappingId": "UI5R_C4BEABD9D5A25DE0DB323B97959F3307A6B91AF2_TM",
+    "semanticObject": "zlotsizebilling",
+    "action": "lotsizebilling",
+    "desktop": true,
+    "tablet": true,
+    "phone": true
+  },
+  "tiles": [
+    {
+      "id": "UI5R_C4BEABD9D5A25DE0DB323B97959F3307A6B91AF2_AL",
+      "tileType": "static",
+      "isDefault": true,
+      "standard": {
+        "title": "Lot Size Billing",
+        "subtitle": "Split Invoice",
+        "icon": "sap-icon://create-form"
+      }
+    }
+  ]
+}

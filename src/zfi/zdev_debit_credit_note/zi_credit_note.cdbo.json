@@ -1,0 +1,214 @@
+{
+  "formatVersion": "1",
+  "header": {
+    "description": "Credit note cdbo",
+    "originalLanguage": "en",
+    "abapLanguageVersion": "cloudDevelopment"
+  },
+  "generalInformation": {
+    "objectType": "DDLS",
+    "objectName": "ZI_CREDIT_NOTE"
+  },
+  "fields": [
+    {
+      "name": "ACCOUNTINGDOCUMENT",
+      "nature": "general"
+    },
+    {
+      "name": "FISCALYEAR",
+      "nature": "general"
+    },
+    {
+      "name": "COMPANYCODE",
+      "nature": "general"
+    },
+    {
+      "name": "ACCOUNTINGDOCUMENTITEM",
+      "nature": "general"
+    },
+    {
+      "name": "JOURNALENTRYLASTCHANGEDATETIME",
+      "nature": "general"
+    },
+    {
+      "name": "ACCOUNTINGDOCUMENTITEMTYPE",
+      "nature": "general"
+    },
+    {
+      "name": "FINANCIALACCOUNTTYPE",
+      "nature": "general"
+    },
+    {
+      "name": "SPECIALGLCODE",
+      "nature": "general"
+    },
+    {
+      "name": "SPECIALGLTRANSACTIONTYPE",
+      "nature": "general"
+    },
+    {
+      "name": "DEBITCREDITCODE",
+      "nature": "general"
+    },
+    {
+      "name": "TAXCODE",
+      "nature": "general"
+    },
+    {
+      "name": "WITHHOLDINGTAXCODE",
+      "nature": "general"
+    },
+    {
+      "name": "VALUEDATE",
+      "nature": "general"
+    },
+    {
+      "name": "TRANSACTIONTYPEDETERMINATION",
+      "nature": "general"
+    },
+    {
+      "name": "ASSIGNMENTREFERENCE",
+      "nature": "general"
+    },
+    {
+      "name": "DOCUMENTITEMTEXT",
+      "nature": "general"
+    },
+    {
+      "name": "COSTCENTER",
+      "nature": "general"
+    },
+    {
+      "name": "CUSTOMER",
+      "nature": "general"
+    },
+    {
+      "name": "GLACCOUNT",
+      "nature": "general"
+    },
+    {
+      "name": "INVOICEREFERENCE",
+      "nature": "general"
+    },
+    {
+      "name": "PLANT",
+      "nature": "general"
+    },
+    {
+      "name": "PROFITCENTER",
+      "nature": "general"
+    },
+    {
+      "name": "BUSINESSPLACE",
+      "nature": "general"
+    },
+    {
+      "name": "LEDGERGLLINEITEM",
+      "nature": "general"
+    },
+    {
+      "name": "SEGMENT",
+      "nature": "general"
+    },
+    {
+      "name": "ACCOUNTINGDOCUMENTCATEGORY",
+      "nature": "general"
+    },
+    {
+      "name": "POSTINGDATE",
+      "nature": "general"
+    },
+    {
+      "name": "DOCUMENTDATE",
+      "nature": "general"
+    },
+    {
+      "name": "ACCOUNTINGDOCUMENTTYPE",
+      "nature": "general"
+    },
+    {
+      "name": "AMOUNTINCOMPANYCODECURRENCY",
+      "nature": "general"
+    },
+    {
+      "name": "COMPANYCODECURRENCY",
+      "nature": "general"
+    },
+    {
+      "name": "TAXAMOUNTINCOCODECRCY",
+      "nature": "general"
+    },
+    {
+      "name": "TRANSACTIONCURRENCY",
+      "nature": "general"
+    },
+    {
+      "name": "AMOUNTINTRANSACTIONCURRENCY",
+      "nature": "general"
+    },
+    {
+      "name": "BASEUNIT",
+      "nature": "general"
+    },
+    {
+      "name": "QUANTITY",
+      "nature": "general"
+    },
+    {
+      "name": "ORIGINALREFERENCEDOCUMENT",
+      "nature": "general"
+    },
+    {
+      "name": "CONTROLLINGAREA",
+      "nature": "general"
+    },
+    {
+      "name": "CHARTOFACCOUNTS",
+      "nature": "general"
+    },
+    {
+      "name": "CUSTOMERNAME",
+      "nature": "general"
+    },
+    {
+      "name": "ADDRESSID",
+      "nature": "general"
+    },
+    {
+      "name": "TAXNUMBER3",
+      "nature": "general"
+    },
+    {
+      "name": "REGION",
+      "nature": "general"
+    },
+    {
+      "name": "POSTALCODE",
+      "nature": "general"
+    },
+    {
+      "name": "CITYNAME",
+      "nature": "general"
+    },
+    {
+      "name": "STREETNAME",
+      "nature": "general"
+    },
+    {
+      "name": "IN_GSTPLACEOFSUPPLY",
+      "nature": "general"
+    },
+    {
+      "name": "IN_HSNORSACCODE",
+      "nature": "general"
+    },
+    {
+      "name": "ACCOUNTINGDOCUMENTCREATIONDATE",
+      "nature": "general"
+    },
+    {
+      "name": "DOCUMENTREFERENCEID",
+      "nature": "general"
+    }
+  ]
+}

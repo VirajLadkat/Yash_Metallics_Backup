@@ -1,0 +1,554 @@
+{
+  "formatVersion": "1",
+  "header": {
+    "description": "SD Billing Document- Customer Data Browser Object",
+    "originalLanguage": "en",
+    "abapLanguageVersion": "cloudDevelopment"
+  },
+  "generalInformation": {
+    "objectType": "DDLS",
+    "objectName": "ZI_BILLINGDOCUMENT"
+  },
+  "fields": [
+    {
+      "name": "BILLINGDOCUMENT",
+      "nature": "general"
+    },
+    {
+      "name": "BILLINGDOCUMENTITEM",
+      "nature": "general"
+    },
+    {
+      "name": "BILLINGDOCUMENTITEMTEXT",
+      "nature": "general"
+    },
+    {
+      "name": "BILLINGQUANTITYUNIT",
+      "nature": "general"
+    },
+    {
+      "name": "BILLINGQUANTITY",
+      "nature": "general"
+    },
+    {
+      "name": "TRANSACTIONCURRENCY",
+      "nature": "general"
+    },
+    {
+      "name": "NETAMOUNT",
+      "nature": "general"
+    },
+    {
+      "name": "GROSSAMOUNT",
+      "nature": "general"
+    },
+    {
+      "name": "TAXAMOUNT",
+      "nature": "general"
+    },
+    {
+      "name": "DEPARTURECOUNTRY",
+      "nature": "general"
+    },
+    {
+      "name": "REFERENCESDDOCUMENT",
+      "nature": "general"
+    },
+    {
+      "name": "PLANT",
+      "nature": "general"
+    },
+    {
+      "name": "PRODUCT",
+      "nature": "general"
+    },
+    {
+      "name": "BILLTOPARTYGSTIN",
+      "nature": "general"
+    },
+    {
+      "name": "BILLTOPARTYCUSTOMERNAME",
+      "nature": "general"
+    },
+    {
+      "name": "SHIPTOPARTYGSTIN",
+      "nature": "general"
+    },
+    {
+      "name": "SHIPTOPARTYCUSTOMERNAME",
+      "nature": "general"
+    },
+    {
+      "name": "COMPANYCODE_1",
+      "nature": "general"
+    },
+    {
+      "name": "CREATEDBYUSER",
+      "nature": "general"
+    },
+    {
+      "name": "ITEMWEIGHTUNIT",
+      "nature": "general"
+    },
+    {
+      "name": "ITEMNETWEIGHT",
+      "nature": "general"
+    },
+    {
+      "name": "ITEMGROSSWEIGHT",
+      "nature": "general"
+    },
+    {
+      "name": "MATERIALBYCUSTOMER",
+      "nature": "general"
+    },
+    {
+      "name": "SALESORGANIZATION",
+      "nature": "general"
+    },
+    {
+      "name": "DISTRIBUTIONCHANNEL",
+      "nature": "general"
+    },
+    {
+      "name": "DIVISION",
+      "nature": "general"
+    },
+    {
+      "name": "BILLINGDOCUMENTDATE",
+      "nature": "general"
+    },
+    {
+      "name": "TOTALTAXAMOUNT",
+      "nature": "general"
+    },
+    {
+      "name": "CUSTOMERACCOUNTASSIGNMENTGROUP",
+      "nature": "general"
+    },
+    {
+      "name": "FISCALYEAR",
+      "nature": "general"
+    },
+    {
+      "name": "COMPANYCODE",
+      "nature": "general"
+    },
+    {
+      "name": "CUSTOMERGROUP",
+      "nature": "general"
+    },
+    {
+      "name": "CITYCODE",
+      "nature": "general"
+    },
+    {
+      "name": "REGION",
+      "nature": "general"
+    },
+    {
+      "name": "COUNTRY",
+      "nature": "general"
+    },
+    {
+      "name": "DOCUMENTREFERENCEID",
+      "nature": "general"
+    },
+    {
+      "name": "COUNTY",
+      "nature": "general"
+    },
+    {
+      "name": "ACCOUNTINGEXCHANGERATE",
+      "nature": "general"
+    },
+    {
+      "name": "CREATIONDATE",
+      "nature": "general"
+    },
+    {
+      "name": "CREATIONTIME",
+      "nature": "general"
+    },
+    {
+      "name": "BILLINGDOCUMENT_1",
+      "nature": "general"
+    },
+    {
+      "name": "BILLINGDOCUMENTISCANCELLED",
+      "nature": "general"
+    },
+    {
+      "name": "TRANSACTIONCURRENCY_1",
+      "nature": "general"
+    },
+    {
+      "name": "EXCHANGERATETYPE",
+      "nature": "general"
+    },
+    {
+      "name": "BILLINGDOCUMENTTYPE",
+      "nature": "general"
+    },
+    {
+      "name": "ACCOUNTINGPOSTINGSTATUS",
+      "nature": "general"
+    },
+    {
+      "name": "BILLTOPARTY",
+      "nature": "general"
+    },
+    {
+      "name": "BILLTOPARTYCITYNAME",
+      "nature": "general"
+    },
+    {
+      "name": "BILLTOPARTYDISTRICTNAME",
+      "nature": "general"
+    },
+    {
+      "name": "BILLTOPARTYPOSTALCODE",
+      "nature": "general"
+    },
+    {
+      "name": "BILLTOPARTYSTREETNAME",
+      "nature": "general"
+    },
+    {
+      "name": "BILLTOPARTYSTREETPREFIXNAME1",
+      "nature": "general"
+    },
+    {
+      "name": "BILLTOPARTYSTREETPREFIXNAME2",
+      "nature": "general"
+    },
+    {
+      "name": "BILLTOPARTYSTREETSUFFIXNAME1",
+      "nature": "general"
+    },
+    {
+      "name": "BILLTOPARTYSTREETSUFFIXNAME2",
+      "nature": "general"
+    },
+    {
+      "name": "BILLTOPARTYREGION",
+      "nature": "general"
+    },
+    {
+      "name": "BILLTOPARTYCOUNTRY",
+      "nature": "general"
+    },
+    {
+      "name": "BILLTOPARTYHOUSENUMBER",
+      "nature": "general"
+    },
+    {
+      "name": "BILLTOPARTYORGANIZATIONNAME1",
+      "nature": "general"
+    },
+    {
+      "name": "BILLTOPARTYORGANIZATIONNAME2",
+      "nature": "general"
+    },
+    {
+      "name": "BILLTOPARTYORGANIZATIONNAME3",
+      "nature": "general"
+    },
+    {
+      "name": "BILLTOPARTYORGANIZATIONNAME4",
+      "nature": "general"
+    },
+    {
+      "name": "BILLTOPARTYEMAILADDRESS",
+      "nature": "general"
+    },
+    {
+      "name": "SHIPTOPARTY",
+      "nature": "general"
+    },
+    {
+      "name": "SHIPTOPARTYCITYNAME",
+      "nature": "general"
+    },
+    {
+      "name": "SHIPTOPARTYDISTRICTNAME",
+      "nature": "general"
+    },
+    {
+      "name": "SHIPTOPARTYPOSTALCODE",
+      "nature": "general"
+    },
+    {
+      "name": "SHIPTOPARTYSTREETNAME",
+      "nature": "general"
+    },
+    {
+      "name": "SHIPTOPARTYSTREETPREFIXNAME1",
+      "nature": "general"
+    },
+    {
+      "name": "SHIPTOPARTYSTREETPREFIXNAME2",
+      "nature": "general"
+    },
+    {
+      "name": "SHIPTOPARTYSTREETSUFFIXNAME1",
+      "nature": "general"
+    },
+    {
+      "name": "SHIPTOPARTYSTREETSUFFIXNAME2",
+      "nature": "general"
+    },
+    {
+      "name": "SHIPTOPARTYREGION",
+      "nature": "general"
+    },
+    {
+      "name": "SHIPTOPARTYCOUNTRY",
+      "nature": "general"
+    },
+    {
+      "name": "SHIPTOPARTYHOUSENUMBER",
+      "nature": "general"
+    },
+    {
+      "name": "SHIPTOPARTYORGANIZATIONNAME1",
+      "nature": "general"
+    },
+    {
+      "name": "SHIPTOPARTYORGANIZATIONNAME2",
+      "nature": "general"
+    },
+    {
+      "name": "SHIPTOPARTYORGANIZATIONNAME3",
+      "nature": "general"
+    },
+    {
+      "name": "SHIPTOPARTYORGANIZATIONNAME4",
+      "nature": "general"
+    },
+    {
+      "name": "SHIPTOPARTYEMAILADDRESS",
+      "nature": "general"
+    },
+    {
+      "name": "SOLDTOPARTY",
+      "nature": "general"
+    },
+    {
+      "name": "SOLDTOPARTYCITYNAME",
+      "nature": "general"
+    },
+    {
+      "name": "SOLDTOPARTYDISTRICTNAME",
+      "nature": "general"
+    },
+    {
+      "name": "SOLDTOPARTYPOSTALCODE",
+      "nature": "general"
+    },
+    {
+      "name": "SOLDTOPARTYSTREETNAME",
+      "nature": "general"
+    },
+    {
+      "name": "SOLDTOPARTYSTREETPREFIXNAME1",
+      "nature": "general"
+    },
+    {
+      "name": "SOLDTOPARTYSTREETPREFIXNAME2",
+      "nature": "general"
+    },
+    {
+      "name": "SOLDTOPARTYSTREETSUFFIXNAME1",
+      "nature": "general"
+    },
+    {
+      "name": "SOLDTOPARTYSTREETSUFFIXNAME2",
+      "nature": "general"
+    },
+    {
+      "name": "SOLDTOPARTYREGION",
+      "nature": "general"
+    },
+    {
+      "name": "SOLDTOPARTYCOUNTRY",
+      "nature": "general"
+    },
+    {
+      "name": "SOLDTOPARTYYHOUSENUMBER",
+      "nature": "general"
+    },
+    {
+      "name": "SOLDTOPARTYORGANIZATIONNAME1",
+      "nature": "general"
+    },
+    {
+      "name": "SOLDTOPARTYORGANIZATIONNAME2",
+      "nature": "general"
+    },
+    {
+      "name": "SOLDTOPARTYORGANIZATIONNAME3",
+      "nature": "general"
+    },
+    {
+      "name": "SOLDTOPARTYORGANIZATIONNAME4",
+      "nature": "general"
+    },
+    {
+      "name": "PLANTNAME",
+      "nature": "general"
+    },
+    {
+      "name": "PLANTADDRESSEEFULLNAME",
+      "nature": "general"
+    },
+    {
+      "name": "PLANTSTREETNAME",
+      "nature": "general"
+    },
+    {
+      "name": "PLANTSTREETPREFIXNAME1",
+      "nature": "general"
+    },
+    {
+      "name": "PLANTSTREETPREFIXNAME2",
+      "nature": "general"
+    },
+    {
+      "name": "PLANTPOSTALCODE",
+      "nature": "general"
+    },
+    {
+      "name": "PLANTCITYNAME",
+      "nature": "general"
+    },
+    {
+      "name": "PLANTDISTRICTNAME",
+      "nature": "general"
+    },
+    {
+      "name": "PLANTCOUNTRY",
+      "nature": "general"
+    },
+    {
+      "name": "PLANTREGION",
+      "nature": "general"
+    },
+    {
+      "name": "PLANTCOMPANYCODE",
+      "nature": "general"
+    },
+    {
+      "name": "CONDITIONCURRENCY",
+      "nature": "general"
+    },
+    {
+      "name": "PPR0AMOUNT",
+      "nature": "general"
+    },
+    {
+      "name": "JOCGRATE",
+      "nature": "general"
+    },
+    {
+      "name": "JOCGAMOUNT",
+      "nature": "general"
+    },
+    {
+      "name": "JOSGRATE",
+      "nature": "general"
+    },
+    {
+      "name": "JOSGAMOUNT",
+      "nature": "general"
+    },
+    {
+      "name": "JOIGRATE",
+      "nature": "general"
+    },
+    {
+      "name": "JOIGAMOUNT",
+      "nature": "general"
+    },
+    {
+      "name": "JTC2RATE",
+      "nature": "general"
+    },
+    {
+      "name": "JTC2AMOUNT",
+      "nature": "general"
+    },
+    {
+      "name": "ZPACRATE",
+      "nature": "general"
+    },
+    {
+      "name": "ZPACAMOUNT",
+      "nature": "general"
+    },
+    {
+      "name": "ZFRTRATE",
+      "nature": "general"
+    },
+    {
+      "name": "ZFRTAMOUNT",
+      "nature": "general"
+    },
+    {
+      "name": "ZAMARATE",
+      "nature": "general"
+    },
+    {
+      "name": "ZAMAAMOUNT",
+      "nature": "general"
+    },
+    {
+      "name": "ZAMLRATE",
+      "nature": "general"
+    },
+    {
+      "name": "ZAMLAMOUNT",
+      "nature": "general"
+    },
+    {
+      "name": "ZAMPRATE",
+      "nature": "general"
+    },
+    {
+      "name": "ZAMPAMOUNT",
+      "nature": "general"
+    },
+    {
+      "name": "PURCHASEORDERBYCUSTOMER",
+      "nature": "general"
+    },
+    {
+      "name": "CUSTOMERPURCHASEORDERDATE",
+      "nature": "general"
+    },
+    {
+      "name": "INCOTERMSCLASSIFICATION",
+      "nature": "general"
+    },
+    {
+      "name": "INCOTERMSLOCATION1",
+      "nature": "general"
+    },
+    {
+      "name": "INCOTERMSLOCATION2",
+      "nature": "general"
+    },
+    {
+      "name": "CONSUMPTIONTAXCTRLCODE",
+      "nature": "general"
+    },
+    {
+      "name": "ACCOUNTBYCUSTOMER",
+      "nature": "general"
+    },
+    {
+      "name": "CUSTOMERPAYMENTTERMS",
+      "nature": "general"
+    }
+  ]
+}

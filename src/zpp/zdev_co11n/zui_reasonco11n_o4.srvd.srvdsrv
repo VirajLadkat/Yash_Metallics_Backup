@@ -1,0 +1,11 @@
+@EndUserText: {
+  label: 'Service Definition for ZC_DTREASONCO11N'
+}
+@ObjectModel: {
+  leadingEntity: {
+    name: 'ZC_DTREASONCO11N'
+  }
+}
+define service ZUI_REASONCO11N_O4 provider contracts odata_v4_ui {
+  expose ZC_DTREASONCO11N;
+}

@@ -1,0 +1,6 @@
+@EndUserText.label: 'ZR_HEAT_COMP'
+@MappingRole: true
+define role ZR_HEAT_COMP {
+  grant select on ZR_HEAT_COMP
+  where TRUE;
+}

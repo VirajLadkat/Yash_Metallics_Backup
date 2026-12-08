@@ -1,0 +1,46 @@
+managed implementation in class ZBP_R_DISPATCHBY unique;
+strict ( 2 );
+with draft;
+extensible;
+define behavior for ZR_DISPATCHBY alias ZrDispatchby
+persistent table ZDT_DISPATCHBY
+extensible
+draft table ZDISPATCHBY_D
+etag master Lastchangedat
+lock master total etag Lastchangedat
+authorization master( global )
+{
+  field ( mandatory : create )
+   Srno;
+
+  field ( readonly )
+   Createdby,
+   Createdat,
+   Lastchangedby,
+   Lastchangedat;
+
+  field ( readonly : update )
+   Srno;
+
+
+  create;
+  update;
+  delete;
+
+  draft action Activate optimized;
+  draft action Discard;
+  draft action Edit;
+  draft action Resume;
+  draft determine action Prepare;
+
+  mapping for ZDT_DISPATCHBY corresponding extensible
+  {
+    Srno = SRNO;
+    Dispatch = DISPATCH;
+    Createdby = CREATEDBY;
+    Createdat = CREATEDAT;
+    Lastchangedby = LASTCHANGEDBY;
+    Lastchangedat = LASTCHANGEDAT;
+  }
+
+}

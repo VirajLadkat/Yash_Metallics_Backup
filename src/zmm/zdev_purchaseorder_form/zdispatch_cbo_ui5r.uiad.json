@@ -1,0 +1,35 @@
+{
+  "formatVersion": "2",
+  "header": {
+    "description": "An SAP Fiori application.",
+    "originalLanguage": "en",
+    "abapLanguageVersion": "cloudDevelopment"
+  },
+  "generalInformation": {
+    "appType": "ui5",
+    "catalogId": "SAP_TC_UI5_REPO_UIAD",
+    "targetMappingTitle": "Mode Of Dispatch"
+  },
+  "ui5AppDetails": {
+    "appId": "dispatchmodecbo"
+  },
+  "navigation": {
+    "targetMappingId": "ZDISPATCH_CBO_UI5R_TM",
+    "semanticObject": "ModeofDispatch",
+    "action": "CBO",
+    "desktop": true,
+    "tablet": true,
+    "phone": true
+  },
+  "tiles": [
+    {
+      "id": "ZDISPATCH_CBO_UI5R_AL",
+      "tileType": "static",
+      "isDefault": true,
+      "standard": {
+        "title": "Mode Of Dispatch",
+        "subtitle": "CBO"
+      }
+    }
+  ]
+}

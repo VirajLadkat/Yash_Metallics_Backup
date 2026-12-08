@@ -1,0 +1,36 @@
+{
+  "formatVersion": "2",
+  "header": {
+    "description": "An SAP Fiori application.",
+    "originalLanguage": "en",
+    "abapLanguageVersion": "cloudDevelopment"
+  },
+  "generalInformation": {
+    "appType": "ui5",
+    "catalogId": "SAP_TC_UI5_REPO_UIAD",
+    "targetMappingTitle": "GRR Number"
+  },
+  "ui5AppDetails": {
+    "appId": "grrlrrnomassupload"
+  },
+  "navigation": {
+    "targetMappingId": "UI5R_6AE5C7FA875ACABF95CA565750350121555B3852_TM",
+    "semanticObject": "zgrr_lrrno_mass_upload",
+    "action": "application",
+    "desktop": true,
+    "tablet": true,
+    "phone": true
+  },
+  "tiles": [
+    {
+      "id": "UI5R_6AE5C7FA875ACABF95CA565750350121555B3852_AL",
+      "tileType": "static",
+      "isDefault": true,
+      "standard": {
+        "title": "GRR Number",
+        "subtitle": "Mass Upload",
+        "icon": "sap-icon://upload"
+      }
+    }
+  ]
+}

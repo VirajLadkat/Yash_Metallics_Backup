@@ -1,0 +1,11 @@
+@EndUserText: {
+  label: 'Service Definition for ZC_LOSSES'
+}
+@ObjectModel: {
+  leadingEntity: {
+    name: 'ZC_LOSSES'
+  }
+}
+define service ZUI_LOSSES_O4 provider contracts odata_v4_ui {
+  expose ZC_LOSSES;
+}

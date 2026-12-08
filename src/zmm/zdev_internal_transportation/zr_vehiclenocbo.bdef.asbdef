@@ -1,0 +1,51 @@
+managed implementation in class ZBP_R_VEHICLENOCBO unique;
+strict ( 2 );
+with draft;
+extensible;
+define behavior for ZR_VEHICLENOCBO alias ZrVehiclenocbo
+persistent table zdt_vehiclenocbo
+extensible
+draft table zdtvhiclenocbo_d
+etag master Lastchangedat
+lock master total etag Locallastchangedat
+authorization master ( global )
+{
+  field ( mandatory : create )
+  Sr_No,
+  VehicleNo;
+
+  field ( readonly )
+  Createdby,
+  Createdat,
+  Lastchangedby,
+  Lastchangedat,
+  Locallastchangedat;
+
+  field ( readonly : update )
+  Sr_No,
+  VehicleNo;
+
+
+  create;
+  update;
+  delete;
+
+  draft action Activate optimized;
+  draft action Discard;
+  draft action Edit;
+  draft action Resume;
+  draft determine action Prepare;
+
+  mapping for zdt_vehiclenocbo corresponding extensible
+    {
+      sr_no              = SR_NO;
+      VehicleNo          = VEHICLE_NO;
+//      TransporterName    = TRANSPORTERNAME;
+      Createdby          = CREATEDBY;
+      Createdat          = CREATEDAT;
+      Lastchangedby      = LASTCHANGEDBY;
+      Lastchangedat      = LASTCHANGEDAT;
+      Locallastchangedat = LOCALLASTCHANGEDAT;
+    }
+
+}

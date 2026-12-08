@@ -1,0 +1,195 @@
+@Metadata.layer: #CORE
+@UI.headerInfo.title.type: #STANDARD
+@UI.headerInfo.title.value: 'Productionorderno1'
+@UI.headerInfo.description.type: #STANDARD
+@UI.headerInfo.description.value: 'Productionorderno1'
+annotate view ZC_LOSSORDCONF with
+{
+  @EndUserText.label: 'Productionorderno1'
+  @UI.facet: [ {
+    label: 'General Information', 
+    id: 'GeneralInfo', 
+    purpose: #STANDARD, 
+    position: 10 , 
+    type: #IDENTIFICATION_REFERENCE
+  } ]
+  @UI.identification: [ {
+    position: 10 , 
+    label: 'Productionorderno1'
+  } ]
+  @UI.lineItem: [ {
+    position: 10 , 
+    label: 'Productionorderno1'
+  } ]
+  @UI.selectionField: [ {
+    position: 10 
+  } ]
+  Productionorderno1;
+  
+  @EndUserText.label: 'Operationno'
+  @UI.identification: [ {
+    position: 20 , 
+    label: 'Operationno'
+  } ]
+  @UI.lineItem: [ {
+    position: 20 , 
+    label: 'Operationno'
+  } ]
+  @UI.selectionField: [ {
+    position: 20 
+  } ]
+  Operationno;
+  
+  @EndUserText.label: 'Workcenter'
+  @UI.identification: [ {
+    position: 30 , 
+    label: 'Workcenter'
+  } ]
+  @UI.lineItem: [ {
+    position: 30 , 
+    label: 'Workcenter'
+  } ]
+  @UI.selectionField: [ {
+    position: 30 
+  } ]
+  Workcenter;
+  
+  @EndUserText.label: 'Confirmationno'
+  @UI.identification: [ {
+    position: 40 , 
+    label: 'Confirmationno'
+  } ]
+  @UI.lineItem: [ {
+    position: 40 , 
+    label: 'Confirmationno'
+  } ]
+  @UI.selectionField: [ {
+    position: 40 
+  } ]
+  Confirmationno;
+  
+  @EndUserText.label: 'Confirmationgroup'
+  @UI.identification: [ {
+    position: 50 , 
+    label: 'Confirmationgroup'
+  } ]
+  @UI.lineItem: [ {
+    position: 50 , 
+    label: 'Confirmationgroup'
+  } ]
+  @UI.selectionField: [ {
+    position: 50 
+  } ]
+  Confirmationgroup;
+  
+  @EndUserText.label: 'Lossname'
+  @UI.identification: [ {
+    position: 60 , 
+    label: 'Lossname'
+  } ]
+  @UI.lineItem: [ {
+    position: 60 , 
+    label: 'Lossname'
+  } ]
+  @UI.selectionField: [ {
+    position: 60 
+  } ]
+  Lossname;
+  
+  @EndUserText.label: 'Losstime'
+  @UI.identification: [ {
+    position: 70 , 
+    label: 'Losstime'
+  } ]
+  @UI.lineItem: [ {
+    position: 70 , 
+    label: 'Losstime'
+  } ]
+  @UI.selectionField: [ {
+    position: 70 
+  } ]
+  Losstime;
+  
+  @EndUserText.label: 'Remark'
+  @UI.identification: [ {
+    position: 80 , 
+    label: 'Remark'
+  } ]
+  @UI.lineItem: [ {
+    position: 80 , 
+    label: 'Remark'
+  } ]
+  @UI.selectionField: [ {
+    position: 80 
+  } ]
+  Remark;
+  
+  @UI.identification: [ {
+    position: 90 
+  } ]
+  @UI.lineItem: [ {
+    position: 90 
+  } ]
+  @UI.selectionField: [ {
+    position: 90 
+  } ]
+  Createdat;
+  
+  @UI.identification: [ {
+    position: 100 
+  } ]
+  @UI.lineItem: [ {
+    position: 100 
+  } ]
+  @UI.selectionField: [ {
+    position: 100 
+  } ]
+  Createdby;
+  
+  @UI.identification: [ {
+    position: 110 
+  } ]
+  @UI.lineItem: [ {
+    position: 110 
+  } ]
+  @UI.selectionField: [ {
+    position: 110 
+  } ]
+  Lastchangedby;
+  
+  @UI.identification: [ {
+    position: 120 
+  } ]
+  @UI.lineItem: [ {
+    position: 120 
+  } ]
+  @UI.selectionField: [ {
+    position: 120 
+  } ]
+  Lastchangedat;
+  
+  @UI.identification: [ {
+    position: 130 
+  } ]
+  @UI.lineItem: [ {
+    position: 130 
+  } ]
+  @UI.selectionField: [ {
+    position: 130 
+  } ]
+  Locallastchangedat;
+  
+  @EndUserText.label: '_BaseEntity'
+  @UI.identification: [ {
+    position: 140 , 
+    label: '_BaseEntity'
+  } ]
+  @UI.lineItem: [ {
+    position: 140 , 
+    label: '_BaseEntity'
+  } ]
+  @UI.selectionField: [ {
+    position: 140 
+  } ]
+  _BaseEntity;
+}

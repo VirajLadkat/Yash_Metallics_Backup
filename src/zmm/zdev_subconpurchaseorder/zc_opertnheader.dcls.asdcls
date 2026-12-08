@@ -1,0 +1,6 @@
+@EndUserText.label: 'ZC_OPERTNHEADER'
+@MappingRole: true
+define role ZC_OPERTNHEADER {
+  grant select on ZC_OPERTNHEADER
+  where INHERITING CONDITIONS FROM ENTITY ZR_OPERTNHEADER REPLACING { ROOT WITH _BaseEntity };
+}

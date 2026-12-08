@@ -1,0 +1,12 @@
+@EndUserText.label: 'Cutom MIRO Service Definition'
+define service ZSD_CUSTOM_MIRO {
+  expose ZI_GRNDATA_FORMIRO;
+  expose ZI_WITHHOLDING_TAX;
+  expose I_TaxCodeRate;
+  expose I_CompanyCodeStdVH;
+  expose ZI_PLANTVH_WITH_LOGO;
+  expose ZI_SUPPLIERNAME;
+  expose ZI_MATDOC_MIROVH;
+  expose ZI_SERVICEENTRYVH_MIRO;
+  expose ZI_CAPITALPOVH;
+}

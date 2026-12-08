@@ -1,0 +1,4 @@
+@EndUserText.label: 'JV Print Service Definition'
+define service ZSD_JVPRINT {
+  expose ZI_JVPrint;
+}

@@ -1,0 +1,34 @@
+{
+  "formatVersion": "2",
+  "header": {
+    "description": "An SAP Fiori application.",
+    "originalLanguage": "en",
+    "abapLanguageVersion": "cloudDevelopment"
+  },
+  "generalInformation": {
+    "appType": "ui5",
+    "catalogId": "SAP_TC_UI5_REPO_UIAD",
+    "targetMappingTitle": "Boring Scrap Report"
+  },
+  "ui5AppDetails": {
+    "appId": "boringscrapreport"
+  },
+  "navigation": {
+    "targetMappingId": "ZBORINGREPORT_UI5R_TM",
+    "semanticObject": "zboringscrapreport",
+    "action": "Report",
+    "desktop": true,
+    "tablet": true,
+    "phone": true
+  },
+  "tiles": [
+    {
+      "id": "ZBORINGREPORT_UI5R_AL",
+      "tileType": "static",
+      "isDefault": true,
+      "standard": {
+        "title": "Boring Scrap Report"
+      }
+    }
+  ]
+}

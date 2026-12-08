@@ -1,0 +1,35 @@
+{
+  "formatVersion": "2",
+  "header": {
+    "description": "An SAP Fiori application.",
+    "originalLanguage": "en",
+    "abapLanguageVersion": "cloudDevelopment"
+  },
+  "generalInformation": {
+    "appType": "ui5",
+    "catalogId": "SAP_TC_UI5_REPO_UIAD",
+    "targetMappingTitle": "Adobe Template Store"
+  },
+  "ui5AppDetails": {
+    "appId": "templatestore"
+  },
+  "navigation": {
+    "targetMappingId": "UI5R_AC7734F58612E45A03F8B6F17982875830D967B6_TM",
+    "semanticObject": "ztemplatestore",
+    "action": "store",
+    "desktop": true,
+    "tablet": true,
+    "phone": true
+  },
+  "tiles": [
+    {
+      "id": "UI5R_AC7734F58612E45A03F8B6F17982875830D967B6_AL",
+      "tileType": "static",
+      "isDefault": true,
+      "standard": {
+        "title": "Adobe Template Store",
+        "icon": "sap-icon://retail-store"
+      }
+    }
+  ]
+}

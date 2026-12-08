@@ -1,0 +1,224 @@
+////@Metadata.layer: #CUSTOMER
+////annotate entity ZC_INTERNAL_TRASNPORT_REPORT
+////    with 
+////{
+////    element_name;
+////    
+////}
+//
+//@Metadata.layer: #CUSTOMER
+//
+//@UI.headerInfo: {
+//  typeName:       'Despatch Memo',
+//  typeNamePlural: 'Despatch Memo Report',
+//  title:          { type: #STANDARD, value: 'MenoNo' },
+//  description:    { type: #STANDARD, value: 'Material' }
+//}
+//
+//@UI.presentationVariant: [{
+//  sortOrder:      [{ by: 'MemoDate', direction: #DESC },
+//                   { by: 'MenoNo',   direction: #ASC  }],
+//  visualizations: [{ type: #AS_LINEITEM }],
+//  requestAtLeast: [ 'MenoNo', 'IssuedQty', 'Qty', 'UOM', 'PRCUOM' ]
+//}]
+//
+//annotate view ZC_INTERNAL_TRASNPORT_REPORT with
+//{
+//  /* ================= Object page layout ================= */
+//  @UI.facet: [
+//    { id: 'hdrIssue',   purpose: #HEADER,   type: #DATAPOINT_REFERENCE, targetQualifier: 'IssueQty',   position: 10 },
+//    { id: 'hdrQty',     purpose: #HEADER,   type: #DATAPOINT_REFERENCE, targetQualifier: 'ProcessQty', position: 20 },
+//    { id: 'Memo',       purpose: #STANDARD, type: #FIELDGROUP_REFERENCE, targetQualifier: 'Memo',
+//      label: 'Dispatch Memo',      position: 10 },
+//    { id: 'Material',   purpose: #STANDARD, type: #FIELDGROUP_REFERENCE, targetQualifier: 'Material',
+//      label: 'Material',           position: 20 },
+//    { id: 'Contractor', purpose: #STANDARD, type: #FIELDGROUP_REFERENCE, targetQualifier: 'Contractor',
+//      label: 'Contractor Details', position: 30 }
+//  ]
+//  @UI.hidden: true
+//  MenUUID;
+//
+//  @UI.hidden: true
+//  ItmUUID;
+//
+//  @UI.hidden: true
+//  PrcUUID;
+//
+//  /* ================= Header ================= */
+//  @EndUserText.label: 'Document No.'
+//  @UI.lineItem:       [{ position: 10, importance: #HIGH }]
+//  @UI.selectionField: [{ position: 10 }]
+//  @UI.fieldGroup:     [{ qualifier: 'Memo', position: 10 }]
+//  MenoNo;
+//
+//  @EndUserText.label: 'Date'
+//  @UI.lineItem:       [{ position: 20, importance: #HIGH }]
+//  @UI.selectionField: [{ position: 20 }]
+//  @UI.fieldGroup:     [{ qualifier: 'Memo', position: 20 }]
+//  MemoDate;
+//
+//  @EndUserText.label: 'Vendor'
+//  @UI.lineItem:       [{ position: 30, importance: #HIGH }]
+//  @UI.selectionField: [{ position: 30 }]
+//  @UI.fieldGroup:     [{ qualifier: 'Memo', position: 30 }]
+//  @Consumption.valueHelpDefinition: [{ entity: { name: 'I_Supplier_VH', element: 'Supplier' } }]
+//  VendorName;
+//
+//  @EndUserText.label: 'Vehicle No.'
+//  @UI.lineItem:       [{ position: 40, importance: #MEDIUM }]
+//  @UI.selectionField: [{ position: 40 }]
+//  @UI.fieldGroup:     [{ qualifier: 'Memo', position: 40 }]
+//  Vehicleno;
+//
+//  @EndUserText.label: 'Remark'
+//  @UI.lineItem:       [{ position: 130, importance: #LOW }]
+//  @UI.fieldGroup:     [{ qualifier: 'Memo', position: 50 }]
+//  @UI.multiLineText:  true
+//  Remark;
+//
+//  /* ================= Material (item) ================= */
+//  @EndUserText.label: 'Sr. No.'
+//  @UI.fieldGroup:     [{ qualifier: 'Material', position: 10 }]
+//  ItemNo;
+//
+//  @EndUserText.label: 'Material'
+//  @UI.lineItem:       [{ position: 50, importance: #HIGH }]
+//  @UI.selectionField: [{ position: 50 }]
+//  @UI.fieldGroup:     [{ qualifier: 'Material', position: 20 }]
+//  @Consumption.valueHelpDefinition: [{ entity: { name: 'I_ProductStdVH', element: 'Product' } }]
+//  Material;
+//
+//  @EndUserText.label: 'Stock'
+//  @UI.fieldGroup:     [{ qualifier: 'Material', position: 30 }]
+//  Stock;
+//
+//  @EndUserText.label: 'Issue Quantity'
+//  @UI.lineItem:       [{ position: 60, importance: #HIGH }]
+//  @UI.fieldGroup:     [{ qualifier: 'Material', position: 40 }]
+//  @UI.dataPoint:      { qualifier: 'IssueQty', title: 'Issue Quantity' }
+//  IssuedQty;
+//
+//  @UI.hidden: true
+//  UOM;
+//
+//  /* ================= Contractor / process ================= */
+//  @EndUserText.label: 'Contractor'
+//  @UI.lineItem:       [{ position: 70, importance: #HIGH }]
+//  @UI.selectionField: [{ position: 60 }]
+//  @UI.fieldGroup:     [{ qualifier: 'Contractor', position: 10 }]
+//  @Consumption.valueHelpDefinition: [{ entity: { name: 'I_Supplier_VH', element: 'Supplier' } }]
+//  Contractor;
+//
+//  @EndUserText.label: 'Process'
+//  @UI.lineItem:       [{ position: 80, importance: #HIGH }]
+//  @UI.fieldGroup:     [{ qualifier: 'Contractor', position: 20 }]
+//  Process;
+//
+////  @EndUserText.label: 'Process Type'
+////  @UI.selectionField: [{ position: 70 }]
+////  processtype;
+//
+//  @EndUserText.label: 'Quantity'
+//  @UI.lineItem:       [{ position: 90, importance: #HIGH }]
+//  @UI.fieldGroup:     [{ qualifier: 'Contractor', position: 30 }]
+//  @UI.dataPoint:      { qualifier: 'ProcessQty', title: 'Contractor Quantity' }
+//  Qty;
+//
+//  @UI.hidden: true
+//  PRCUOM;
+//}
+
+@Metadata.layer: #CUSTOMER
+
+@UI.presentationVariant: [{
+    visualizations: [{ type: #AS_LINEITEM }],
+    sortOrder: [{ by: 'MenoNo', direction: #ASC }],
+    qualifier: 'default'
+}]
+
+@UI.headerInfo: {
+    typeName: 'Despatch Memo',
+    typeNamePlural: 'Despatch Memo Report',
+    title: {
+        value: 'MenoNo',
+        type: #STANDARD
+    }
+}
+
+annotate entity ZC_INTERNAL_TRASNPORT_REPORT
+with
+{
+    @UI.hidden: true
+    MenUUID;
+
+    @UI.hidden: true
+    ItmUUID;
+
+    @UI.hidden: true
+    PrcUUID;
+
+    @EndUserText.label: 'Document No.'
+    @UI.lineItem: [{ position: 10 }]
+    @UI.selectionField: [{ position: 10 }]
+    MenoNo;
+
+    @EndUserText.label: 'Date'
+    @UI.lineItem: [{ position: 20 }]
+    @UI.selectionField: [{ position: 20 }]
+    MemoDate;
+
+    @EndUserText.label: 'Vendor Name'
+    @UI.lineItem: [{ position: 30 }]
+    @UI.selectionField: [{ position: 30 }]
+    VendorName;
+
+    @EndUserText.label: 'Material'
+    @UI.lineItem: [{ position: 40 }]
+    @UI.selectionField: [{ position: 40 }]
+    Material;
+
+    @EndUserText.label: 'Issue Quantity'
+    @UI.lineItem: [{ position: 50 }]
+    IssuedQty;
+
+    @EndUserText.label: 'Contractor Name'
+    @UI.lineItem: [{ position: 60 }]
+    @UI.selectionField: [{ position: 50 }]
+    Contractor;
+
+    @EndUserText.label: 'Process'
+    @UI.lineItem: [{ position: 70 }]
+    Process;
+
+    @EndUserText.label: 'Quantity'
+    @UI.lineItem: [{ position: 80 }]
+    Qty;
+
+    @EndUserText.label: 'Weight'
+    @UI.lineItem: [{ position: 90 }]
+    Weight;
+
+    @EndUserText.label: 'Total Weight'
+    @UI.lineItem: [{ position: 100 }]
+    TotalWeight;
+
+//    @EndUserText.label: 'Invoice/Challan Number'
+//    @UI.lineItem: [{ position: 110 }]
+//    invoiceno;
+//
+//    @EndUserText.label: 'Invoice/Challan Date'
+//    @UI.lineItem: [{ position: 120 }]
+//    invoicedate;
+//
+//    @UI.hidden: true
+//    processtype;
+//
+//    @UI.hidden: true
+//    UOM;
+//
+//    @UI.hidden: true
+//    PRCUOM;
+//
+//    @UI.hidden: true
+//    weightunit;
+};

@@ -1,0 +1,6 @@
+@EndUserText.label: 'ZR_ORDERLOSSP'
+@MappingRole: true
+define role ZR_ORDERLOSSP {
+  grant select on ZR_ORDERLOSSP
+  where TRUE;
+}

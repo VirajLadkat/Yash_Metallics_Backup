@@ -1,0 +1,179 @@
+@Metadata.layer: #CORE
+@UI.headerInfo.title.type: #STANDARD
+@UI.headerInfo.title.value: 'UUID'
+@UI.headerInfo.description.type: #STANDARD
+@UI.headerInfo.description.value: 'UUID'
+annotate view ZC_WORKORD_CBO with
+{
+  @UI.facet: [ {
+    label: 'General Information', 
+    id: 'GeneralInfo', 
+    purpose: #STANDARD, 
+    position: 10 , 
+    type: #IDENTIFICATION_REFERENCE
+  } ]
+  
+  
+  @EndUserText.label: 'UUID'
+  @UI.identification: [ {
+    position: 10 , 
+    label: 'UUID'
+    
+  } ]
+  @UI.lineItem: [ {
+    position: 10 , 
+    label: 'UUID'
+    
+  },
+       { type: #FOR_ACTION, dataAction: 'UploadExcel',      label: 'Upload File',      invocationGrouping: #ISOLATED }
+  
+   ]
+  
+  @UI.selectionField: [ {
+    position: 10 
+  } ]
+  UUID;
+  
+  @EndUserText.label: 'ServiceMaterial'
+  @UI.identification: [ {
+    position: 20 , 
+    label: 'ServiceMaterial'
+  } ]
+  @UI.lineItem: [ {
+    position: 20 , 
+    label: 'ServiceMaterial'
+  } ]
+  @UI.selectionField: [ {
+    position: 20 
+  } ]
+  ServiceMaterial;
+  
+  
+  @EndUserText.label: 'NonValuatedMaterial'
+  @UI.identification: [ {
+    position: 30 , 
+    label: 'NonValuatedMaterial'
+  } ]
+  @UI.lineItem: [ {
+    position: 30 , 
+    label: 'NonValuatedMaterial'
+  } ]
+  @UI.selectionField: [ {
+    position: 30 
+  } ]
+  NonValuatedMaterial;
+  
+  @EndUserText.label: 'Plant'
+  @UI.identification: [ {
+    position: 31 , 
+    label: 'Plant'
+  } ]
+  @UI.lineItem: [ {
+    position: 31 , 
+    label: 'Plant'
+  } ]
+  @UI.selectionField: [ {
+    position: 31 
+  } ]
+  Plant;
+  
+  @EndUserText.label: 'WorkOrderNo'
+  @UI.identification: [ {
+    position: 40 , 
+    label: 'WorkOrderNo'
+  } ]
+  @UI.lineItem: [ {
+    position: 40 , 
+    label: 'WorkOrderNo'
+  } ]
+  @UI.selectionField: [ {
+    position: 40 
+  } ]
+  WorkOrderNo;
+  
+  @EndUserText.label: 'WorkOrderDate'
+  @UI.identification: [ {
+    position: 50 , 
+    label: 'WorkOrderDate'
+  } ]
+  @UI.lineItem: [ {
+    position: 50 , 
+    label: 'WorkOrderDate'
+  } ]
+  @UI.selectionField: [ {
+    position: 50 
+  } ]
+  WorkOrderDate;
+  
+  @EndUserText.label: 'Workvalidfrom'
+  @UI.identification: [ {
+    position: 60 , 
+    label: 'Workvalidfrom'
+  } ]
+  @UI.lineItem: [ {
+    position: 60 , 
+    label: 'Workvalidfrom'
+  } ]
+  @UI.selectionField: [ {
+    position: 60 
+  } ]
+  Workvalidfrom;
+  
+  @EndUserText.label: 'Workvalidto'
+  @UI.identification: [ {
+    position: 70 , 
+    label: 'Workvalidto'
+  } ]
+  @UI.lineItem: [ {
+    position: 70 , 
+    label: 'Workvalidto'
+  } ]
+  @UI.selectionField: [ {
+    position: 70 
+  } ]
+  Workvalidto;
+  
+  @UI.identification: [ {
+    position: 80 
+  } ]
+  @UI.lineItem: [ {
+    position: 80 
+  } ]
+  @UI.selectionField: [ {
+    position: 80 
+  } ]
+  Createdat;
+  
+  @UI.identification: [ {
+    position: 90 
+  } ]
+  @UI.lineItem: [ {
+    position: 90 
+  } ]
+  @UI.selectionField: [ {
+    position: 90 
+  } ]
+  Createdby;
+  
+  @UI.identification: [ {
+    position: 100 
+  } ]
+  @UI.lineItem: [ {
+    position: 100 
+  } ]
+  @UI.selectionField: [ {
+    position: 100 
+  } ]
+  Lastchangedby;
+  
+  @UI.identification: [ {
+    position: 110 
+  } ]
+  @UI.lineItem: [ {
+    position: 110 
+  } ]
+  @UI.selectionField: [ {
+    position: 110 
+  } ]
+  Lastchangedat;
+}

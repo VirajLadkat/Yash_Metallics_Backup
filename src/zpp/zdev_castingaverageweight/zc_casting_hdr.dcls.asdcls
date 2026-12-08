@@ -1,0 +1,6 @@
+@EndUserText.label: 'ZC_CASTING_HDR'
+@MappingRole: true
+define role ZC_CASTING_HDR {
+  grant select on ZC_CASTING_HDR
+  where INHERITING CONDITIONS FROM ENTITY ZR_CASTING_HDR REPLACING { ROOT WITH _BaseEntity };
+}

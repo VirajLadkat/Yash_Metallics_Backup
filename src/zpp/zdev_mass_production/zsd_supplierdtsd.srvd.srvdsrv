@@ -1,0 +1,11 @@
+@EndUserText: {
+  label: 'Service Definition for zc_supplierdtsd'
+}
+@ObjectModel: {
+  leadingEntity: {
+    name: 'zc_supplierdtsd'
+  }
+}
+define service zsd_supplierdtsd provider contracts odata_v4_ui {
+  expose ZC_SUPPLIERDTSD;
+}

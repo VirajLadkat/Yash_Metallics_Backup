@@ -1,0 +1,35 @@
+{
+  "formatVersion": "2",
+  "header": {
+    "description": "Logo and Address for goods slip issue",
+    "originalLanguage": "en",
+    "abapLanguageVersion": "cloudDevelopment"
+  },
+  "generalInformation": {
+    "appType": "ui5",
+    "catalogId": "SAP_TC_UI5_REPO_UIAD",
+    "targetMappingTitle": "GOODS SLIP ISSUE CBO"
+  },
+  "ui5AppDetails": {
+    "appId": "goodsissuesliplogo.zgoodsliplogo"
+  },
+  "navigation": {
+    "targetMappingId": "ZLOGO_ADDRESS_UI5R_TM",
+    "semanticObject": "goodsslip_logo_address",
+    "action": "CBO",
+    "desktop": true,
+    "tablet": true,
+    "phone": true
+  },
+  "tiles": [
+    {
+      "id": "ZLOGO_ADDRESS_UI5R_AL",
+      "tileType": "static",
+      "isDefault": true,
+      "standard": {
+        "title": "GOODS SLIP ISSUE CBO",
+        "subtitle": "MAINTAIN LOGO AND ADREESS FOR SLIP ISSUE"
+      }
+    }
+  ]
+}

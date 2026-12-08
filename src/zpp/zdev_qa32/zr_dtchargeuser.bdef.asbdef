@@ -1,0 +1,49 @@
+managed implementation in class ZBP_R_DTCHARGEUSER unique;
+strict ( 2 );
+with draft;
+extensible;
+define behavior for ZR_DTCHARGEUSER alias ZrDtchargeuser
+persistent table ZDT_CHARGEUSER
+extensible
+draft table ZDTCHARGEUSER_D
+etag master Lastchangedat
+lock master total etag Lastchangedat
+authorization master( global )
+{
+  field ( mandatory : create )
+   Plant,
+   Employeeid;
+
+  field ( readonly )
+   Createdat,
+   Createdby,
+   Lastchangedby,
+   Lastchangedat;
+
+  field ( readonly : update )
+   Plant,
+   Employeeid;
+
+
+  create;
+  update;
+  delete;
+
+  draft action Activate optimized;
+  draft action Discard;
+  draft action Edit;
+  draft action Resume;
+  draft determine action Prepare;
+
+  mapping for ZDT_CHARGEUSER corresponding extensible
+  {
+    Plant = PLANT;
+    Employeeid = EMPLOYEEID;
+    Createdat = CREATEDAT;
+    Createdby = CREATEDBY;
+    Lastchangedby = LASTCHANGEDBY;
+    Lastchangedat = LASTCHANGEDAT;
+    Employeename = EMPLOYEENAME;
+  }
+
+}

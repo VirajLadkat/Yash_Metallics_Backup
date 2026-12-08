@@ -1,0 +1,4 @@
+@EndUserText.label: 'Sales Register Service'
+define service ZSD_SalesRegister {
+  expose ZC_SalesRegisterItem as SalesRegister;
+}

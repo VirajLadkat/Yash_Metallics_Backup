@@ -1,0 +1,16 @@
+@EndUserText.label: 'Gate Entry Inward Service Definition'
+define service ZSD_GATEENTRY_INWARD {
+  expose ZI_MM_PORTAL_03;
+  expose ZI_MATDOCWITHPO_AND_TAX;
+  expose ZI_OUTBOUND_DELIVERY;
+  expose ZI_GATE_ENTRY_ITEM;
+  expose ZI_MATERIAL_DOCUMENT_ITEM;
+  expose ZI_GATEENTRY_IN;
+  expose ZR_GATEPRSN_TMG;
+  expose ZI_DCWITHOUTPO;
+  expose ZI_MATDOC_GATEIN;
+  expose I_Supplier_VH;
+  expose I_POSubcontractingCompAPI01 as POComponents;
+  expose ZI_GATEIN_PO_VH;
+  expose ZI_GATEIN_PENDING_QTY;
+}

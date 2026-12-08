@@ -1,0 +1,35 @@
+{
+  "formatVersion": "2",
+  "header": {
+    "description": "An SAP Fiori application.",
+    "originalLanguage": "en",
+    "abapLanguageVersion": "cloudDevelopment"
+  },
+  "generalInformation": {
+    "appType": "ui5",
+    "catalogId": "SAP_TC_UI5_REPO_UIAD",
+    "targetMappingTitle": "QA32"
+  },
+  "ui5AppDetails": {
+    "appId": "customqa32"
+  },
+  "navigation": {
+    "targetMappingId": "UI5R_702D6802B8CB603B4694DCB7648C3488FEE9525B_TM",
+    "semanticObject": "QA32",
+    "action": "Application",
+    "desktop": true,
+    "tablet": true,
+    "phone": true
+  },
+  "tiles": [
+    {
+      "id": "UI5R_702D6802B8CB603B4694DCB7648C3488FEE9525B_AL",
+      "tileType": "static",
+      "isDefault": true,
+      "standard": {
+        "title": "QA32",
+        "subtitle": "Quality Inspection"
+      }
+    }
+  ]
+}

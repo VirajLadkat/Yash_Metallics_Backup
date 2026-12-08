@@ -1,0 +1,85 @@
+@Metadata.layer: #CUSTOMER
+annotate entity ZC_PRODUCTIONORDER_HDR with
+{
+  // --- Keys & Basic Fields ---
+  @UI.facet: [
+    {
+      id:              'ProductionOrderHeader',
+      purpose:         #STANDARD,
+      type:            #IDENTIFICATION_REFERENCE,
+      label:           'General Information',
+      position:        10
+    }
+  ]
+
+  @UI: { lineItem:       [ { position: 10, importance: #HIGH } ],
+         identification: [ { position: 10 } ],
+         selectionField: [ { position: 10 } ] }
+  ManufacturingOrder;
+
+  @UI: { lineItem:       [ { position: 20, importance: #MEDIUM } ],
+         identification: [ { position: 20 } ],
+         selectionField: [ { position: 20 } ] }
+  ManufacturingOrderType;
+
+  @UI: { lineItem:       [ { position: 30, importance: #LOW } ],
+         identification: [ { position: 30 } ] }
+  OrderOperationInternalID;
+
+  @UI: { lineItem:       [ { position: 40, importance: #HIGH } ],
+         identification: [ { position: 40 } ] }
+  ManufacturingOrderOperation_2;
+
+  @UI: { lineItem:       [ { position: 50, importance: #MEDIUM } ],
+         identification: [ { position: 50 } ],
+         selectionField: [ { position: 30 } ] }
+  Plant;
+
+  @UI: { lineItem:       [ { position: 60, importance: #HIGH } ],
+         identification: [ { position: 60 } ] }
+  MfgOrderOperationText;
+
+  @UI: { identification: [ { position: 70 } ] }
+  OrderInternalBillOfOperations;
+
+  @UI: { identification: [ { position: 80 } ] }
+  ManufacturingOrderOperation;
+
+  @UI: { lineItem:       [ { position: 90, importance: #HIGH } ],
+         identification: [ { position: 90 } ],
+         selectionField: [ { position: 40 } ] }
+  WorkCenter;
+
+  // --- Quantities & Units (Grouped together) ---
+  @UI: { identification: [ { position: 100 } ] }
+  WorkCenterStandardWorkQty1;
+
+  @UI: { identification: [ { position: 110 } ] }
+  WorkCenterStandardWorkQty2;
+
+  @UI: { identification: [ { position: 120 } ] }
+  WorkCenterStandardWorkQty3;
+
+  @UI: { identification: [ { position: 130 } ] }
+  WorkCenterStandardWorkQty4;
+
+  @UI: { identification: [ { position: 140 } ] }
+  WorkCenterStandardWorkQty5;
+
+  @UI: { identification: [ { position: 150 } ] }
+  WorkCenterStandardWorkQty6;
+
+  // --- Units hidden from UI layout as they auto-attach to quantities ---
+  @UI.hidden: true
+  WorkCenterStandardWorkQtyUnit1;
+  @UI.hidden: true
+  WorkCenterStandardWorkQtyUnit2;
+  @UI.hidden: true
+  WorkCenterStandardWorkQtyUnit3;
+  @UI.hidden: true
+  WorkCenterStandardWorkQtyUnit4;
+  @UI.hidden: true
+  WorkCenterStandardWorkQtyUnit5;
+  @UI.hidden: true
+  WorkCenterStandardWorkQtyUnit6;
+}

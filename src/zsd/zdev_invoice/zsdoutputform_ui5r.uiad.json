@@ -1,0 +1,35 @@
+{
+  "formatVersion": "2",
+  "header": {
+    "description": "An SAP Fiori application.",
+    "originalLanguage": "en",
+    "abapLanguageVersion": "cloudDevelopment"
+  },
+  "generalInformation": {
+    "appType": "ui5",
+    "catalogId": "SAP_TC_UI5_REPO_UIAD",
+    "targetMappingTitle": "Print Sales Invoice"
+  },
+  "ui5AppDetails": {
+    "appId": "sdoutputform"
+  },
+  "navigation": {
+    "targetMappingId": "UI5R_FA9B8182A60043FFF223BC1DDDAA65F41A4B12AE_TM",
+    "semanticObject": "zsdoutputform",
+    "action": "application",
+    "desktop": true,
+    "tablet": true,
+    "phone": true
+  },
+  "tiles": [
+    {
+      "id": "UI5R_FA9B8182A60043FFF223BC1DDDAA65F41A4B12AE_AL",
+      "tileType": "static",
+      "isDefault": true,
+      "standard": {
+        "title": "Print Sales Invoice",
+        "icon": "sap-icon://print"
+      }
+    }
+  ]
+}

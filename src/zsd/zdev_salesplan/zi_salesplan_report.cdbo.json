@@ -1,0 +1,110 @@
+{
+  "formatVersion": "1",
+  "header": {
+    "description": "ZI_SALESPLAN_REPORT CDBO",
+    "originalLanguage": "en",
+    "abapLanguageVersion": "cloudDevelopment"
+  },
+  "generalInformation": {
+    "objectType": "DDLS",
+    "objectName": "ZI_SALESPLAN_REPORT"
+  },
+  "fields": [
+    {
+      "name": "UUID",
+      "nature": "general"
+    },
+    {
+      "name": "SCHEDULENO",
+      "nature": "general"
+    },
+    {
+      "name": "CUSTOMERNAME",
+      "nature": "general"
+    },
+    {
+      "name": "SHORTNAME",
+      "nature": "general"
+    },
+    {
+      "name": "MATERIALNAME",
+      "nature": "general"
+    },
+    {
+      "name": "MATERIALCATEGORY",
+      "nature": "general"
+    },
+    {
+      "name": "ITEMWEIGHTUNIT",
+      "nature": "general"
+    },
+    {
+      "name": "CASTINGWEIGHT",
+      "nature": "general"
+    },
+    {
+      "name": "VALUEPC",
+      "nature": "general"
+    },
+    {
+      "name": "SCHEDULEQUANTITY",
+      "nature": "general"
+    },
+    {
+      "name": "DELIVERYQUANTITYUNIT",
+      "nature": "general"
+    },
+    {
+      "name": "SALESQUANTITY",
+      "nature": "general"
+    },
+    {
+      "name": "BACKLOGINQYANTITY",
+      "nature": "general"
+    },
+    {
+      "name": "SCHEDULEVALUE",
+      "nature": "general"
+    },
+    {
+      "name": "SALESVALUE",
+      "nature": "general"
+    },
+    {
+      "name": "BACKLOGINVALUE",
+      "nature": "general"
+    },
+    {
+      "name": "SCHEDULETONNAGE",
+      "nature": "general"
+    },
+    {
+      "name": "SALESTONNAGE",
+      "nature": "general"
+    },
+    {
+      "name": "BACKLOGINTONNAGE",
+      "nature": "general"
+    },
+    {
+      "name": "DISPATCHPERCENTAGE",
+      "nature": "general"
+    },
+    {
+      "name": "SCHEDULEMONTH",
+      "nature": "general"
+    },
+    {
+      "name": "TRANSACTIONCURRENCY",
+      "nature": "general"
+    },
+    {
+      "name": "CONDITIONTYPE",
+      "nature": "general"
+    },
+    {
+      "name": "CREATIONDATE",
+      "nature": "general"
+    }
+  ]
+}

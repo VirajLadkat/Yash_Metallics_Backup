@@ -1,0 +1,6 @@
+@EndUserText.label: 'ZC_DELIVERY_CHALLAN'
+@MappingRole: true
+define role ZC_DELIVERY_CHALLAN {
+  grant select on ZC_DELIVERY_CHALLAN
+  where INHERITING CONDITIONS FROM ENTITY ZDELIVERY_CHALLAN REPLACING { ROOT WITH _BaseEntity };
+}

@@ -1,0 +1,63 @@
+managed implementation in class ZBP_R_POWERCONS_P unique;
+strict ( 2 );
+with draft;
+extensible;
+define behavior for ZR_POWERCONS_P alias ZrPowerconsP
+persistent table ZDT_POWERCONS_P
+extensible
+draft table ZPOWERCONS_P_D
+etag master Lastchangedat
+lock master total etag Lastchangedat
+authorization master( global )
+{
+  field ( mandatory : create )
+   Plant,
+   Date1,
+   Shift;
+
+  field ( readonly )
+   UUID,
+   Createdby,
+   Createdat,
+   Lastchangedby,
+   Lastchangedat;
+
+  field ( numbering : managed )
+   UUID;
+
+  field ( readonly : update )
+   Plant,
+   Date1,
+   Shift;
+
+
+  create;
+  update;
+  delete;
+
+  draft action Activate optimized;
+  draft action Discard;
+  draft action Edit;
+  draft action Resume;
+  draft determine action Prepare;
+
+  mapping for ZDT_POWERCONS_P corresponding extensible
+  {
+    UUID = UUID;
+    Plant = PLANT;
+    Date1 = DATE1;
+    Shift = SHIFT;
+    Shiftcode = SHIFTCODE;
+    Initialreading = INITIALREADING;
+    Finalreading = FINALREADING;
+    Totalunit = TOTALUNIT;
+    Noofemp = NOOFEMP;
+    Totalmanhr = TOTALMANHR;
+    Remark = REMARK;
+    Createdby = CREATEDBY;
+    Createdat = CREATEDAT;
+    Lastchangedby = LASTCHANGEDBY;
+    Lastchangedat = LASTCHANGEDAT;
+  }
+
+}

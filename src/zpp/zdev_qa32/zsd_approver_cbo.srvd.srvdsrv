@@ -1,0 +1,4 @@
+@EndUserText.label: 'QA32 Approver CBO Service Definition'
+define service ZSD_Approver_CBO {
+  expose zc_approver_cbo;
+}

@@ -1,0 +1,49 @@
+managed implementation in class ZBP_R_FORMULA_CBO unique;
+strict ( 2 );
+with draft;
+extensible;
+define behavior for ZR_FORMULA_CBO alias ZrFormulaCbo
+persistent table ZDT_FORMULA_CBO
+extensible
+draft table ZDTFORMULA_CBO_D
+etag master Lastchangedat
+lock master total etag Lastchangedat
+authorization master( global )
+{
+  field ( mandatory : create )
+   MaterialName,
+   Plant;
+
+  field ( readonly )
+   Createdat,
+   Createdby,
+   Lastchangedby,
+   Lastchangedat;
+
+  field ( readonly : update )
+   MaterialName,
+   Plant;
+
+
+  create;
+  update;
+  delete;
+
+  draft action Activate optimized;
+  draft action Discard;
+  draft action Edit;
+  draft action Resume;
+  draft determine action Prepare;
+
+  mapping for ZDT_FORMULA_CBO corresponding extensible
+  {
+    MaterialName = MATERIAL_NAME;
+    Plant = PLANT;
+    Formula = FORMULA;
+    Createdat = CREATEDAT;
+    Createdby = CREATEDBY;
+    Lastchangedby = LASTCHANGEDBY;
+    Lastchangedat = LASTCHANGEDAT;
+  }
+
+}

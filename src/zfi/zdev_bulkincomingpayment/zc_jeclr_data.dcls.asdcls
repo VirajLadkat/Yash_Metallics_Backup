@@ -1,0 +1,6 @@
+@EndUserText.label: 'ZC_JECLR_DATA'
+@MappingRole: true
+define role ZC_JECLR_DATA {
+  grant select on ZC_JECLR_DATA
+  where INHERITING CONDITIONS FROM ENTITY ZR_JECLR_DATA REPLACING { ROOT WITH _BaseEntity };
+}

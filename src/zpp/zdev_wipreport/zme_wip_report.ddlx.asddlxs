@@ -1,0 +1,141 @@
+@Metadata.layer: #CORE
+annotate view ZC_WIP_REPORT with
+{
+  @UI.facet: [
+    {
+      id:       'GeneralInfo',
+      purpose:  #STANDARD,
+      type:     #IDENTIFICATION_REFERENCE,
+      label:    'WIP Report Details',
+      position: 10
+    }
+  ]
+  @UI.lineItem: [{ position: 50 }]
+  @UI.identification: [{ position: 50 }]
+  @UI.selectionField: [{ position: 40 }]
+  @EndUserText.label: 'Manufacturing Order'
+  @Consumption.filter.selectionType: #RANGE
+  ManufacturingOrder;
+
+  @UI.lineItem: [{ position: 70 }]
+  @UI.identification: [{ position: 70 }]
+  @EndUserText.label: 'Operation No'
+  ManufacturingOrderOperation_2;
+
+  @UI.lineItem: [{ position: 120 }]
+  @UI.identification: [{ position: 120 }]
+  @UI.selectionField: [{ position: 30 }]
+  @EndUserText.label: 'Order Type'
+  @Consumption.filter.selectionType: #RANGE
+  ManufacturingOrderType;
+
+  @UI.lineItem: [{ position: 140 }]
+  @UI.identification: [{ position: 140 }]
+  @UI.selectionField: [{ position: 20 }]
+  @EndUserText.label: 'MRP Controller'
+  @Consumption.filter.selectionType: #RANGE
+  MRPController;
+
+  @UI.lineItem: [{ position: 80 }]
+  @UI.identification: [{ position: 80 }]
+  @EndUserText.label: 'Operation Description'
+  MfgOrderOperationText;
+
+  @UI.lineItem: [{ position: 10 }]
+  @UI.identification: [{ position: 10 }]
+  @UI.selectionField: [{ position: 60 }]
+  @Consumption.filter: { mandatory: true }
+  @Consumption.valueHelpDefinition: [{entity:{ element: 'Plant', name: 'I_PlantStdVH' }}]
+  @EndUserText.label: 'Plant'
+  @Consumption.filter.selectionType: #RANGE
+  Plant;
+
+  @UI.lineItem: [{ position: 90 }]
+  @UI.identification: [{ position: 90 }]
+  @EndUserText.label: 'Operation Qty'
+  OpPlannedTotalQuantity;
+
+  @UI.lineItem: [{ position: 100 }]
+  @UI.identification: [{ position: 100 }]
+  @EndUserText.label: 'Confirmed Qty'
+  OpTotalConfirmedYieldQty;
+
+  @UI.lineItem: [{ position: 110 }]
+  @UI.identification: [{ position: 110 }]
+  @EndUserText.label: 'Scrap Qty'
+  OpTotalConfirmedScrapQty;
+
+  @UI.lineItem: [{ position: 111 }]
+  @UI.identification: [{ position: 111 }]
+  @EndUserText.label: 'WIP Quantity'
+  WIPQuantity;
+
+  @EndUserText.label: 'Production Unit'
+  ProductionUnit;
+
+  @UI.lineItem: [{ position: 60 }]
+  @UI.identification: [{ position: 60 }]
+  @EndUserText.label: 'Unit'
+  OperationUnit;
+
+  @EndUserText.label: 'Plant'
+  Plant_1;
+
+  @EndUserText.label: 'Plant Name'
+  PlantName;
+
+  @UI.lineItem: [{ position: 150 }]
+  @UI.identification: [{ position: 150 }]
+  @EndUserText.label: 'MRP Controller Name'
+  MRPControllerName;
+
+  @UI.lineItem: [{ position: 20 }]
+  @UI.identification: [{ position: 20 }]
+  @UI.selectionField: [{ position: 10 }]
+  @EndUserText.label: 'Material'
+  Product;
+
+  @EndUserText.label: 'Planned Order'
+  PlannedOrder;
+
+  @UI.lineItem: [{ position: 40 }]
+  @UI.identification: [{ position: 40 }]
+  @EndUserText.label: 'Additional Description'
+  YY1_AdditionalDescript_PRD;
+
+  @UI.lineItem: [{ position: 30 }]
+  @UI.identification: [{ position: 30 }]
+  @EndUserText.label: 'Material Description'
+  ProductDescription;
+
+  @EndUserText.label: 'Order Type'
+  ManufacturingOrderType_1;
+
+  @UI.lineItem: [{ position: 130 }]
+  @UI.identification: [{ position: 130 }]
+  @EndUserText.label: 'Order Type Text'
+  ManufacturingOrderTypeName;
+
+  @EndUserText.label: 'Last Change Date'
+  LastChangeDate;
+
+  @EndUserText.label: 'Order Creation Date'
+  MfgOrderCreationDate;
+
+  @UI.lineItem: [{ position: 160 }]
+  @UI.identification: [{ position: 160 }]
+  @UI.selectionField: [{ position: 50 }]
+  @EndUserText.label: 'Planned Start Date'
+  @Consumption.filter.selectionType: #INTERVAL
+  MfgOrderPlannedStartDate;
+
+  @EndUserText.label: 'Planned Release Date'
+  MfgOrderPlannedReleaseDate;
+
+  @EndUserText.label: 'Actual Start Date'
+  MfgOrderActualStartDate;
+
+  @EndUserText.label: 'Actual Release Date'
+  MfgOrderActualReleaseDate;
+
+};

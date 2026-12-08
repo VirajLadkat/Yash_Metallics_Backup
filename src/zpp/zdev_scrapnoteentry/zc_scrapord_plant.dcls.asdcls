@@ -1,0 +1,6 @@
+@EndUserText.label: 'ZC_SCRAPORD_PLANT'
+@MappingRole: true
+define role ZC_SCRAPORD_PLANT {
+  grant select on ZC_SCRAPORD_PLANT
+  where INHERITING CONDITIONS FROM ENTITY ZI_SCRAPORD_PLANT REPLACING { ROOT WITH _BaseEntity };
+}

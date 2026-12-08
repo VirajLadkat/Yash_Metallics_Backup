@@ -1,0 +1,11 @@
+@EndUserText: {
+  label: 'Service Definition for ZC_LOGO_ADDRESS'
+}
+@ObjectModel: {
+  leadingEntity: {
+    name: 'ZC_LOGO_ADDRESS'
+  }
+}
+define service ZUI_LOGO_ADDRESS_O4 provider contracts odata_v4_ui {
+  expose ZC_LOGO_ADDRESS;
+}

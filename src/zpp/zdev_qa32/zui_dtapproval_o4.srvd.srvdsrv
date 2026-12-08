@@ -1,0 +1,13 @@
+@EndUserText: {
+  label: 'Service Definition for ZC_DTAPPROVAL'
+}
+@ObjectModel: {
+  leadingEntity: {
+    name: 'ZC_DTAPPROVAL'
+  }
+}
+define service ZUI_DTAPPROVAL_O4
+  provider contracts odata_v4_ui {
+  expose ZC_DTAPPROVAL;
+  expose ZR_DTAPPROVAL;
+}

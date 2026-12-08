@@ -1,0 +1,5 @@
+@EndUserText.label: 'Service Definition for Subcon Operations'
+define service ZSD_SubconOperations {
+  expose ZC_OPERTNHEADER as Header;
+  expose ZC_OPERTNITEM   as Operations;
+}

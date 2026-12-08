@@ -1,0 +1,35 @@
+{
+  "formatVersion": "2",
+  "header": {
+    "description": "An SAP Fiori application.",
+    "originalLanguage": "en",
+    "abapLanguageVersion": "cloudDevelopment"
+  },
+  "generalInformation": {
+    "appType": "ui5",
+    "catalogId": "SAP_TC_UI5_REPO_UIAD",
+    "targetMappingTitle": "Supplier Operation"
+  },
+  "ui5AppDetails": {
+    "appId": "zcbo3supoperation.cbo3supoperation"
+  },
+  "navigation": {
+    "targetMappingId": "ZCBO3SUPOPE_UI5R_TM",
+    "semanticObject": "cbo3supoperation",
+    "action": "CBO",
+    "desktop": true,
+    "tablet": true,
+    "phone": true
+  },
+  "tiles": [
+    {
+      "id": "ZCBO3SUPOPE_UI5R_AL",
+      "tileType": "static",
+      "isDefault": true,
+      "standard": {
+        "title": "Supplier Operation",
+        "subtitle": "CBO"
+      }
+    }
+  ]
+}

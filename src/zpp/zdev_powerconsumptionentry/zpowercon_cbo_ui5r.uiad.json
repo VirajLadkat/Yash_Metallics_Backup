@@ -1,0 +1,35 @@
+{
+  "formatVersion": "2",
+  "header": {
+    "description": "An SAP Fiori application.",
+    "originalLanguage": "en",
+    "abapLanguageVersion": "cloudDevelopment"
+  },
+  "generalInformation": {
+    "appType": "ui5",
+    "catalogId": "SAP_TC_UI5_REPO_UIAD",
+    "targetMappingTitle": "Power Consumption"
+  },
+  "ui5AppDetails": {
+    "appId": "zpowerconsumptioncbo"
+  },
+  "navigation": {
+    "targetMappingId": "UI5R_400F424CE480066754740CEE926E3A3B36F34CE1_TM",
+    "semanticObject": "zpowercon",
+    "action": "powerconsumption",
+    "desktop": true,
+    "tablet": true,
+    "phone": true
+  },
+  "tiles": [
+    {
+      "id": "UI5R_400F424CE480066754740CEE926E3A3B36F34CE1_AL",
+      "tileType": "static",
+      "isDefault": true,
+      "standard": {
+        "title": "Power Consumption",
+        "subtitle": "CBO"
+      }
+    }
+  ]
+}

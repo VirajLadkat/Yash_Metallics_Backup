@@ -1,0 +1,35 @@
+{
+  "formatVersion": "2",
+  "header": {
+    "description": "An SAP Fiori application.",
+    "originalLanguage": "en",
+    "abapLanguageVersion": "cloudDevelopment"
+  },
+  "generalInformation": {
+    "appType": "ui5",
+    "catalogId": "SAP_TC_UI5_REPO_UIAD",
+    "targetMappingTitle": "Production Confirmation Master Data Upload CBO"
+  },
+  "ui5AppDetails": {
+    "appId": "uploaddata"
+  },
+  "navigation": {
+    "targetMappingId": "UI5R_3E46E6B10CB8E1938C855423D01AEA6FBD96E74A_TM",
+    "semanticObject": "uploaddata",
+    "action": "Application",
+    "desktop": true,
+    "tablet": true,
+    "phone": true
+  },
+  "tiles": [
+    {
+      "id": "UI5R_3E46E6B10CB8E1938C855423D01AEA6FBD96E74A_AL",
+      "tileType": "static",
+      "isDefault": true,
+      "standard": {
+        "title": "Production Confirmation Master Data Upload CBO",
+        "subtitle": "Application"
+      }
+    }
+  ]
+}

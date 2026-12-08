@@ -1,0 +1,6 @@
+@EndUserText.label: 'ZR_GATEPRSN_TMG'
+@MappingRole: true
+define role ZR_GATEPRSN_TMG {
+  grant select on ZR_GATEPRSN_TMG
+  where TRUE;
+}

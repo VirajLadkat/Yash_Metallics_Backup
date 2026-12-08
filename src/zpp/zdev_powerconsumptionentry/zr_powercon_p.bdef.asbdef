@@ -1,0 +1,102 @@
+managed implementation in class ZBP_R_POWERCON_P unique;
+strict ( 2 );
+with draft;
+extensible;
+define behavior for ZR_POWERCON_P alias ZrPowerconP
+persistent table ZDT_POWERCON_P
+extensible
+draft table ZPOWERCON_P_D
+etag master Lastchangedat
+lock master total etag Lastchangedat
+authorization master( global )
+{
+  field ( mandatory : create )
+   Plant,
+   Date1,
+   Shift;
+
+  field ( readonly )
+   UUID,
+   Createdby,
+   Createdat,
+   Lastchangedby,
+   Lastchangedat;
+
+  field ( numbering : managed )
+   UUID;
+
+  field ( readonly : update )
+   Plant,
+   Date1,
+   Shift;
+
+
+  create;
+  update;
+  delete;
+
+  association _Furnaces { create; with draft; }
+
+  draft action Activate optimized;
+  draft action Discard;
+  draft action Edit;
+  draft action Resume;
+  draft determine action Prepare;
+
+  mapping for ZDT_POWERCON_P corresponding extensible
+  {
+    UUID = UUID;
+    Plant = PLANT;
+    Date1 = DATE1;
+    Shift = SHIFT;
+    Shiftcode = SHIFTCODE;
+    Initialreading = INITIALREADING;
+    Finalreading = FINALREADING;
+    Totalunit = TOTALUNIT;
+    Noofemp = NOOFEMP;
+    Totalmanhr = TOTALMANHR;
+    Remark = REMARK;
+    Createdby = CREATEDBY;
+    Createdat = CREATEDAT;
+    Lastchangedby = LASTCHANGEDBY;
+    Lastchangedat = LASTCHANGEDAT;
+  }
+
+}
+define behavior for ZR_POWERCON_C alias ZrPowerConc
+persistent table ZDT_POWERCON_C
+draft table ZPOWERCON_C_D
+lock dependent by _Head
+authorization dependent by _Head
+{
+
+  field ( readonly )
+    UUID,
+    Plant,
+    Date1,
+    Shift,
+//    Furnace,
+    Createdby,
+    Createdat,
+    Lastchangedby,
+    Lastchangedat;
+
+
+  update;
+  delete;
+
+  association _Head { with draft; }
+
+  mapping for ZDT_POWERCON_C corresponding
+  {
+    UUID          = UUID;
+    Plant         = PLANT;
+    Date1         = DATE1;
+    Shift         = SHIFT;
+    Furnace       = FURNACE;
+    Createdby     = CREATEDBY;
+    Createdat     = CREATEDAT;
+    Lastchangedby = LASTCHANGEDBY;
+    Lastchangedat = LASTCHANGEDAT;
+  }
+}

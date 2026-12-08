@@ -1,0 +1,6 @@
+@EndUserText.label: 'GRR & LR_No Service Definition'
+define service ZSD_GRR {
+  expose ZI_GRR;
+  expose ZI_LRNO;
+  expose ZI_BillingDocument;
+}

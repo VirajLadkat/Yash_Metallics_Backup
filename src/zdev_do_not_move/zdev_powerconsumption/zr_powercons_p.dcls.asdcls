@@ -1,0 +1,6 @@
+@EndUserText.label: 'ZR_POWERCONS_P'
+@MappingRole: true
+define role ZR_POWERCONS_P {
+  grant select on ZR_POWERCONS_P
+  where TRUE;
+}

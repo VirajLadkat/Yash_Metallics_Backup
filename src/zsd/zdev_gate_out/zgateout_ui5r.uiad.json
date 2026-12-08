@@ -1,0 +1,36 @@
+{
+  "formatVersion": "2",
+  "header": {
+    "description": "An SAP Fiori application.",
+    "originalLanguage": "en",
+    "abapLanguageVersion": "cloudDevelopment"
+  },
+  "generalInformation": {
+    "appType": "ui5",
+    "catalogId": "SAP_TC_UI5_REPO_UIAD",
+    "targetMappingTitle": "Gate Out Application"
+  },
+  "ui5AppDetails": {
+    "appId": "gateout"
+  },
+  "navigation": {
+    "targetMappingId": "UI5R_2278A913AA05B39AB7520AB95CB4A87C7EDF3C17_TM",
+    "semanticObject": "ZGATE_OUT",
+    "action": "Application",
+    "desktop": true,
+    "tablet": true,
+    "phone": true
+  },
+  "tiles": [
+    {
+      "id": "UI5R_2278A913AA05B39AB7520AB95CB4A87C7EDF3C17_AL",
+      "tileType": "static",
+      "isDefault": true,
+      "standard": {
+        "title": "Gate Out Application",
+        "subtitle": "SD",
+        "icon": "sap-icon://outbox"
+      }
+    }
+  ]
+}

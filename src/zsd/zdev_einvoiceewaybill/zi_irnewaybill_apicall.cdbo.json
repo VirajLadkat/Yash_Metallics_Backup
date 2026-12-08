@@ -1,0 +1,134 @@
+{
+  "formatVersion": "1",
+  "header": {
+    "description": "IRN and E-WAY Bill API call Data",
+    "originalLanguage": "en",
+    "abapLanguageVersion": "cloudDevelopment"
+  },
+  "generalInformation": {
+    "objectType": "DDLS",
+    "objectName": "ZI_IRNEWAYBILL_APICALL"
+  },
+  "fields": [
+    {
+      "name": "INVUUID",
+      "nature": "nonBusinessInformation"
+    },
+    {
+      "name": "ACTIONNAME",
+      "nature": "general"
+    },
+    {
+      "name": "IRN",
+      "nature": "general"
+    },
+    {
+      "name": "STATUS",
+      "nature": "general"
+    },
+    {
+      "name": "INVOICE",
+      "nature": "general"
+    },
+    {
+      "name": "ACKNO",
+      "nature": "general"
+    },
+    {
+      "name": "POSTINGDATE",
+      "nature": "general"
+    },
+    {
+      "name": "POSTINGTIME",
+      "nature": "general"
+    },
+    {
+      "name": "SIGNEDINVOICE",
+      "nature": "general"
+    },
+    {
+      "name": "SIGNEDQRCODE",
+      "nature": "general"
+    },
+    {
+      "name": "EWAYBILLNO",
+      "nature": "general"
+    },
+    {
+      "name": "EWAYBILLVALIDTILLDATE",
+      "nature": "general"
+    },
+    {
+      "name": "EWAYBILLVALIDTILLTIME",
+      "nature": "general"
+    },
+    {
+      "name": "REQUESTJSON",
+      "nature": "general"
+    },
+    {
+      "name": "RESPONSEJSON",
+      "nature": "general"
+    },
+    {
+      "name": "ACTIONDESCRIPTION",
+      "nature": "general"
+    },
+    {
+      "name": "CREATEDAT",
+      "nature": "general"
+    },
+    {
+      "name": "CREATEDBY",
+      "nature": "general"
+    },
+    {
+      "name": "LASTCHANGEDAT",
+      "nature": "general"
+    },
+    {
+      "name": "LASTCHANGEDBY",
+      "nature": "general"
+    },
+    {
+      "name": "LOCALLASTCHANGEDAT",
+      "nature": "general"
+    },
+    {
+      "name": "MODEOFTRANSPORT",
+      "nature": "general"
+    },
+    {
+      "name": "VEHICLETYPE",
+      "nature": "general"
+    },
+    {
+      "name": "DISTANCE",
+      "nature": "general"
+    },
+    {
+      "name": "TRANSPORTDOCUMENTNUMBER",
+      "nature": "general"
+    },
+    {
+      "name": "TRANSPORTDOCUMENTDATE",
+      "nature": "general"
+    },
+    {
+      "name": "CANCELCODE",
+      "nature": "general"
+    },
+    {
+      "name": "CANCELREMARK",
+      "nature": "general"
+    },
+    {
+      "name": "VEHICLENUMBER",
+      "nature": "general"
+    },
+    {
+      "name": "TRANSPORTERGSTIN",
+      "nature": "general"
+    }
+  ]
+}

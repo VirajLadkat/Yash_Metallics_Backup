@@ -1,0 +1,198 @@
+{
+  "formatVersion": "1",
+  "header": {
+    "description": "BILLINGDOCUMENTS data",
+    "originalLanguage": "en",
+    "abapLanguageVersion": "cloudDevelopment"
+  },
+  "generalInformation": {
+    "objectType": "DDLS",
+    "objectName": "ZI_BILLINGDOCUMENTS"
+  },
+  "fields": [
+    {
+      "name": "BILLINGDOCUMENT",
+      "nature": "general"
+    },
+    {
+      "name": "COMPANYCODE",
+      "nature": "general"
+    },
+    {
+      "name": "SALESORGANIZATION",
+      "nature": "general"
+    },
+    {
+      "name": "BILLINGDOCUMENTTYPE",
+      "nature": "general"
+    },
+    {
+      "name": "VEHICLENO",
+      "nature": "general"
+    },
+    {
+      "name": "YY1_DOMESTICTRANS_BDH",
+      "nature": "general"
+    },
+    {
+      "name": "CREATIONDATE",
+      "nature": "general"
+    },
+    {
+      "name": "CREATIONTIME",
+      "nature": "general"
+    },
+    {
+      "name": "CREATEDBYUSER",
+      "nature": "general"
+    },
+    {
+      "name": "DOCUMENTREFERENCEID",
+      "nature": "general"
+    },
+    {
+      "name": "PLANTSUPPLIER",
+      "nature": "general"
+    },
+    {
+      "name": "BILLINGTYPE",
+      "nature": "general"
+    },
+    {
+      "name": "SOLDTOPARTY",
+      "nature": "general"
+    },
+    {
+      "name": "BILLINGDOCUMENTISCANCELLED",
+      "nature": "general"
+    },
+    {
+      "name": "TAXAMOUNT",
+      "nature": "general"
+    },
+    {
+      "name": "PLANT",
+      "nature": "general"
+    },
+    {
+      "name": "CUSTOMERNAME",
+      "nature": "general"
+    },
+    {
+      "name": "TRANSACTIONCURRENCY",
+      "nature": "general"
+    },
+    {
+      "name": "NETAMOUNT",
+      "nature": "general"
+    },
+    {
+      "name": "TOTALINVOICEAMOUNT",
+      "nature": "general"
+    },
+    {
+      "name": "IRN",
+      "nature": "general"
+    },
+    {
+      "name": "TRANSPORTERNAME",
+      "nature": "general"
+    },
+    {
+      "name": "TRANSPORTERGSTIN",
+      "nature": "general"
+    },
+    {
+      "name": "DISTRIBUTIONCHANNEL",
+      "nature": "general"
+    },
+    {
+      "name": "BILLINGDOCUMENTDATE",
+      "nature": "general"
+    },
+    {
+      "name": "SELLERLEGALNAME",
+      "nature": "general"
+    },
+    {
+      "name": "SELLERPLANTSTREETNAME",
+      "nature": "general"
+    },
+    {
+      "name": "SELLERPLANTADDR",
+      "nature": "general"
+    },
+    {
+      "name": "SELLERPLANTCITYNAME",
+      "nature": "general"
+    },
+    {
+      "name": "SELLERPLANTPOSTALCODE",
+      "nature": "general"
+    },
+    {
+      "name": "SELLERPLANTREGIONSTATE",
+      "nature": "general"
+    },
+    {
+      "name": "BUYERLEGALNAME",
+      "nature": "general"
+    },
+    {
+      "name": "BUYERGSTIN",
+      "nature": "general"
+    },
+    {
+      "name": "BUYERCITYNAME",
+      "nature": "general"
+    },
+    {
+      "name": "BUYERSTREETNAME",
+      "nature": "general"
+    },
+    {
+      "name": "BUYERPOSTALCODE",
+      "nature": "general"
+    },
+    {
+      "name": "SHIPDETAILSNAME",
+      "nature": "general"
+    },
+    {
+      "name": "SHIPDETAILSLEGALNAME",
+      "nature": "general"
+    },
+    {
+      "name": "SHIPDTLSCITYNAME",
+      "nature": "general"
+    },
+    {
+      "name": "SHIPDTLSADDRESS1",
+      "nature": "general"
+    },
+    {
+      "name": "SHIPDTLSPOSTALCODE",
+      "nature": "general"
+    },
+    {
+      "name": "ASSESIBLEAMOUNT",
+      "nature": "general"
+    },
+    {
+      "name": "CGST",
+      "nature": "general"
+    },
+    {
+      "name": "SGST",
+      "nature": "general"
+    },
+    {
+      "name": "IGST",
+      "nature": "general"
+    },
+    {
+      "name": "TOTALINVOICEVALUE",
+      "nature": "general"
+    }
+  ]
+}

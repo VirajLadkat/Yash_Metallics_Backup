@@ -1,0 +1,7 @@
+@EndUserText.label: 'Service Definiton for Value Help'
+define service ZSD_VALUE_HELP {
+  expose I_StorageLocation;
+  expose I_ProductText;
+  expose ZI_Reservation_items;
+  expose zpc_reservation_vh;
+}

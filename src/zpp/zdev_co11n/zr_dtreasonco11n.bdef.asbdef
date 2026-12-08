@@ -1,0 +1,47 @@
+managed implementation in class ZBP_R_DTREASONCO11N unique;
+strict ( 2 );
+with draft;
+extensible;
+define behavior for ZR_DTREASONCO11N alias ZrDtreasonco11n
+persistent table ZDT_REASONCO11N
+extensible
+draft table ZDTREASONCO11N_D
+etag master Locallastchangedat
+lock master total etag Locallastchangedat
+authorization master( global )
+{
+  field ( mandatory : create )
+   Reason;
+
+  field ( readonly )
+   Createdat,
+   Createdby,
+   Lastchangedby,
+   Lastchangedat,
+   Locallastchangedat;
+
+  field ( readonly : update )
+   Reason;
+
+
+  create;
+  update;
+  delete;
+
+  draft action Activate optimized;
+  draft action Discard;
+  draft action Edit;
+  draft action Resume;
+  draft determine action Prepare;
+
+  mapping for ZDT_REASONCO11N corresponding extensible
+  {
+    Reason = REASON;
+    Createdat = CREATEDAT;
+    Createdby = CREATEDBY;
+    Lastchangedby = LASTCHANGEDBY;
+    Lastchangedat = LASTCHANGEDAT;
+    Locallastchangedat = LOCALLASTCHANGEDAT;
+  }
+
+}

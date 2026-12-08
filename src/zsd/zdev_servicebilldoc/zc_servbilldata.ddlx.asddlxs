@@ -1,0 +1,200 @@
+@Metadata.layer: #CORE
+@UI.headerInfo.title.type: #STANDARD
+@UI.headerInfo.title.value: 'Serviceorder'
+@UI.headerInfo.description.type: #STANDARD
+@UI.headerInfo.description.value: 'Serviceorder'
+annotate view ZC_SERVBILLDATA with
+{
+  @UI.facet: [ {
+    label: 'General Information', 
+    id: 'GeneralInfo', 
+    purpose: #STANDARD, 
+    position: 10 , 
+    type: #IDENTIFICATION_REFERENCE
+  } ]
+  @UI.identification: [ {
+    position: 10 
+  } ]
+  @UI.lineItem: [ {
+    position: 10 
+  } ]
+  @UI.selectionField: [ {
+    position: 10 
+  } ]
+  Serviceorder;
+  
+  @UI.identification: [ {
+    position: 20 
+  } ]
+  @UI.lineItem: [ {
+    position: 20 
+  } ]
+  @UI.selectionField: [ {
+    position: 20 
+  } ]
+  Deliveryno;
+  
+  @EndUserText.label: 'Billingdocument'
+  @UI.identification: [ {
+    position: 30 , 
+    label: 'Billingdocument'
+  } ]
+  @UI.lineItem: [ {
+    position: 30 , 
+    label: 'Billingdocument'
+  } ]
+  @UI.selectionField: [ {
+    position: 30 
+  } ]
+  Billingdocument;
+  
+  @EndUserText.label: 'Customer'
+  @UI.identification: [ {
+    position: 40 , 
+    label: 'Customer'
+  } ]
+  @UI.lineItem: [ {
+    position: 40 , 
+    label: 'Customer'
+  } ]
+  @UI.selectionField: [ {
+    position: 40 
+  } ]
+  Customer;
+  
+  @UI.identification: [ {
+    position: 50 
+  } ]
+  @UI.lineItem: [ {
+    position: 50 
+  } ]
+  @UI.selectionField: [ {
+    position: 50 
+  } ]
+  Material;
+  
+  @EndUserText.label: 'Orderdate'
+  @UI.identification: [ {
+    position: 60 , 
+    label: 'Orderdate'
+  } ]
+  @UI.lineItem: [ {
+    position: 60 , 
+    label: 'Orderdate'
+  } ]
+  @UI.selectionField: [ {
+    position: 60 
+  } ]
+  Orderdate;
+  
+  @EndUserText.label: 'Billingdate'
+  @UI.identification: [ {
+    position: 70 , 
+    label: 'Billingdate'
+  } ]
+  @UI.lineItem: [ {
+    position: 70 , 
+    label: 'Billingdate'
+  } ]
+  @UI.selectionField: [ {
+    position: 70 
+  } ]
+  Billingdate;
+  
+  @EndUserText.label: 'Orderquantity'
+  @UI.identification: [ {
+    position: 80 , 
+    label: 'Orderquantity'
+  } ]
+  @UI.lineItem: [ {
+    position: 80 , 
+    label: 'Orderquantity'
+  } ]
+  @UI.selectionField: [ {
+    position: 80 
+  } ]
+  Orderquantity;
+  
+  @EndUserText.label: 'Orderquantityunit'
+  @UI.identification: [ {
+    position: 90 , 
+    label: 'Orderquantityunit'
+  } ]
+  @UI.lineItem: [ {
+    position: 90 , 
+    label: 'Orderquantityunit'
+  } ]
+  @UI.selectionField: [ {
+    position: 90 
+  } ]
+  Orderquantityunit;
+  
+  @EndUserText.label: 'Billingqty'
+  @UI.identification: [ {
+    position: 100 , 
+    label: 'Billingqty'
+  } ]
+  @UI.lineItem: [ {
+    position: 100 , 
+    label: 'Billingqty'
+  } ]
+  @UI.selectionField: [ {
+    position: 100 
+  } ]
+  Billingqty;
+  
+  @UI.identification: [ {
+    position: 110 
+  } ]
+  @UI.lineItem: [ {
+    position: 110 
+  } ]
+  @UI.selectionField: [ {
+    position: 110 
+  } ]
+  Createdby;
+  
+  @UI.identification: [ {
+    position: 120 
+  } ]
+  @UI.lineItem: [ {
+    position: 120 
+  } ]
+  @UI.selectionField: [ {
+    position: 120 
+  } ]
+  Createdat;
+  
+  @UI.identification: [ {
+    position: 130 
+  } ]
+  @UI.lineItem: [ {
+    position: 130 
+  } ]
+  @UI.selectionField: [ {
+    position: 130 
+  } ]
+  Lastchangedby;
+  
+  @UI.identification: [ {
+    position: 140 
+  } ]
+  @UI.lineItem: [ {
+    position: 140 
+  } ]
+  @UI.selectionField: [ {
+    position: 140 
+  } ]
+  Lastchangedat;
+  
+  @UI.identification: [ {
+    position: 150 
+  } ]
+  @UI.lineItem: [ {
+    position: 150 
+  } ]
+  @UI.selectionField: [ {
+    position: 150 
+  } ]
+  Locallastchangedat;
+}

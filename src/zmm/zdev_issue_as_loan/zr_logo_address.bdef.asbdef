@@ -1,0 +1,55 @@
+managed implementation in class ZBP_R_DTLOGO_ADDRESS unique;
+strict ( 2 );
+with draft;
+extensible;
+define behavior for ZR_LOGO_ADDRESS alias ZrLogoAddress
+persistent table ZDT_LOGO_ADDRESS
+extensible
+draft table ZDTLOGO_ADDRSS_D
+etag master Locallastchangedat
+lock master total etag Locallastchangedat
+authorization master( global )
+{
+  field ( mandatory : create )
+   Plant;
+
+  field ( readonly )
+   Createdat,
+   Createdby,
+   Lastchangedby,
+   Lastchangedat,
+   Locallastchangedat;
+
+  field ( readonly : update )
+   Plant;
+
+
+  create;
+  update;
+  delete;
+
+  draft action Activate optimized;
+  draft action Discard;
+  draft action Edit;
+  draft action Resume;
+  draft determine action Prepare;
+
+  mapping for ZDT_LOGO_ADDRESS corresponding extensible
+  {
+    Plant = PLANT;
+    CompanyCode = COMPANY_CODE;
+    CompanyName = COMPANY_NAME;
+    CompanyAddress = COMPANY_ADDRESS;
+    CompanyGstin = COMPANY_GSTIN;
+    CompanyPan = COMPANY_PAN;
+    CompanyEmail = COMPANY_EMAIL;
+    FormCode   = FORM_CODE;
+    LogoBase64 = LOGO_BASE64;
+    Createdat = CREATEDAT;
+    Createdby = CREATEDBY;
+    Lastchangedby = LASTCHANGEDBY;
+    Lastchangedat = LASTCHANGEDAT;
+    Locallastchangedat = LOCALLASTCHANGEDAT;
+  }
+
+}

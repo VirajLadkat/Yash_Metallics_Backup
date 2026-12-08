@@ -1,0 +1,36 @@
+{
+  "formatVersion": "2",
+  "header": {
+    "description": "An SAP Fiori application.",
+    "originalLanguage": "en",
+    "abapLanguageVersion": "cloudDevelopment"
+  },
+  "generalInformation": {
+    "appType": "ui5",
+    "catalogId": "SAP_TC_UI5_REPO_UIAD",
+    "targetMappingTitle": "Material QRCode"
+  },
+  "ui5AppDetails": {
+    "appId": "materialsticker"
+  },
+  "navigation": {
+    "targetMappingId": "ZMATSTICKERPRNT_UI5R_TM",
+    "semanticObject": "MaterialSticker",
+    "action": "Print",
+    "desktop": true,
+    "tablet": true,
+    "phone": true
+  },
+  "tiles": [
+    {
+      "id": "ZMATSTICKERPRNT_UI5R_AL",
+      "tileType": "static",
+      "isDefault": true,
+      "standard": {
+        "title": "Material QRCode",
+        "subtitle": "Print",
+        "icon": "sap-icon://qr-code"
+      }
+    }
+  ]
+}

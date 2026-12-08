@@ -1,0 +1,6 @@
+@EndUserText.label: 'ZSD_DEBITMEMO SERVICE DEFINITION'
+define service ZSD_DEBITMEMO {
+  expose ZI_DEBIT_NOTE_SD;
+  expose ZI_IRNEWAY_DETAILS;
+  expose ZI_EwbIRN_Details;
+}

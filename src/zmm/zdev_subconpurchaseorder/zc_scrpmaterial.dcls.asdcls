@@ -1,0 +1,6 @@
+@EndUserText.label: 'ZC_SCRPMATERIAL'
+@MappingRole: true
+define role ZC_SCRPMATERIAL {
+  grant select on ZC_SCRPMATERIAL
+  where INHERITING CONDITIONS FROM ENTITY ZR_SCRPMATERIAL REPLACING { ROOT WITH _BaseEntity };
+}

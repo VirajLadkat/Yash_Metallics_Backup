@@ -1,0 +1,6 @@
+@EndUserText.label: 'ZR_PURCH_OP_H'
+@MappingRole: true
+define role ZR_PURCH_OP_H {
+  grant select on ZR_PURCH_OP_H
+  where TRUE;
+}

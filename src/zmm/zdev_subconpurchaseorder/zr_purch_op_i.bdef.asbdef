@@ -1,0 +1,64 @@
+managed implementation in class ZBP_R_PURCH_OP_I unique;
+strict ( 2 );
+with draft;
+extensible;
+define behavior for ZR_PURCH_OP_I alias ZrPurchOpI
+persistent table ZDT_PURCH_OP_I
+extensible
+draft table ZPURCH_OP_I_D
+etag master Lastchangedat
+lock master total etag Lastchangedat
+authorization master( global )
+{
+  field ( mandatory : create )
+   Pono,
+   Polineitem,
+   Operationsrno,
+   Operation;
+
+  field ( readonly )
+   UUID,
+   Createdby,
+   Createdat,
+   Lastchangedby,
+   Lastchangedat;
+
+  field ( numbering : managed )
+   UUID;
+
+  field ( readonly : update )
+   Pono,
+   Polineitem,
+   Operationsrno,
+   Operation;
+
+
+  create;
+  update;
+  delete;
+
+  draft action Activate optimized;
+  draft action Discard;
+  draft action Edit;
+  draft action Resume;
+  draft determine action Prepare;
+
+  mapping for ZDT_PURCH_OP_I corresponding extensible
+  {
+    UUID = UUID;
+    Pono = PONO;
+    Polineitem = POLINEITEM;
+    Operationsrno = OPERATIONSRNO;
+    Operation = OPERATION;
+    Material = MATERIAL;
+    Operationrate = OPERATIONRATE;
+    Castingvendor = CASTINGVENDOR;
+    Boringweight = BORINGWEIGHT;
+    UOM = UOM;
+    Createdby = CREATEDBY;
+    Createdat = CREATEDAT;
+    Lastchangedby = LASTCHANGEDBY;
+    Lastchangedat = LASTCHANGEDAT;
+  }
+
+}

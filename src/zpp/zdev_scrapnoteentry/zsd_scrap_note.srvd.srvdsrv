@@ -1,0 +1,5 @@
+@EndUserText.label: 'Scrap Note Service Definition'
+define service ZSD_SCRAP_NOTE {
+  expose ZI_PP_SCRAP_NOTE;
+  expose I_StorageLocation as StorageLocation;
+}

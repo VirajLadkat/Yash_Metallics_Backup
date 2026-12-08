@@ -1,0 +1,11 @@
+@EndUserText.label: 'Line Rejection Service Definition'
+define service ZSD_LINEREJ {
+  expose ZI_LINEREJECTION;
+  expose ZI_LINEREJECTION2;
+  expose ZI_LINEREJ_ORDERVH;
+  expose ZI_LINEREJ_PLANTVH;
+  expose ZI_LINEREJ_PRODUCTVH;
+  expose ZI_LINEREJ;
+  expose I_Plant;
+  expose ZI_EXPLODE_BOM_CDS;
+}

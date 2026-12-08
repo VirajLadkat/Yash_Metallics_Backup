@@ -1,0 +1,11 @@
+@EndUserText: {
+  label: 'Service Definition for ZC_GRNOPRTITM'
+}
+@ObjectModel: {
+  leadingEntity: {
+    name: 'ZC_GRNOPRTITM'
+  }
+}
+define service ZUI_GRNOPRTITM_O4 provider contracts odata_v4_ui {
+  expose ZC_GRNOPRTITM;
+}

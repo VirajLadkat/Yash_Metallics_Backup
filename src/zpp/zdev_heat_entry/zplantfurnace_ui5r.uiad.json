@@ -1,0 +1,35 @@
+{
+  "formatVersion": "2",
+  "header": {
+    "description": "An SAP Fiori application.",
+    "originalLanguage": "en",
+    "abapLanguageVersion": "cloudDevelopment"
+  },
+  "generalInformation": {
+    "appType": "ui5",
+    "catalogId": "SAP_TC_UI5_REPO_UIAD",
+    "targetMappingTitle": "Plant Furnace"
+  },
+  "ui5AppDetails": {
+    "appId": "zplantfurnacecbo"
+  },
+  "navigation": {
+    "targetMappingId": "UI5R_D8B6D89B40306FF9431A7D1AAED2121185627AA1_TM",
+    "semanticObject": "zplantfurnacecbo",
+    "action": "create",
+    "desktop": true,
+    "tablet": true,
+    "phone": true
+  },
+  "tiles": [
+    {
+      "id": "UI5R_D8B6D89B40306FF9431A7D1AAED2121185627AA1_AL",
+      "tileType": "static",
+      "isDefault": true,
+      "standard": {
+        "title": "Plant Furnace",
+        "subtitle": "CBO"
+      }
+    }
+  ]
+}

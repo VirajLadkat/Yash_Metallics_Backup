@@ -1,0 +1,11 @@
+@EndUserText: {
+  label: 'Service Definition for ZC_PACK_LST_CBO'
+}
+@ObjectModel: {
+  leadingEntity: {
+    name: 'ZC_PACK_LST_CBO'
+  }
+}
+define service ZUI_PACK_LST_CBO_O4 provider contracts odata_v4_ui {
+  expose ZC_PACK_LST_CBO;
+}

@@ -1,0 +1,100 @@
+@Metadata.layer: #CORE
+@UI.headerInfo.title.type: #STANDARD
+@UI.headerInfo.title.value: 'Tenanturl'
+@UI.headerInfo.description.type: #STANDARD
+@UI.headerInfo.description.value: 'Tenanturl'
+annotate view ZC_COMMUSER with
+{
+  @UI.facet: [ {
+    label: 'General Information', 
+    id: 'GeneralInfo', 
+    purpose: #STANDARD, 
+    position: 10 , 
+    type: #IDENTIFICATION_REFERENCE
+  } ]
+  @EndUserText.label: 'Tenanturl'
+  @UI.identification: [ {
+    position: 10 , 
+    label: 'Tenanturl'
+  } ]
+  @UI.lineItem: [ {
+    position: 10 , 
+    label: 'Tenanturl'
+  } ]
+  @UI.selectionField: [ {
+    position: 10 
+  } ]
+  Tenanturl;
+  
+  @EndUserText.label: 'Commuser'
+  @UI.identification: [ {
+    position: 20 , 
+    label: 'Commuser'
+  } ]
+  @UI.lineItem: [ {
+    position: 20 , 
+    label: 'Commuser'
+  } ]
+  @UI.selectionField: [ {
+    position: 20 
+  } ]
+  Commuser;
+  
+  @EndUserText.label: 'Password'
+  @UI.identification: [ {
+    position: 30 , 
+    label: 'Password'
+  } ]
+  @UI.lineItem: [ {
+    position: 30 , 
+    label: 'Password'
+  } ]
+  @UI.selectionField: [ {
+    position: 30 
+  } ]
+  Password;
+  
+  @UI.identification: [ {
+    position: 40 
+  } ]
+  @UI.lineItem: [ {
+    position: 40 
+  } ]
+  @UI.selectionField: [ {
+    position: 40 
+  } ]
+  Createdat;
+  
+  @UI.identification: [ {
+    position: 50 
+  } ]
+  @UI.lineItem: [ {
+    position: 50 
+  } ]
+  @UI.selectionField: [ {
+    position: 50 
+  } ]
+  Createdby;
+  
+  @UI.identification: [ {
+    position: 60 
+  } ]
+  @UI.lineItem: [ {
+    position: 60 
+  } ]
+  @UI.selectionField: [ {
+    position: 60 
+  } ]
+  Lastchangedby;
+  
+  @UI.identification: [ {
+    position: 70 
+  } ]
+  @UI.lineItem: [ {
+    position: 70 
+  } ]
+  @UI.selectionField: [ {
+    position: 70 
+  } ]
+  Lastchangedat;
+}

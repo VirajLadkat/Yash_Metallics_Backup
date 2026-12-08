@@ -1,0 +1,125 @@
+@Metadata.layer: #CORE
+@UI.headerInfo.title.type: #STANDARD
+@UI.headerInfo.title.value: 'Boxname'
+@UI.headerInfo.description.type: #STANDARD
+@UI.headerInfo.description.value: 'Boxname'
+annotate view ZC_PACK_LST_CBO with
+{
+  @UI.facet: [ {
+    label: 'General Information', 
+    id: 'GeneralInfo', 
+    purpose: #STANDARD, 
+    position: 10 , 
+    type: #IDENTIFICATION_REFERENCE
+  } ]
+  @UI.identification: [ {
+    position: 10 
+  } ]
+  @UI.lineItem: [ {
+    position: 10 
+  } ]
+  @UI.selectionField: [ {
+    position: 10 
+  } ]
+  Boxname;
+  
+  @EndUserText.label: 'BoxWidth'
+  @UI.identification: [ {
+    position: 20 , 
+    label: 'BoxWidth'
+  } ]
+  @UI.lineItem: [ {
+    position: 20 , 
+    label: 'BoxWidth'
+  } ]
+  @UI.selectionField: [ {
+    position: 20 
+  } ]
+  BoxWidth;
+  
+  @EndUserText.label: 'BoxHeight'
+  @UI.identification: [ {
+    position: 30 , 
+    label: 'BoxHeight'
+  } ]
+  @UI.lineItem: [ {
+    position: 30 , 
+    label: 'BoxHeight'
+  } ]
+  @UI.selectionField: [ {
+    position: 30 
+  } ]
+  BoxHeight;
+  
+  @EndUserText.label: 'BoxLength'
+  @UI.identification: [ {
+    position: 40 , 
+    label: 'BoxLength'
+  } ]
+  @UI.lineItem: [ {
+    position: 40 , 
+    label: 'BoxLength'
+  } ]
+  @UI.selectionField: [ {
+    position: 40 
+  } ]
+  BoxLength;
+  
+  @EndUserText.label: 'BoxWeight'
+  @UI.identification: [ {
+    position: 50 , 
+    label: 'BoxWeight'
+  } ]
+  @UI.lineItem: [ {
+    position: 50 , 
+    label: 'BoxWeight'
+  } ]
+  @UI.selectionField: [ {
+    position: 50 
+  } ]
+  BoxWeight;
+  
+  @UI.identification: [ {
+    position: 60 
+  } ]
+  @UI.lineItem: [ {
+    position: 60 
+  } ]
+  @UI.selectionField: [ {
+    position: 60 
+  } ]
+  Createdat;
+  
+  @UI.identification: [ {
+    position: 70 
+  } ]
+  @UI.lineItem: [ {
+    position: 70 
+  } ]
+  @UI.selectionField: [ {
+    position: 70 
+  } ]
+  Createdby;
+  
+  @UI.identification: [ {
+    position: 80 
+  } ]
+  @UI.lineItem: [ {
+    position: 80 
+  } ]
+  @UI.selectionField: [ {
+    position: 80 
+  } ]
+  Lastchangedby;
+  
+  @UI.identification: [ {
+    position: 90 
+  } ]
+  @UI.lineItem: [ {
+    position: 90 
+  } ]
+  @UI.selectionField: [ {
+    position: 90 
+  } ]
+  Lastchangedat;
+}

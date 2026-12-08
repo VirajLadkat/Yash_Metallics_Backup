@@ -1,0 +1,5 @@
+@EndUserText.label: 'Service Definition to save PO operations data'
+define service ZSD_SavePOOperationsData {
+  expose ZC_PURCH_OP_H as POHeader;
+  expose ZC_PURCH_OP_I as POOperations;
+}

@@ -1,0 +1,49 @@
+managed implementation in class ZBP_R_ORDERLOSSC unique;
+strict ( 2 );
+with draft;
+extensible;
+define behavior for ZR_ORDERLOSSC alias ZrOrderlossc
+persistent table ZDT_ORDERLOSSC
+extensible
+draft table ZORDERLOSSC_D
+etag master LastChangedAt
+lock master total etag LastChangedAt
+authorization master( global )
+{
+  field ( readonly )
+   UUID,
+   Cuuid,
+   CreatedBy,
+   CreatedAt,
+   LastChangedBy,
+   LastChangedAt;
+
+  field ( numbering : managed )
+   UUID,
+   Cuuid;
+
+
+  create;
+  update;
+  delete;
+
+  draft action Activate optimized;
+  draft action Discard;
+  draft action Edit;
+  draft action Resume;
+  draft determine action Prepare;
+
+  mapping for ZDT_ORDERLOSSC corresponding extensible
+  {
+    UUID = UUID;
+    Cuuid = CUUID;
+    Lossname = LOSSNAME;
+    Losstime = LOSSTIME;
+    Remark = REMARK;
+    CreatedBy = CREATED_BY;
+    CreatedAt = CREATED_AT;
+    LastChangedBy = LAST_CHANGED_BY;
+    LastChangedAt = LAST_CHANGED_AT;
+  }
+
+}

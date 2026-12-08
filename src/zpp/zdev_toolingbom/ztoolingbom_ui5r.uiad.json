@@ -1,0 +1,35 @@
+{
+  "formatVersion": "2",
+  "header": {
+    "description": "An SAP Fiori application.",
+    "originalLanguage": "en",
+    "abapLanguageVersion": "cloudDevelopment"
+  },
+  "generalInformation": {
+    "appType": "ui5",
+    "catalogId": "SAP_TC_UI5_REPO_UIAD",
+    "targetMappingTitle": "ToolingBOM"
+  },
+  "ui5AppDetails": {
+    "appId": "toolingbom"
+  },
+  "navigation": {
+    "targetMappingId": "UI5R_1CE073CE9A95724AA7B825CC3C71380AD11CC2B1_TM",
+    "semanticObject": "toolingbom",
+    "action": "Application",
+    "desktop": true,
+    "tablet": true,
+    "phone": true
+  },
+  "tiles": [
+    {
+      "id": "UI5R_1CE073CE9A95724AA7B825CC3C71380AD11CC2B1_AL",
+      "tileType": "static",
+      "isDefault": true,
+      "standard": {
+        "title": "ToolingBOM",
+        "subtitle": "Application"
+      }
+    }
+  ]
+}

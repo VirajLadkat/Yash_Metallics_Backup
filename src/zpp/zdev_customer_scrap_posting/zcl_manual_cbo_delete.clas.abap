@@ -1,0 +1,21 @@
+CLASS zcl_manual_cbo_delete DEFINITION
+  PUBLIC
+  FINAL
+  CREATE PUBLIC .
+
+  PUBLIC SECTION.
+  INTERFACES if_oo_adt_classrun.
+
+  PROTECTED SECTION.
+  PRIVATE SECTION.
+ENDCLASS.
+
+
+
+CLASS ZCL_MANUAL_CBO_DELETE IMPLEMENTATION.
+
+
+method if_oo_adt_classrun~main.
+DELETE FROM zdt_salesplanh_d.
+ENDMETHOD.
+ENDCLASS.

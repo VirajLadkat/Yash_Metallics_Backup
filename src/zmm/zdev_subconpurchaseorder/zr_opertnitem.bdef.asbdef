@@ -1,0 +1,57 @@
+managed implementation in class ZBP_R_OPERTNITEM unique;
+strict ( 2 );
+with draft;
+extensible;
+define behavior for ZR_OPERTNITEM alias ZrOpertnitem
+persistent table ZDT_OPERTNITEM
+extensible
+draft table ZOPERTNITEM_D
+etag master Lastchangedat
+lock master total etag Lastchangedat
+authorization master( global )
+{
+  field ( mandatory : create )
+   Material,
+   Operationsrno,
+   Operationdescription;
+
+  field ( readonly )
+   UUID,
+   Createdby,
+   Createdat,
+   Lastchangedby,
+   Lastchangedat;
+
+  field ( numbering : managed )
+   UUID;
+
+  field ( readonly : update )
+   Material,
+   Operationsrno,
+   Operationdescription;
+
+
+  create;
+  update;
+  delete;
+
+  draft action Activate optimized;
+  draft action Discard;
+  draft action Edit;
+  draft action Resume;
+  draft determine action Prepare;
+
+  mapping for ZDT_OPERTNITEM corresponding extensible
+  {
+    UUID = UUID;
+    Material = MATERIAL;
+    Operationsrno = OPERATIONSRNO;
+    Operationdescription = OPERATIONDESCRIPTION;
+    Price = PRICE;
+    Createdby = CREATEDBY;
+    Createdat = CREATEDAT;
+    Lastchangedby = LASTCHANGEDBY;
+    Lastchangedat = LASTCHANGEDAT;
+  }
+
+}

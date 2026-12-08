@@ -1,0 +1,35 @@
+{
+  "formatVersion": "2",
+  "header": {
+    "description": "HEAT USER DETAIL CBO",
+    "originalLanguage": "en",
+    "abapLanguageVersion": "cloudDevelopment"
+  },
+  "generalInformation": {
+    "appType": "ui5",
+    "catalogId": "SAP_TC_UI5_REPO_UIAD",
+    "targetMappingTitle": "Heat User Details"
+  },
+  "ui5AppDetails": {
+    "appId": "heatuserdetail.zheatusrdetail"
+  },
+  "navigation": {
+    "targetMappingId": "UI5R_5DAF905A0AC35C097B8D3A4905023E7DA9E5A496_TM",
+    "semanticObject": "zheat_user_details",
+    "action": "CBO",
+    "desktop": true,
+    "tablet": true,
+    "phone": true
+  },
+  "tiles": [
+    {
+      "id": "UI5R_5DAF905A0AC35C097B8D3A4905023E7DA9E5A496_AL",
+      "tileType": "static",
+      "isDefault": true,
+      "standard": {
+        "title": "Heat User Details",
+        "subtitle": "CBO"
+      }
+    }
+  ]
+}

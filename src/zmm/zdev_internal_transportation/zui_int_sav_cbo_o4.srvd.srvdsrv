@@ -1,0 +1,11 @@
+@EndUserText: {
+  label: 'Service Definition for ZC_INT_SAV_CBO'
+}
+@ObjectModel: {
+  leadingEntity: {
+    name: 'ZC_INT_SAV_CBO'
+  }
+}
+define service ZUI_INT_SAV_CBO_O4 provider contracts odata_v4_ui {
+  expose ZC_INT_SAV_CBO;
+}

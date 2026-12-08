@@ -1,0 +1,241 @@
+@Metadata.layer: #CORE
+@UI.headerInfo.title.type: #STANDARD
+@UI.headerInfo.title.value: 'Companycode'
+@UI.headerInfo.description.type: #STANDARD
+@UI.headerInfo.description.value: 'Companycode'
+annotate view ZC_INVOICEITEMS with
+{
+  @UI.facet: [ {
+    label: 'General Information', 
+    id: 'GeneralInfo', 
+    purpose: #STANDARD, 
+    position: 10 , 
+    type: #IDENTIFICATION_REFERENCE
+  } ]
+  @EndUserText.label: 'Companycode'
+  @UI.identification: [ {
+    position: 10 , 
+    label: 'Companycode'
+  } ]
+  @UI.lineItem: [ {
+    position: 10 , 
+    label: 'Companycode'
+  } ]
+  @UI.selectionField: [ {
+    position: 10 
+  } ]
+  Companycode;
+  
+  @EndUserText.label: 'UUID'
+  @UI.identification: [ {
+    position: 20 , 
+    label: 'UUID'
+  } ]
+  @UI.lineItem: [ {
+    position: 20 , 
+    label: 'UUID'
+  } ]
+  @UI.selectionField: [ {
+    position: 20 
+  } ]
+  UUID;
+  
+  @EndUserText.label: 'Journalentry'
+  @UI.identification: [ {
+    position: 30 , 
+    label: 'Journalentry'
+  } ]
+  @UI.lineItem: [ {
+    position: 30 , 
+    label: 'Journalentry'
+  } ]
+  @UI.selectionField: [ {
+    position: 30 
+  } ]
+  Journalentry;
+  
+  @EndUserText.label: 'InvoiceNumber'
+  @UI.identification: [ {
+    position: 40 , 
+    label: 'InvoiceNumber'
+  } ]
+  @UI.lineItem: [ {
+    position: 40 , 
+    label: 'InvoiceNumber'
+  } ]
+  @UI.selectionField: [ {
+    position: 40 
+  } ]
+  InvoiceNumber;
+  
+  @EndUserText.label: 'InvoiceItem'
+  @UI.identification: [ {
+    position: 50 , 
+    label: 'InvoiceItem'
+  } ]
+  @UI.lineItem: [ {
+    position: 50 , 
+    label: 'InvoiceItem'
+  } ]
+  @UI.selectionField: [ {
+    position: 50 
+  } ]
+  InvoiceItem;
+  
+  @EndUserText.label: 'GrossAmount'
+  @UI.identification: [ {
+    position: 60 , 
+    label: 'GrossAmount'
+  } ]
+  @UI.lineItem: [ {
+    position: 60 , 
+    label: 'GrossAmount'
+  } ]
+  @UI.selectionField: [ {
+    position: 60 
+  } ]
+  GrossAmount;
+  
+  @EndUserText.label: 'TdsAmount'
+  @UI.identification: [ {
+    position: 70 , 
+    label: 'TdsAmount'
+  } ]
+  @UI.lineItem: [ {
+    position: 70 , 
+    label: 'TdsAmount'
+  } ]
+  @UI.selectionField: [ {
+    position: 70 
+  } ]
+  TdsAmount;
+  
+  @EndUserText.label: 'NetAmount'
+  @UI.identification: [ {
+    position: 80 , 
+    label: 'NetAmount'
+  } ]
+  @UI.lineItem: [ {
+    position: 80 , 
+    label: 'NetAmount'
+  } ]
+  @UI.selectionField: [ {
+    position: 80 
+  } ]
+  NetAmount;
+  
+  
+  @EndUserText.label: 'Round Off Amount'
+  @UI.identification: [ {
+    position: 71 , 
+    label: 'Round Off Amount'
+  } ]
+  @UI.lineItem: [ {
+    position: 71 , 
+    label: 'RoundOffAmount'
+  } ]
+  @UI.selectionField: [ {
+    position: 71 
+  } ]
+  RoundOffAmount;
+  
+   @EndUserText.label: 'Discount Amount'
+  @UI.identification: [ {
+    position: 71 , 
+    label: 'Discount Amount'
+  } ]
+  @UI.lineItem: [ {
+    position: 71 , 
+    label: 'DiscountAmount'
+  } ]
+  @UI.selectionField: [ {
+    position: 71 
+  } ]
+  DiscountAmount;
+  
+  
+  
+    @EndUserText.label: 'Journal Entry Date'
+  @UI.identification: [ {
+    position: 71 , 
+    label: 'Journal Entry Date'
+  } ]
+  @UI.lineItem: [ {
+    position: 71 , 
+    label: 'JournalEntryDate1'
+  } ]
+  @UI.selectionField: [ {
+    position: 71 
+  } ]
+  JournalEntryDate1;
+  
+    @EndUserText.label: 'Due Date'
+  @UI.identification: [ {
+    position: 71 , 
+    label: 'Due Date'
+  } ]
+  @UI.lineItem: [ {
+    position: 71 , 
+    label: 'Due Date'
+  } ]
+  @UI.selectionField: [ {
+    position: 71 
+  } ]
+  DueDate1;
+  
+  
+  @UI.identification: [ {
+    position: 90 
+  } ]
+  @UI.lineItem: [ {
+    position: 90 
+  } ]
+  @UI.selectionField: [ {
+    position: 90 
+  } ]
+  Createdat;
+  
+  @UI.identification: [ {
+    position: 100 
+  } ]
+  @UI.lineItem: [ {
+    position: 100 
+  } ]
+  @UI.selectionField: [ {
+    position: 100 
+  } ]
+  Createdby;
+  
+  @UI.identification: [ {
+    position: 110 
+  } ]
+  @UI.lineItem: [ {
+    position: 110 
+  } ]
+  @UI.selectionField: [ {
+    position: 110 
+  } ]
+  Lastchangedby;
+  
+  @UI.identification: [ {
+    position: 120 
+  } ]
+  @UI.lineItem: [ {
+    position: 120 
+  } ]
+  @UI.selectionField: [ {
+    position: 120 
+  } ]
+  Lastchangedat;
+  
+  @UI.identification: [ {
+    position: 130 
+  } ]
+  @UI.lineItem: [ {
+    position: 130 
+  } ]
+  @UI.selectionField: [ {
+    position: 130 
+  } ]
+  Locallastchangedat;
+}

@@ -1,0 +1,4 @@
+@EndUserText.label: 'Boring Scrap Report Service Definition'
+define service ZSD_BoringScrapReport {
+  expose ZI_BoringReport;
+}

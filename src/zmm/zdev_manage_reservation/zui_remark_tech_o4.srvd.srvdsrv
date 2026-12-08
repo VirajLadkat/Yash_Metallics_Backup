@@ -1,0 +1,11 @@
+@EndUserText: {
+  label: 'Service Definition for ZC_REMARK_TECH'
+}
+@ObjectModel: {
+  leadingEntity: {
+    name: 'ZC_REMARK_TECH'
+  }
+}
+define service ZUI_REMARK_TECH_O4 provider contracts odata_v4_ui {
+  expose ZC_REMARK_TECH;
+}

@@ -1,0 +1,4 @@
+@EndUserText.label: 'Service Definiton for Internal Transportation Combined CDS'
+define service Zsd_int_trans_comb {
+  expose ZI_TRANSPORT_COMBINED;
+}

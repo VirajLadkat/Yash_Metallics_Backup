@@ -1,0 +1,102 @@
+managed implementation in class ZBP_R_OPERTNHEADER unique;
+strict ( 2 );
+with draft;
+extensible;
+
+define behavior for ZR_OPERTNHEADER alias ZrOpertnheader
+persistent table zdt_opertnheader
+extensible
+draft table zpertnheader_d
+etag master Lastchangedat
+lock master total etag Lastchangedat
+authorization master ( global )
+{
+  field ( mandatory : create )
+  Material,
+  Supplier,
+  CastingVendor;
+
+  field ( readonly )
+  UUID,
+  Createdby,
+  Createdat,
+  Lastchangedby,
+  Lastchangedat;
+
+  field ( numbering : managed )
+  UUID;
+
+  field ( readonly : update )
+  Material;
+
+  create;
+  update;
+  delete;
+
+  association _Operations { create; with draft; }
+
+  draft action Activate optimized;
+  draft action Discard;
+  draft action Edit;
+  draft action Resume;
+  draft determine action Prepare;
+
+  static action UploadExcel deep parameter zc_a_upload_excel_file;
+
+  mapping for zdt_opertnheader corresponding extensible
+    {
+      UUID          = UUID;
+      Material      = MATERIAL;
+      Createdby     = CREATEDBY;
+      Createdat     = CREATEDAT;
+      Lastchangedby = LASTCHANGEDBY;
+      Lastchangedat = LASTCHANGEDAT;
+    }
+}
+
+
+define behavior for ZR_OPERTNITEM alias ZrOpertnitem
+persistent table ZDT_OPERTNITEM
+draft table ZOPERTNITEM_D
+lock dependent by _Head
+authorization dependent by _Head
+{
+  field ( mandatory : create )
+   Operationsrno,
+   Operationdescription;
+
+  field ( readonly )
+   UUID,
+   Material,
+   Supplier,
+   CastingVendor,
+   Createdby,
+   Createdat,
+   Lastchangedby,
+   Lastchangedat;
+
+  field ( readonly : update )
+   Operationsrno,
+   Operationdescription;
+//   BoringQuantity,
+//   UoM,
+//   Price;
+
+  update;
+  delete;
+
+  association _Head { with draft; }
+
+  mapping for ZDT_OPERTNITEM corresponding
+  {
+    UUID                 = UUID;
+    Material             = MATERIAL;
+    Operationsrno        = OPERATIONSRNO;
+    Operationdescription = OPERATIONDESCRIPTION;
+    Price                = PRICE;
+    Createdby            = CREATEDBY;
+    Createdat            = CREATEDAT;
+    Lastchangedby        = LASTCHANGEDBY;
+    Lastchangedat        = LASTCHANGEDAT;
+  }
+}

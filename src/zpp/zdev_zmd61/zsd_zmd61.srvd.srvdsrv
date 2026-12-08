@@ -1,0 +1,7 @@
+@EndUserText.label: 'ZMD61 Service Definition'
+define service ZSD_ZMD61 {
+  expose I_Plant;
+  expose ZI_ProductDescription;
+  expose ZI_PlannedDetails;
+  expose ZI_ProductPlant;
+}

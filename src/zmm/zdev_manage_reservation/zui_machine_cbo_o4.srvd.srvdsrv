@@ -1,0 +1,11 @@
+@EndUserText: {
+  label: 'Service Definition for ZC_MACHINE_CBO'
+}
+@ObjectModel: {
+  leadingEntity: {
+    name: 'ZC_MACHINE_CBO'
+  }
+}
+define service ZUI_MACHINE_CBO_O4 provider contracts odata_v4_ui {
+  expose ZC_MACHINE_CBO;
+}

@@ -1,0 +1,4 @@
+@EndUserText.label: 'Service Binding for Stock Aging'
+define service ZSD_STOCK_AGING {
+  expose ZC_STOCK_AGING;
+}

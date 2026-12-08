@@ -1,0 +1,188 @@
+@Metadata.layer: #CUSTOMER
+annotate entity ZC_DAILYPLAN with
+{
+  @UI.facet: [
+     {
+       id            : 'HeaderInfo',
+       type          : #IDENTIFICATION_REFERENCE,
+       label         : 'Daily Plan Details',
+       position      : 10
+     }]
+
+  @UI.identification: [ { position: 10 } ]
+  @UI.lineItem: [ { position: 10 } ]
+  Headerid;
+
+  @UI.identification: [ { position: 20 } ]
+  @UI.lineItem: [ { position: 20 } ]
+  Childid;
+
+  @UI.identification: [ { position: 30 } ]
+  @UI.lineItem: [ { position: 30 } ]
+  Serialno1;
+
+  @UI.identification: [ { position: 40 } ]
+  @UI.lineItem: [ { position: 40 } ]
+  Versionactive1;
+
+  @UI.identification: [ { position: 50 } ]
+  @UI.lineItem: [ { position: 50 } ]
+  Uom1;
+
+  @UI.identification: [ { position: 60 } ]
+  @UI.lineItem: [ { position: 60 } ]
+  Updatedversion1;
+
+  @UI.identification: [ { position: 70 } ]
+  @UI.lineItem: [ { position: 70 } ]
+  Updatedversiondate1;
+
+  @UI.identification: [ { position: 80 } ]
+  @UI.lineItem: [ { position: 80 } ]
+  Month1;
+
+  @UI.identification: [ { position: 90 } ]
+  @UI.lineItem: [ { position: 90 } ]
+  Year1;
+
+  @UI.identification: [ { position: 100 } ]
+  @UI.lineItem: [ { position: 100 } ]
+  Day1;
+
+  @UI.identification: [ { position: 110 } ]
+  @UI.lineItem: [ { position: 110 } ]
+  Day2;
+
+  @UI.identification: [ { position: 120 } ]
+  @UI.lineItem: [ { position: 120 } ]
+  Day3;
+
+  @UI.identification: [ { position: 130 } ]
+  @UI.lineItem: [ { position: 130 } ]
+  Day4;
+
+  @UI.identification: [ { position: 140 } ]
+  @UI.lineItem: [ { position: 140 } ]
+  Day5;
+
+  @UI.identification: [ { position: 150 } ]
+  @UI.lineItem: [ { position: 150 } ]
+  Day6;
+
+  @UI.identification: [ { position: 160 } ]
+  @UI.lineItem: [ { position: 160 } ]
+  Day7;
+
+  @UI.identification: [ { position: 170 } ]
+  @UI.lineItem: [ { position: 170 } ]
+  Day8;
+
+  @UI.identification: [ { position: 180 } ]
+  @UI.lineItem: [ { position: 180 } ]
+  Day9;
+
+  @UI.identification: [ { position: 190 } ]
+  @UI.lineItem: [ { position: 190 } ]
+  Day10;
+
+  @UI.identification: [ { position: 200 } ]
+  @UI.lineItem: [ { position: 200 } ]
+  Day11;
+
+  @UI.identification: [ { position: 210 } ]
+  @UI.lineItem: [ { position: 210 } ]
+  Day12;
+
+  @UI.identification: [ { position: 220 } ]
+  @UI.lineItem: [ { position: 220 } ]
+  Day13;
+
+  @UI.identification: [ { position: 230 } ]
+  @UI.lineItem: [ { position: 230 } ]
+  Day14;
+
+  @UI.identification: [ { position: 240 } ]
+  @UI.lineItem: [ { position: 240 } ]
+  Day15;
+
+  @UI.identification: [ { position: 250 } ]
+  @UI.lineItem: [ { position: 250 } ]
+  Day16;
+
+  @UI.identification: [ { position: 260 } ]
+  @UI.lineItem: [ { position: 260 } ]
+  Day17;
+
+  @UI.identification: [ { position: 270 } ]
+  @UI.lineItem: [ { position: 270 } ]
+  Day18;
+
+  @UI.identification: [ { position: 280 } ]
+  @UI.lineItem: [ { position: 280 } ]
+  Day19;
+
+  @UI.identification: [ { position: 290 } ]
+  @UI.lineItem: [ { position: 290 } ]
+  Day20;
+
+  @UI.identification: [ { position: 300 } ]
+  @UI.lineItem: [ { position: 300 } ]
+  Day21;
+
+  @UI.identification: [ { position: 310 } ]
+  @UI.lineItem: [ { position: 310 } ]
+  Day22;
+
+  @UI.identification: [ { position: 320 } ]
+  @UI.lineItem: [ { position: 320 } ]
+  Day23;
+
+  @UI.identification: [ { position: 330 } ]
+  @UI.lineItem: [ { position: 330 } ]
+  Day24;
+
+  @UI.identification: [ { position: 340 } ]
+  @UI.lineItem: [ { position: 340 } ]
+  Day25;
+
+  @UI.identification: [ { position: 350 } ]
+  @UI.lineItem: [ { position: 350 } ]
+  Day26;
+
+  @UI.identification: [ { position: 360 } ]
+  @UI.lineItem: [ { position: 360 } ]
+  Day27;
+
+  @UI.identification: [ { position: 370 } ]
+  @UI.lineItem: [ { position: 370 } ]
+  Day28;
+
+  @UI.identification: [ { position: 380 } ]
+  @UI.lineItem: [ { position: 380 } ]
+  Day29;
+
+  @UI.identification: [ { position: 390 } ]
+  @UI.lineItem: [ { position: 390 } ]
+  Day30;
+
+  @UI.identification: [ { position: 400 } ]
+  @UI.lineItem: [ { position: 400 } ]
+  Day31;
+
+  @UI.identification: [ { position: 410 } ]
+  @UI.lineItem: [ { position: 410 } ]
+  Createdat;
+
+  @UI.identification: [ { position: 420 } ]
+  @UI.lineItem: [ { position: 420 } ]
+  Createdby;
+
+  @UI.identification: [ { position: 430 } ]
+  @UI.lineItem: [ { position: 430 } ]
+  Lastchangedby;
+
+  @UI.identification: [ { position: 440 } ]
+  @UI.lineItem: [ { position: 440 } ]
+  Lastchangedat;
+
+}

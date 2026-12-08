@@ -1,0 +1,86 @@
+@Metadata.layer: #CORE
+@UI.headerInfo.title.type: #STANDARD
+@UI.headerInfo.title.value: 'Srno'
+@UI.headerInfo.description.type: #STANDARD
+@UI.headerInfo.description.value: 'Srno'
+annotate view ZC_SCRPMATERIAL with
+{
+  @UI.facet: [ {
+    label: 'General Information', 
+    id: 'GeneralInfo', 
+    purpose: #STANDARD, 
+    position: 10 , 
+    type: #IDENTIFICATION_REFERENCE
+  } ]
+  @EndUserText.label: 'Srno'
+  @UI.identification: [ {
+    position: 10 , 
+    label: 'Srno'
+  } ]
+  @UI.lineItem: [ {
+    position: 10 , 
+    label: 'Srno'
+  } ]
+  @UI.selectionField: [ {
+    position: 10 
+  } ]
+  Srno;
+  
+  @EndUserText.label: 'Material'
+  @UI.identification: [ {
+    position: 20 , 
+    label: 'Material'
+  } ]
+  @UI.lineItem: [ {
+    position: 20 , 
+    label: 'Material'
+  } ]
+  @UI.selectionField: [ {
+    position: 20 
+  } ]
+  Material;
+  
+  @UI.identification: [ {
+    position: 30 
+  } ]
+  @UI.lineItem: [ {
+    position: 30 
+  } ]
+  @UI.selectionField: [ {
+    position: 30 
+  } ]
+  Createdby;
+  
+  @UI.identification: [ {
+    position: 40 
+  } ]
+  @UI.lineItem: [ {
+    position: 40 
+  } ]
+  @UI.selectionField: [ {
+    position: 40 
+  } ]
+  Createdat;
+  
+  @UI.identification: [ {
+    position: 50 
+  } ]
+  @UI.lineItem: [ {
+    position: 50 
+  } ]
+  @UI.selectionField: [ {
+    position: 50 
+  } ]
+  Lastchangedby;
+  
+  @UI.identification: [ {
+    position: 60 
+  } ]
+  @UI.lineItem: [ {
+    position: 60 
+  } ]
+  @UI.selectionField: [ {
+    position: 60 
+  } ]
+  Lastchangedat;
+}

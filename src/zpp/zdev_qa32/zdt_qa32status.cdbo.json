@@ -1,0 +1,50 @@
+{
+  "formatVersion": "1",
+  "header": {
+    "description": "QA32 Status - Customer Data Browser Object",
+    "originalLanguage": "en",
+    "abapLanguageVersion": "cloudDevelopment"
+  },
+  "generalInformation": {
+    "objectType": "TABL",
+    "objectName": "ZDT_QA32STATUS"
+  },
+  "fields": [
+    {
+      "name": "CLIENT",
+      "nature": "general"
+    },
+    {
+      "name": "INSPECTIONLOT",
+      "nature": "general"
+    },
+    {
+      "name": "CREATEDAT",
+      "nature": "general"
+    },
+    {
+      "name": "CREATEDBY",
+      "nature": "general"
+    },
+    {
+      "name": "LASTCHANGEDBY",
+      "nature": "general"
+    },
+    {
+      "name": "LASTCHANGEDAT",
+      "nature": "general"
+    },
+    {
+      "name": "DEFECTRECORD",
+      "nature": "general"
+    },
+    {
+      "name": "RESULTRECORD",
+      "nature": "general"
+    },
+    {
+      "name": "USAGEDECISION",
+      "nature": "general"
+    }
+  ]
+}

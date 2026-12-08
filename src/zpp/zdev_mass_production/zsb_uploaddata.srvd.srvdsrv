@@ -1,0 +1,6 @@
+@EndUserText.label: 'upload cbo data service definition'
+define service ZSB_uploaddata {
+  expose ZR_CBO1;
+  expose ZR_CBO2;
+  expose ZR_CBO3;
+}

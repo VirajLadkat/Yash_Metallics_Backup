@@ -1,0 +1,111 @@
+@Metadata.layer: #CORE
+annotate entity ZC_ServiceDeliveryData with
+{
+
+  @EndUserText.label: 'Outbound Delivery'
+  @UI: { lineItem: [{ position: 10, importance: #HIGH }],
+         selectionField: [{ position: 30 }] }
+  OutboundDelivery;
+
+  @EndUserText.label: 'Delivery Item'
+  @UI.lineItem: [{ position: 20, importance: #HIGH }]
+  OutboundDeliveryItem;
+
+  @EndUserText.label: 'Plant'
+  @UI: { lineItem: [{ position: 21, importance: #HIGH }],
+         selectionField: [{ position: 11 }] }
+  Plant;  
+
+  @EndUserText.label: 'Delivery Date'
+  @UI: { lineItem: [{ position: 30, importance: #HIGH }],
+         selectionField: [{ position: 20 }] }
+    DeliveryDate;
+
+  //  @EndUserText.label: 'Sold-to Party'
+  //  @UI: { lineItem: [{ position: 50, importance: #HIGH }],
+  //         selectionField: [{ position: 40 }] }
+  //  Customer;
+
+  @EndUserText.label: 'Customer Name'
+  @UI.lineItem: [{ position: 60, importance: #HIGH }]
+  CustomerName;
+
+  @EndUserText.label: 'Non-Valuated Material'
+  @UI: { lineItem: [{ position: 61, importance: #HIGH }],
+         selectionField: [{ position: 60 }] }
+  nonValuatedMaterial;
+
+  @EndUserText.label: 'Valuated Material'
+  @UI: { lineItem: [{ position: 62, importance: #HIGH }],
+         selectionField: [{ position: 62 }] }
+  ValuatedMaterial;
+
+  @EndUserText.label: 'Delivery Quantity'
+  @UI.lineItem: [{ position: 80, importance: #HIGH }]
+  DeliveryQuantity;
+
+  @EndUserText.label: 'Service Order'
+  @UI.lineItem: [{ position: 90, importance: #HIGH }]
+  serviceorder;
+
+  //  @EndUserText.label: 'Job Work Type'
+  //  @UI.lineItem: [{ position: 100, importance: #HIGH }]
+  //  JobworkType;
+
+
+
+
+  @EndUserText.label: 'Billing Document'
+  @UI.lineItem: [{ position: 130, importance: #HIGH }]
+  BillingDocument;
+
+  @EndUserText.label: 'Billing Item'
+  @UI.lineItem: [{ position: 140, importance: #HIGH }]
+  BillingDocumentItem;
+
+  @EndUserText.label: 'Billing Qty'
+  @UI.lineItem: [{ position: 150,  importance: #HIGH }]
+  billingqty;
+
+  //  @EndUserText.label: 'Condition Type'
+  //  @UI.lineItem: [{ position: 160, importance: #HIGH }]
+  //  ConditionType;
+
+  @EndUserText.label: 'Rate'
+  @UI.lineItem: [{ position: 170, importance: #HIGH }]
+  Rate;
+
+  @EndUserText.label: 'Net Amount'
+  @UI.lineItem: [{ position: 180, importance: #HIGH }]
+  NetAmount;
+
+  @EndUserText.label: 'Tax Amount'
+  @UI.lineItem: [{ position: 190, importance: #HIGH }]
+  TaxAmount;
+
+  @EndUserText.label: 'Remark'
+  @UI.lineItem: [{ position: 191, importance: #HIGH }]
+  Remark;
+  
+  @EndUserText.label: 'Delivery Type'
+  @UI: { lineItem: [{ position: 22, importance: #HIGH }],
+         selectionField: [{ position: 200 }] }
+  DeliveryType;
+  
+  
+  @UI.lineItem:       [{ position: 1, label: 'Billing Status',
+                         criticality: 'DeliveryCriticality',
+                         criticalityRepresentation: #WITH_ICON }]
+  @UI.identification: [{ position: 1, label: 'Billing Status',
+                         criticality: 'DeliveryCriticality' }]
+  @UI.dataPoint:      { qualifier: 'StatusDP', title: 'Billing Status',
+                        criticality: 'DeliveryCriticality' }
+  @UI.selectionField: [{ position: 1 }]
+  DeliveryStatus;
+
+  @UI.hidden: true
+  BaseUnit;
+
+  @UI.hidden: true
+  TransactionCurrency;
+}

@@ -1,0 +1,35 @@
+{
+  "formatVersion": "2",
+  "header": {
+    "description": "An SAP Fiori application.",
+    "originalLanguage": "en",
+    "abapLanguageVersion": "cloudDevelopment"
+  },
+  "generalInformation": {
+    "appType": "ui5",
+    "catalogId": "SAP_TC_UI5_REPO_UIAD",
+    "targetMappingTitle": "Mass Production ZCO11N"
+  },
+  "ui5AppDetails": {
+    "appId": "massproduction"
+  },
+  "navigation": {
+    "targetMappingId": "UI5R_09FAC6720F59F83D1099316EE2C60F7D5D3C89AA_TM",
+    "semanticObject": "massproduction",
+    "action": "Application",
+    "desktop": true,
+    "tablet": true,
+    "phone": true
+  },
+  "tiles": [
+    {
+      "id": "UI5R_09FAC6720F59F83D1099316EE2C60F7D5D3C89AA_AL",
+      "tileType": "static",
+      "isDefault": true,
+      "standard": {
+        "title": "Mass Production ZCO11N",
+        "subtitle": "Application"
+      }
+    }
+  ]
+}

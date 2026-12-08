@@ -1,0 +1,114 @@
+managed implementation in class ZBP_R_SAVEBOXINV unique;
+strict ( 2 );
+with draft;
+extensible;
+define behavior for ZR_DTSAVEBOXINV alias ZrDtsaveboxinv
+persistent table zdt_saveboxinv
+extensible
+draft table zdt_savebxinv_d
+etag master Lastchangedat
+lock master total etag Lastchangedat
+authorization master ( global )
+{
+  field ( mandatory : create )
+  Invoice, No_Of_Boxes;
+
+  field ( readonly )
+  UUID,
+  Createdat,
+  Createdby,
+  Lastchangedby,
+  Lastchangedat;
+
+  field ( numbering : managed )
+  UUID;
+
+  field ( readonly : update )
+  Invoice;
+
+
+  create;
+  update;
+  delete;
+
+  action ( features : instance ) GenerateBoxes result [1] $self;
+
+
+  side effects
+  {
+    action GenerateBoxes affects entity _childs;
+  }
+
+  draft action Activate optimized;
+  draft action Discard;
+  draft action Edit;
+  draft action Resume;
+  draft determine action Prepare;
+
+  association _childs { create; with draft; }
+
+  mapping for zdt_saveboxinv corresponding extensible
+    {
+      UUID          = UUID;
+      Invoice       = INVOICE;
+      itemNO        = item;
+      MaterialName  = MATERIAL_NAME;
+      UOM           = UOM;
+      NetWeight     = NETWEIGHT ;
+      GrossWeight   = GROSSWEIGHT;
+      TotalWeight   = TOTAL_WEIGHT;
+      No_Of_Boxes   = NO_OF_BOXES;
+      Remark        = REMARK;
+      Createdat     = CREATEDAT;
+      Createdby     = CREATEDBY;
+      Lastchangedby = LASTCHANGEDBY;
+      Lastchangedat = LASTCHANGEDAT;
+    }
+
+}
+define behavior for ZR_SAVEBOXINV_C alias ZrSaveboxinvC
+persistent table zdt_saveboxinv_c
+draft table zdtsveboxinv_c_d
+lock dependent by _heads
+authorization master ( global )
+{
+  field ( readonly )
+  UUID,
+  Cuuid,
+  invoice,
+  Createdat,
+  Createdby,
+  Lastchangedby,
+  Lastchangedat;
+
+  field ( numbering : managed )
+  Cuuid;
+
+
+  update;
+  delete;
+
+  association _Heads { with draft; }
+
+  mapping for zdt_saveboxinv_c
+    {
+      UUID          = UUID;
+      Cuuid         = CUUID;
+      Invoice       = INVOICE;
+      Dates         = DATES;
+      CustomerName  = CUSTOMER_NAME;
+      BoxName       = BOX_NAME;
+      BoxSerialno   = BOX_SERIALNO;
+      BoxQuantity   = BOX_QUANTITY;
+      ItemWeight    = ITEM_WEIGHT;
+      BoxWeight     = BOX_WEIGHT;
+      PackingNo     = PACKING_NO;
+      NetWeight     = NET_WEIGHT;
+      GrossWeight   = GROSS_WEIGHT;
+      Createdat     = CREATEDAT;
+      Createdby     = CREATEDBY;
+      Lastchangedby = LASTCHANGEDBY;
+      Lastchangedat = LASTCHANGEDAT;
+    }
+
+}

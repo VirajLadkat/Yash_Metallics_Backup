@@ -1,0 +1,5 @@
+@EndUserText.label: 'Service Definiton for Pack List Report'
+define service ZSB_PACK_LIST_REPORT {
+  expose ZI_PACK_LIST_REPORT;
+  expose ZI_PACKLIST_PLANT_VH as PlantVH;
+}

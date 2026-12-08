@@ -1,0 +1,6 @@
+@EndUserText.label: 'ZR_DTSAVEBOXINV'
+@MappingRole: true
+define role ZR_DTSAVEBOXINV {
+  grant select on ZR_DTSAVEBOXINV
+  where TRUE;
+}

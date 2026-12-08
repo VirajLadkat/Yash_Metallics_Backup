@@ -1,0 +1,35 @@
+{
+  "formatVersion": "2",
+  "header": {
+    "description": "An SAP Fiori application.",
+    "originalLanguage": "en",
+    "abapLanguageVersion": "cloudDevelopment"
+  },
+  "generalInformation": {
+    "appType": "ui5",
+    "catalogId": "SAP_TC_UI5_REPO_UIAD",
+    "targetMappingTitle": "Delivery Challan"
+  },
+  "ui5AppDetails": {
+    "appId": "zdeliverychallan.deliverychallan"
+  },
+  "navigation": {
+    "targetMappingId": "UI5R_D7EFFF32E7DD5C219A7E160090C19C915D91632D_TM",
+    "semanticObject": "delivery_challan",
+    "action": "Print",
+    "desktop": true,
+    "tablet": true,
+    "phone": true
+  },
+  "tiles": [
+    {
+      "id": "UI5R_D7EFFF32E7DD5C219A7E160090C19C915D91632D_AL",
+      "tileType": "static",
+      "isDefault": true,
+      "standard": {
+        "title": "Delivery Challan",
+        "subtitle": "Print"
+      }
+    }
+  ]
+}

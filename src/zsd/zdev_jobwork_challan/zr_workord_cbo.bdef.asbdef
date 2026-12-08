@@ -1,0 +1,52 @@
+managed implementation in class ZBP_R_WORKORD_CBO unique;
+strict ( 2 );
+with draft;
+extensible;
+define behavior for ZR_WORKORD_CBO alias ZrWorkordCbo
+persistent table ZDT_WORKORD_CBO
+extensible
+draft table ZDTWORKORD_CBO_D
+etag master Lastchangedat
+lock master total etag Lastchangedat
+authorization master( global )
+{
+  field ( readonly )
+   UUID,
+   Createdat,
+   Createdby,
+   Lastchangedby,
+   Lastchangedat;
+
+  field ( numbering : managed )
+   UUID;
+
+
+  create;
+  update;
+  delete;
+
+  draft action Activate optimized;
+  draft action Discard;
+  draft action Edit;
+  draft action Resume;
+  draft determine action Prepare;
+
+  static action UploadExcel deep parameter zcds_a_upload_excel_file;
+
+  mapping for ZDT_WORKORD_CBO corresponding extensible
+  {
+    UUID = UUID;
+    ServiceMaterial = SERVICE_MATERIAL;
+    NonValuatedMaterial = NON_VALUATED_MATERIAL;
+    plant = PLANT ;
+    WorkOrderNo = WORK_ORDER_NO;
+    WorkOrderDate = WORK_ORDER_DATE;
+    Workvalidfrom = WORKVALIDFROM;
+    Workvalidto = WORKVALIDTO;
+    Createdat = CREATEDAT;
+    Createdby = CREATEDBY;
+    Lastchangedby = LASTCHANGEDBY;
+    Lastchangedat = LASTCHANGEDAT;
+  }
+
+}

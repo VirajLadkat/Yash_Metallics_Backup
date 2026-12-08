@@ -1,0 +1,167 @@
+managed implementation in class zbp_i_pp_zmd61 unique;
+strict ( 2 );
+with draft;
+
+define behavior for ZI_PP_ZMD61 alias ZrPpZmd61
+persistent table zdt_pp_zmd61
+draft table zdt_zmd61_d
+lock master
+total etag Lastchangedat
+authorization master ( global )
+{
+  field ( readonly, numbering : managed )
+  Headerid;
+
+  field ( readonly )
+  Createdat,
+  Createdby,
+  Lastchangedby,
+  Lastchangedat;
+
+  create;
+  update;
+  delete;
+
+  draft action Edit;
+  draft action Activate optimized;
+  draft action Discard;
+  draft action Resume;
+  draft determine action Prepare;
+
+  association _Daily { create; with draft; }
+  association _Monthly { create; with draft; }
+
+  mapping for zdt_pp_zmd61 corresponding
+    {
+      Headerid             = HEADERID;
+      Serialno1            = SERIALNO1;
+      Plant1               = PLANT1;
+      Materialcode1        = MATERIALCODE1;
+      Materialdescription1 = MATERIALDESCRIPTION1;
+      Createdat            = CREATEDAT;
+      Createdby            = CREATEDBY;
+      Lastchangedby        = LASTCHANGEDBY;
+      Lastchangedat        = LASTCHANGEDAT;
+    }
+}
+
+define behavior for ZI_DAILYPLAN alias ZrDailyPlan
+persistent table zdt_dailyplan
+draft table zdt_dailyplan_d
+lock dependent by _Head
+authorization dependent by _Head
+{
+  field ( readonly, numbering : managed )
+  Childid;
+
+  field ( readonly )
+  Headerid,
+  Createdat,
+  Createdby,
+  Lastchangedby,
+  Lastchangedat;
+
+  update;
+  delete;
+
+  association _Head { with draft; }
+
+  mapping for zdt_dailyplan corresponding
+    {
+      Headerid            = HEADERID;
+      Childid             = CHILDID;
+      Serialno1           = SERIALNO1;
+      Versionactive1      = VERSIONACTIVE1;
+      Uom1                = UOM1;
+      Updatedversion1     = UPDATEDVERSION1;
+      Updatedversiondate1 = UPDATEDVERSIONDATE1;
+      Month1              = MONTH1;
+      Year1               = YEAR1;
+      Day1                = DAY1;
+      Day2                = DAY2;
+      Day3                = DAY3;
+      Day4                = DAY4;
+      Day5                = DAY5;
+      Day6                = DAY6;
+      Day7                = DAY7;
+      Day8                = DAY8;
+      Day9                = DAY9;
+      Day10               = DAY10;
+      Day11               = DAY11;
+      Day12               = DAY12;
+      Day13               = DAY13;
+      Day14               = DAY14;
+      Day15               = DAY15;
+      Day16               = DAY16;
+      Day17               = DAY17;
+      Day18               = DAY18;
+      Day19               = DAY19;
+      Day20               = DAY20;
+      Day21               = DAY21;
+      Day22               = DAY22;
+      Day23               = DAY23;
+      Day24               = DAY24;
+      Day25               = DAY25;
+      Day26               = DAY26;
+      Day27               = DAY27;
+      Day28               = DAY28;
+      Day29               = DAY29;
+      Day30               = DAY30;
+      Day31               = DAY31;
+      Createdat           = CREATEDAT;
+      Createdby           = CREATEDBY;
+      Lastchangedby       = LASTCHANGEDBY;
+      Lastchangedat       = LASTCHANGEDAT;
+    }
+}
+
+define behavior for ZI_MONTHLYPLAN alias ZrMonthlyPlan
+persistent table zdt_monthplan
+draft table zdt_monthplan_d
+lock dependent by _Head
+authorization dependent by _Head
+{
+  field ( readonly, numbering : managed )
+  Childid;
+
+  field ( readonly )
+  Headerid,
+  Createdat,
+  Createdby,
+  Lastchangedby,
+  Lastchangedat;
+
+  update;
+  delete;
+
+  association _Head { with draft; }
+
+  mapping for zdt_monthplan corresponding
+    {
+      Headerid            = HEADERID;
+      Childid             = CHILDID;
+      Serialno1           = SERIALNO1;
+      Version1            = VERSION1;
+      Versionactive1      = VERSIONACTIVE1;
+      Uom1                = UOM1;
+      Updatedversion1     = UPDATEDVERSION1;
+      Updatedversiondate1 = UPDATEDVERSIONDATE1;
+      Year1               = YEAR1;
+      Month1              = MONTH1;
+      Month2              = MONTH2;
+      Month3              = MONTH3;
+      Month4              = MONTH4;
+      Month5              = MONTH5;
+      Month6              = MONTH6;
+      Month7              = MONTH7;
+      Month8              = MONTH8;
+      Month9              = MONTH9;
+      Month10             = MONTH10;
+      Month11             = MONTH11;
+      Month12             = MONTH12;
+      Createdat           = CREATEDAT;
+      Createdby           = CREATEDBY;
+      Lastchangedby       = LASTCHANGEDBY;
+      Lastchangedat       = LASTCHANGEDAT;
+    }
+}

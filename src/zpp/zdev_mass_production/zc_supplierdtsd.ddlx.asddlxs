@@ -1,0 +1,212 @@
+@Metadata.layer: #CORE
+@UI.headerInfo.title.type: #STANDARD
+@UI.headerInfo.title.value: 'Uiid'
+@UI.headerInfo.description.type: #STANDARD
+@UI.headerInfo.description.value: 'Uiid'
+annotate view zc_supplierdtsd with
+{
+  @UI.facet: [ {
+    label: 'General Information',
+    id: 'GeneralInfo',
+    purpose: #STANDARD,
+    position: 10 ,
+    type: #IDENTIFICATION_REFERENCE
+  } ]
+  @EndUserText.label: 'Uiid'
+  @UI.identification: [ {
+    position: 10 ,
+    label: 'Uiid'
+  } ]
+  @UI.lineItem: [ {
+    position: 10 ,
+    label: 'Uiid'
+  } ]
+  @UI.selectionField: [ {
+    position: 10
+  } ]
+  Uiid;
+
+  @EndUserText.label: 'Order'
+  @UI.identification: [ {
+    position: 20 ,
+    label: 'Order'
+  } ]
+  @UI.lineItem: [ {
+    position: 20 ,
+    label: 'Order'
+  } ]
+  @UI.selectionField: [ {
+    position: 20
+  } ]
+  Prdorder;
+
+  @EndUserText.label: 'Material'
+  @UI.identification: [ {
+    position: 30 ,
+    label: 'Material'
+  } ]
+  @UI.lineItem: [ {
+    position: 30 ,
+    label: 'Material'
+  } ]
+  @UI.selectionField: [ {
+    position: 30
+  } ]
+  Material;
+
+  @EndUserText.label: 'Supplier'
+  @UI.identification: [ {
+    position: 40 ,
+    label: 'Supplier'
+  } ]
+  @UI.lineItem: [ {
+    position: 40 ,
+    label: 'Supplier'
+  } ]
+  @UI.selectionField: [ {
+    position: 40
+  } ]
+  Supplier;
+
+  @EndUserText.label: 'Operation'
+  @UI.identification: [ {
+    position: 50 ,
+    label: 'Operation'
+  } ]
+  @UI.lineItem: [ {
+    position: 50 ,
+    label: 'Operation'
+  } ]
+  @UI.selectionField: [ {
+    position: 50
+  } ]
+  Operation;
+
+  @EndUserText.label: 'Operationtext'
+  @UI.identification: [ {
+    position: 60 ,
+    label: 'Operationtext'
+  } ]
+  @UI.lineItem: [ {
+    position: 60 ,
+    label: 'Operationtext'
+  } ]
+  @UI.selectionField: [ {
+    position: 60
+  } ]
+  Operationtext;
+
+  @EndUserText.label: 'Plant'
+  @UI.identification: [ {
+    position: 70 ,
+    label: 'Plant'
+  } ]
+  @UI.lineItem: [ {
+    position: 70 ,
+    label: 'Plant'
+  } ]
+  @UI.selectionField: [ {
+    position: 70
+  } ]
+  Plant;
+  
+  @EndUserText.label: 'Quantity'
+  @UI.identification: [ {
+    position: 80 ,
+    label: 'Quantity'
+  } ]
+  @UI.lineItem: [ {
+    position: 80 ,
+    label: 'Quantity'
+  } ]
+  @UI.selectionField: [ {
+    position: 80
+  } ]
+  Quantity;
+  
+  @EndUserText.label: 'PostingDate'
+  @UI.identification: [ {
+    position: 90 ,
+    label: 'PostingDate'
+  } ]
+  @UI.lineItem: [ {
+    position: 90 ,
+    label: 'PostingDate'
+  } ]
+  @UI.selectionField: [ {
+    position: 90
+  } ]
+  PostingDate;
+  
+  @EndUserText.label: 'ConfirmationGroup'
+  @UI.identification: [ {
+    position: 100 ,
+    label: 'ConfirmationGroup'
+  } ]
+  @UI.lineItem: [ {
+    position: 100 ,
+    label: 'ConfirmationGroup'
+  } ]
+  @UI.selectionField: [ {
+    position: 100
+  } ]
+  ConfirmationGroup;
+  
+  @EndUserText.label: 'ConfirmationNo'
+  @UI.identification: [ {
+    position: 110 ,
+    label: 'ConfirmationNo'
+  } ]
+  @UI.lineItem: [ {
+    position: 110 ,
+    label: 'ConfirmationNo'
+  } ]
+  @UI.selectionField: [ {
+    position: 110
+  } ]
+  ConfirmationNo;
+  
+  @UI.identification: [ {
+    position: 120
+  } ]
+  @UI.lineItem: [ {
+    position: 120
+  } ]
+  @UI.selectionField: [ {
+    position: 120
+  } ]
+  Createdat;
+
+  @UI.identification: [ {
+    position: 130
+  } ]
+  @UI.lineItem: [ {
+    position: 130
+  } ]
+  @UI.selectionField: [ {
+    position: 130
+  } ]
+  Createdby;
+
+  @UI.identification: [ {
+    position: 140
+  } ]
+  @UI.lineItem: [ {
+    position: 140
+  } ]
+  @UI.selectionField: [ {
+    position: 140
+  } ]
+  Lastchangedby;
+
+  @UI.identification: [ {
+    position: 150
+  } ]
+  @UI.lineItem: [ {
+    position: 150
+  } ]
+  @UI.selectionField: [ {
+    position: 150
+  } ]
+  Lastchangedat;
+}

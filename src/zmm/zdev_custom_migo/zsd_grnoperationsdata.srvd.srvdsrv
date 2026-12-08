@@ -1,0 +1,5 @@
+@EndUserText.label: 'Service Definition for GRN Operations Data'
+define service ZSD_GRNOperationsData {
+  expose ZC_GRNOPRTNHDR as GRNHeaderData;
+  expose ZC_GRNOPRTITM  as GRNOperationsData;
+}

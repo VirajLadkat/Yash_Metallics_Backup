@@ -1,0 +1,35 @@
+{
+  "formatVersion": "2",
+  "header": {
+    "description": "An SAP Fiori application.",
+    "originalLanguage": "en",
+    "abapLanguageVersion": "cloudDevelopment"
+  },
+  "generalInformation": {
+    "appType": "ui5",
+    "catalogId": "SAP_TC_UI5_REPO_UIAD",
+    "targetMappingTitle": "Maintain Job Work Order Number"
+  },
+  "ui5AppDetails": {
+    "appId": "jobworkordercbo"
+  },
+  "navigation": {
+    "targetMappingId": "ZWORKORDERNOCBO_UI5R_TM",
+    "semanticObject": "job_work_order_number",
+    "action": "CBO",
+    "desktop": true,
+    "tablet": true,
+    "phone": true
+  },
+  "tiles": [
+    {
+      "id": "ZWORKORDERNOCBO_UI5R_AL",
+      "tileType": "static",
+      "isDefault": true,
+      "standard": {
+        "title": "Maintain Job Work Order Number",
+        "subtitle": "CBO"
+      }
+    }
+  ]
+}

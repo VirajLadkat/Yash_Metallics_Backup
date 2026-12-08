@@ -1,0 +1,6 @@
+@EndUserText.label: 'ZC_DEBIT_NOTE'
+@MappingRole: true
+define role ZC_DEBIT_NOTE {
+  grant select on ZC_DEBIT_NOTE
+  where INHERITING CONDITIONS FROM ENTITY ZI_DEBIT_NOTE REPLACING { ROOT WITH _BaseEntity };
+}

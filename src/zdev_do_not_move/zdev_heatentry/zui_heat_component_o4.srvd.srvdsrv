@@ -1,0 +1,11 @@
+@EndUserText: {
+  label: 'Service Definition for ZC_HEAT_COMPONENT'
+}
+@ObjectModel: {
+  leadingEntity: {
+    name: 'ZC_HEAT_COMPONENT'
+  }
+}
+define service ZUI_HEAT_COMPONENT_O4 provider contracts odata_v4_ui {
+  expose ZC_HEAT_COMPONENT;
+}

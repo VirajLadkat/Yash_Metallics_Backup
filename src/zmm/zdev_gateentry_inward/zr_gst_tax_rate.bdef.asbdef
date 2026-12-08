@@ -1,0 +1,54 @@
+managed implementation in class ZBP_R_GST_TAX_RATE unique;
+strict ( 2 );
+with draft;
+extensible;
+define behavior for ZR_GST_TAX_RATE alias ZrGstTaxRate
+persistent table zdt_gst_tax_rate
+extensible
+draft table zdtgst_tax_rte_d
+etag master Lastchangedat
+lock master total etag Locallastchangedat
+authorization master ( global )
+{
+  field ( mandatory : create )
+  Taxcode;
+
+  field ( readonly )
+  Createdby,
+  Createdat,
+  Lastchangedby,
+  Lastchangedat,
+  Locallastchangedat;
+
+  field ( readonly : update )
+  Taxcode;
+
+
+  create;
+  update;
+  delete;
+
+  draft action Activate optimized;
+  draft action Discard;
+  draft action Edit;
+  draft action Resume;
+  draft determine action Prepare;
+
+  mapping for zdt_gst_tax_rate corresponding extensible
+    {
+      Taxcode            = TAXCODE;
+      TaxCodeDescription = TAX_CODE_DESCRIPTION;
+      Igst               = IGST;
+      Sgst               = SGST;
+      Cgst               = CGST;
+      tds                = TDS;
+      IsRCMApplicable    = RCMAPPLICABLE;
+      IsWITApplicable    = withholdingtaxapplicable;
+      Createdby          = CREATEDBY;
+      Createdat          = CREATEDAT;
+      Lastchangedby      = LASTCHANGEDBY;
+      Lastchangedat      = LASTCHANGEDAT;
+      Locallastchangedat = LOCALLASTCHANGEDAT;
+    }
+
+}

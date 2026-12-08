@@ -1,0 +1,7 @@
+@EndUserText.label: 'Service Definiton for Value Help'
+define service ZSD_VALUEHELP {
+  expose ZI_PLANT_VH;
+  expose ZI_Reservation_items as MaterialHelp;
+  expose I_CostCenterStdVH;
+  expose I_StorageLocation;
+}

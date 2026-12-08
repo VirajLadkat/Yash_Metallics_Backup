@@ -1,0 +1,6 @@
+@EndUserText.label: 'service definiton for Template store'
+define service ZSD_TemplateStore {
+  expose ZC_FORM_TEMP;
+  expose ZC_XDP_STORE;
+  expose ZC_XSD_STORE;
+}

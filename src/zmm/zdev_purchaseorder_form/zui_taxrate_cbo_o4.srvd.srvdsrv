@@ -1,0 +1,11 @@
+@EndUserText: {
+  label: 'Service Definition for ZC_TAXRATE_CBO'
+}
+@ObjectModel: {
+  leadingEntity: {
+    name: 'ZC_TAXRATE_CBO'
+  }
+}
+define service ZUI_TAXRATE_CBO_O4 provider contracts odata_v4_ui {
+  expose ZC_TAXRATE_CBO;
+}

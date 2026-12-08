@@ -1,0 +1,126 @@
+{
+  "formatVersion": "1",
+  "header": {
+    "description": "SCRAP NOTE CDBO",
+    "originalLanguage": "en",
+    "abapLanguageVersion": "cloudDevelopment"
+  },
+  "generalInformation": {
+    "objectType": "DDLS",
+    "objectName": "ZI_PP_SCRAP_NOTE"
+  },
+  "fields": [
+    {
+      "name": "PRODUCT",
+      "nature": "general"
+    },
+    {
+      "name": "PLANT",
+      "nature": "general"
+    },
+    {
+      "name": "STORAGELOCATION",
+      "nature": "general"
+    },
+    {
+      "name": "BATCH",
+      "nature": "general"
+    },
+    {
+      "name": "MATERIALBASEUNIT",
+      "nature": "general"
+    },
+    {
+      "name": "MATLWRHSSTKQTYINMATLBASEUNIT",
+      "nature": "general"
+    },
+    {
+      "name": "YY1_BUNCHWEIGHT_PLT",
+      "nature": "general"
+    },
+    {
+      "name": "SUPPLIER",
+      "nature": "general"
+    },
+    {
+      "name": "SDDOCUMENT",
+      "nature": "general"
+    },
+    {
+      "name": "SDDOCUMENTITEM",
+      "nature": "general"
+    },
+    {
+      "name": "WBSELEMENTINTERNALID",
+      "nature": "general"
+    },
+    {
+      "name": "CUSTOMER",
+      "nature": "general"
+    },
+    {
+      "name": "SPECIALSTOCKIDFGSTOCKOWNER",
+      "nature": "general"
+    },
+    {
+      "name": "INVENTORYSTOCKTYPE",
+      "nature": "general"
+    },
+    {
+      "name": "INVENTORYSPECIALSTOCKTYPE",
+      "nature": "general"
+    },
+    {
+      "name": "CURRENCY",
+      "nature": "general"
+    },
+    {
+      "name": "STOCKCRNCY",
+      "nature": "general"
+    },
+    {
+      "name": "STOCKCURRENCY",
+      "nature": "general"
+    },
+    {
+      "name": "STOCKPLANT",
+      "nature": "general"
+    },
+    {
+      "name": "PRODUCTNAME",
+      "nature": "general"
+    },
+    {
+      "name": "MATERIAL",
+      "nature": "general"
+    },
+    {
+      "name": "SHELFLIFEEXPIRATIONDATE",
+      "nature": "general"
+    },
+    {
+      "name": "MANUFACTUREDATE",
+      "nature": "general"
+    },
+    {
+      "name": "CREATIONDATETIME",
+      "nature": "general"
+    },
+    {
+      "name": "LASTGOODSRECEIPTDATE",
+      "nature": "general"
+    },
+    {
+      "name": "ISBATCHMANAGEMENTREQUIRED",
+      "nature": "general"
+    },
+    {
+      "name": "PLANTISBATCHMANAGEMENTREQUIRED",
+      "nature": "general"
+    },
+    {
+      "name": "PRODUCTPLANT",
+      "nature": "general"
+    }
+  ]
+}

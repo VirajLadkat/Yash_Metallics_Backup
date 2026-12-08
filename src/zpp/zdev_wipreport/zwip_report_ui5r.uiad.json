@@ -1,0 +1,36 @@
+{
+  "formatVersion": "2",
+  "header": {
+    "description": "An SAP Fiori application.",
+    "originalLanguage": "en",
+    "abapLanguageVersion": "cloudDevelopment"
+  },
+  "generalInformation": {
+    "appType": "ui5",
+    "catalogId": "SAP_TC_UI5_REPO_UIAD",
+    "targetMappingTitle": "WIP Report"
+  },
+  "ui5AppDetails": {
+    "appId": "wipreport"
+  },
+  "navigation": {
+    "targetMappingId": "UI5R_67C1339F085CD234914703ABF821A6CAEF1013A5_TM",
+    "semanticObject": "wip_report",
+    "action": "display",
+    "desktop": true,
+    "tablet": true,
+    "phone": true
+  },
+  "tiles": [
+    {
+      "id": "UI5R_67C1339F085CD234914703ABF821A6CAEF1013A5_AL",
+      "tileType": "static",
+      "isDefault": true,
+      "standard": {
+        "title": "WIP Report",
+        "subtitle": "PP",
+        "icon": "sap-icon://workflow-tasks"
+      }
+    }
+  ]
+}

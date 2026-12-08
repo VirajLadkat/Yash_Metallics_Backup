@@ -1,0 +1,6 @@
+@EndUserText.label: 'ZR_COMMUSER'
+@MappingRole: true
+define role ZR_COMMUSER {
+  grant select on ZR_COMMUSER
+  where TRUE;
+}

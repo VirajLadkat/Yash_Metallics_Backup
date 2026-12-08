@@ -1,0 +1,6 @@
+@EndUserText.label: 'ZC_DISPATCHBY'
+@MappingRole: true
+define role ZC_DISPATCHBY {
+  grant select on ZC_DISPATCHBY
+  where INHERITING CONDITIONS FROM ENTITY ZR_DISPATCHBY REPLACING { ROOT WITH _BaseEntity };
+}

@@ -1,0 +1,203 @@
+@Metadata.layer: #CORE
+@UI.headerInfo.title.type: #STANDARD
+@UI.headerInfo.title.value: 'Plant'
+@UI.headerInfo.description.type: #STANDARD
+@UI.headerInfo.description.value: 'Plant'
+annotate view ZC_LOGO_ADDRESS with
+{
+  @UI.facet: [ {
+    label: 'General Information', 
+    id: 'GeneralInfo', 
+    purpose: #STANDARD, 
+    position: 10 , 
+    type: #IDENTIFICATION_REFERENCE
+  } ]
+  @UI.identification: [ {
+    position: 10 
+  } ]
+  @UI.lineItem: [ {
+    position: 10 
+  } ]
+  @UI.selectionField: [ {
+    position: 10 
+  } ]
+  Plant;
+  
+  @UI.identification: [ {
+    position: 20 
+  } ]
+  @UI.lineItem: [ {
+    position: 20 
+  } ]
+  @UI.selectionField: [ {
+    position: 20 
+  } ]
+  CompanyCode;
+  
+  @EndUserText.label: 'CompanyName'
+  @UI.identification: [ {
+    position: 30 , 
+    label: 'CompanyName'
+  } ]
+  @UI.lineItem: [ {
+    position: 30 , 
+    label: 'CompanyName'
+  } ]
+  @UI.selectionField: [ {
+    position: 30 
+  } ]
+  CompanyName;
+  
+  @EndUserText.label: 'CompanyAddress'
+  @UI.identification: [ {
+    position: 40 , 
+    label: 'CompanyAddress'
+  } ]
+  @UI.lineItem: [ {
+    position: 40 , 
+    label: 'CompanyAddress'
+  } ]
+  @UI.selectionField: [ {
+    position: 40 
+  } ]
+  CompanyAddress;
+  
+  @EndUserText.label: 'CompanyGstin'
+  @UI.identification: [ {
+    position: 50 , 
+    label: 'CompanyGstin'
+  } ]
+  @UI.lineItem: [ {
+    position: 50 , 
+    label: 'CompanyGstin'
+  } ]
+  @UI.selectionField: [ {
+    position: 50 
+  } ]
+  CompanyGstin;
+  
+  @EndUserText.label: 'CompanyPan'
+  @UI.identification: [ {
+    position: 60 , 
+    label: 'CompanyPan'
+  } ]
+  @UI.lineItem: [ {
+    position: 60 , 
+    label: 'CompanyPan'
+  } ]
+  @UI.selectionField: [ {
+    position: 60 
+  } ]
+  CompanyPan;
+  
+  @EndUserText.label: 'CompanyEmail'
+  @UI.identification: [ {
+    position: 70 , 
+    label: 'CompanyEmail'
+  } ]
+  @UI.lineItem: [ {
+    position: 70 , 
+    label: 'CompanyEmail'
+  } ]
+  @UI.selectionField: [ {
+    position: 70 
+  } ]
+  CompanyEmail;
+  
+  @EndUserText.label: 'FormCode'
+  @UI.identification: [ {
+    position: 71 , 
+    label: 'FormCode'
+  } ]
+  @UI.lineItem: [ {
+    position: 71 , 
+    label: 'FormCode'
+  } ]
+  @UI.selectionField: [ {
+    position: 71 
+  } ]
+  FormCode;
+  
+  @EndUserText.label: 'LogoBase64'
+  @UI.identification: [ {
+    position: 80 , 
+    label: 'LogoBase64'
+  } ]
+  @UI.lineItem: [ {
+    position: 80 , 
+    label: 'LogoBase64'
+  } ]
+  @UI.selectionField: [ {
+    position: 80 
+  } ]
+  LogoBase64;
+  
+  @UI.identification: [ {
+    position: 90 
+  } ]
+  @UI.lineItem: [ {
+    position: 90 
+  } ]
+  @UI.selectionField: [ {
+    position: 90 
+  } ]
+  Createdat;
+  
+  @UI.identification: [ {
+    position: 100 
+  } ]
+  @UI.lineItem: [ {
+    position: 100 
+  } ]
+  @UI.selectionField: [ {
+    position: 100 
+  } ]
+  Createdby;
+  
+  @UI.identification: [ {
+    position: 110 
+  } ]
+  @UI.lineItem: [ {
+    position: 110 
+  } ]
+  @UI.selectionField: [ {
+    position: 110 
+  } ]
+  Lastchangedby;
+  
+  @UI.identification: [ {
+    position: 120 
+  } ]
+  @UI.lineItem: [ {
+    position: 120 
+  } ]
+  @UI.selectionField: [ {
+    position: 120 
+  } ]
+  Lastchangedat;
+  
+  @UI.identification: [ {
+    position: 130 
+  } ]
+  @UI.lineItem: [ {
+    position: 130 
+  } ]
+  @UI.selectionField: [ {
+    position: 130 
+  } ]
+  Locallastchangedat;
+  
+  @EndUserText.label: '_BaseEntity'
+  @UI.identification: [ {
+    position: 140 , 
+    label: '_BaseEntity'
+  } ]
+  @UI.lineItem: [ {
+    position: 140 , 
+    label: '_BaseEntity'
+  } ]
+  @UI.selectionField: [ {
+    position: 140 
+  } ]
+  _BaseEntity;
+}

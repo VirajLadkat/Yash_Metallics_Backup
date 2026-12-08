@@ -1,0 +1,47 @@
+managed implementation in class ZBP_R_LOSSES unique;
+strict ( 2 );
+with draft;
+extensible;
+define behavior for ZR_LOSSES alias ZrLosses
+persistent table ZDT_LOSSES
+extensible
+draft table ZDTLOSSES_D
+etag master Locallastchangedat
+lock master total etag Locallastchangedat
+authorization master( global )
+{
+  field ( mandatory : create )
+   Loss;
+
+  field ( readonly )
+   Createdat,
+   Createdby,
+   Lastchangedby,
+   Lastchangedat,
+   Locallastchangedat;
+
+  field ( readonly : update )
+   Loss;
+
+
+  create;
+  update;
+  delete;
+
+  draft action Activate optimized;
+  draft action Discard;
+  draft action Edit;
+  draft action Resume;
+  draft determine action Prepare;
+
+  mapping for ZDT_LOSSES corresponding extensible
+  {
+    Loss = LOSS;
+    Createdat = CREATEDAT;
+    Createdby = CREATEDBY;
+    Lastchangedby = LASTCHANGEDBY;
+    Lastchangedat = LASTCHANGEDAT;
+    Locallastchangedat = LOCALLASTCHANGEDAT;
+  }
+
+}

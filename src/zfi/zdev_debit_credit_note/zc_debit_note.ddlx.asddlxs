@@ -1,0 +1,701 @@
+@Metadata.layer: #CORE
+@UI.headerInfo.title.type: #STANDARD
+@UI.headerInfo.title.value: 'CompanyCode'
+@UI.headerInfo.description.type: #STANDARD
+@UI.headerInfo.description.value: 'CompanyCode'
+annotate view ZC_DEBIT_NOTE with
+{
+  @UI.facet: [ {
+    label: 'General Information',
+    id: 'GeneralInfo',
+    purpose: #STANDARD,
+    position: 10 ,
+    type: #IDENTIFICATION_REFERENCE
+  } ]
+  @UI.identification: [ {
+    position: 10
+  } ]
+  @UI.lineItem: [ {
+    position: 10
+  } ]
+  @UI.selectionField: [ {
+    position: 10
+  } ]
+  CompanyCode;
+
+  @UI.identification: [ {
+    position: 20
+  } ]
+  @UI.lineItem: [ {
+    position: 20
+  } ]
+  @UI.selectionField: [ {
+    position: 20
+  } ]
+  AccountingDocument;
+
+  @UI.identification: [ {
+    position: 30
+  } ]
+  @UI.lineItem: [ {
+    position: 30
+  } ]
+  @UI.selectionField: [ {
+    position: 30
+  } ]
+  FiscalYear;
+
+  @UI.identification: [ {
+    position: 40
+  } ]
+  @UI.lineItem: [ {
+    position: 40
+  } ]
+  @UI.selectionField: [ {
+    position: 40
+  } ]
+  AccountingDocumentItem;
+
+  @UI.identification: [ {
+    position: 41
+  } ]
+  @UI.lineItem: [ {
+    position: 41
+  } ]
+  @UI.selectionField: [ {
+    position: 41
+  } ]
+  Plant;
+
+  @UI.identification: [ {
+    position: 50
+  } ]
+  @UI.lineItem: [ {
+    position: 50
+  } ]
+  @UI.selectionField: [ {
+    position: 50
+  } ]
+  TaxCode;
+
+  @UI.identification: [ {
+    position: 51
+  } ]
+  @UI.lineItem: [ {
+    position: 51
+  } ]
+  @UI.selectionField: [ {
+    position: 51
+  } ]
+  CGST;
+
+  @UI.identification: [ {
+    position: 52
+  } ]
+  @UI.lineItem: [ {
+    position: 52
+  } ]
+  @UI.selectionField: [ {
+    position: 52
+  } ]
+  SGST;
+
+  @UI.identification: [ {
+    position: 53
+  } ]
+  @UI.lineItem: [ {
+    position: 53
+  } ]
+  @UI.selectionField: [ {
+    position: 53
+  } ]
+  IGST;
+
+  @UI.identification: [ {
+   position: 54
+  } ]
+  @UI.lineItem: [ {
+    position: 54
+  } ]
+  @UI.selectionField: [ {
+    position: 54
+  } ]
+  cgstrate;
+
+  @UI.identification: [ {
+   position: 55
+  } ]
+  @UI.lineItem: [ {
+    position: 55
+  } ]
+  @UI.selectionField: [ {
+    position: 55
+  } ]
+  sgstrate;
+
+  @UI.identification: [ {
+   position: 56
+  } ]
+  @UI.lineItem: [ {
+    position: 56
+  } ]
+  @UI.selectionField: [ {
+    position: 56
+  } ]
+  Igstrate;
+
+  @UI.identification: [ {
+  position: 57
+  } ]
+  @UI.lineItem: [ {
+    position: 57
+  } ]
+  @UI.selectionField: [ {
+    position: 57
+  } ]
+  Invoice_Amount;
+
+    @UI.identification: [ {
+  position: 58
+  } ]
+  @UI.lineItem: [ {
+    position: 58
+  } ]
+  @UI.selectionField: [ {
+    position: 58
+  } ]
+  Taxable_Value;
+  
+  @UI.identification: [ {
+    position: 60
+  } ]
+  @UI.lineItem: [ {
+    position: 60
+  } ]
+  @UI.selectionField: [ {
+    position: 60
+  } ]
+  DocumentItemText;
+
+  @UI.identification: [ {
+    position: 70
+  } ]
+  @UI.lineItem: [ {
+    position: 70
+  } ]
+  @UI.selectionField: [ {
+    position: 70
+  } ]
+  GLAccount;
+
+  @UI.identification: [ {
+    position: 80
+  } ]
+  @UI.lineItem: [ {
+    position: 80
+  } ]
+  @UI.selectionField: [ {
+    position: 80
+  } ]
+  Supplier;
+
+  @UI.identification: [ {
+    position: 90
+  } ]
+  @UI.lineItem: [ {
+    position: 90
+  } ]
+  @UI.selectionField: [ {
+    position: 90
+  } ]
+  InvoiceReference;
+
+  @UI.identification: [ {
+    position: 100
+  } ]
+  @UI.lineItem: [ {
+    position: 100
+  } ]
+  @UI.selectionField: [ {
+    position: 100
+  } ]
+  Product;
+
+  @UI.identification: [ {
+    position: 110
+  } ]
+  @UI.lineItem: [ {
+    position: 110
+  } ]
+  @UI.selectionField: [ {
+    position: 110
+  } ]
+  PurchasingDocument;
+
+  @UI.identification: [ {
+    position: 120
+  } ]
+  @UI.lineItem: [ {
+    position: 120
+  } ]
+  @UI.selectionField: [ {
+    position: 120
+  } ]
+  BusinessPlace;
+
+  @UI.identification: [ {
+    position: 130
+  } ]
+  @UI.lineItem: [ {
+    position: 130
+  } ]
+  @UI.selectionField: [ {
+    position: 130
+  } ]
+  OriginalReferenceDocument;
+
+  @UI.identification: [ {
+    position: 140
+  } ]
+  @UI.lineItem: [ {
+    position: 140
+  } ]
+  @UI.selectionField: [ {
+    position: 140
+  } ]
+  PostingDate;
+
+  @UI.identification: [ {
+    position: 150
+  } ]
+  @UI.lineItem: [ {
+    position: 150
+  } ]
+  @UI.selectionField: [ {
+    position: 150
+  } ]
+  DocumentDate;
+
+  @UI.identification: [ {
+    position: 160
+  } ]
+  @UI.lineItem: [ {
+    position: 160
+  } ]
+  @UI.selectionField: [ {
+    position: 160
+  } ]
+  AccountingDocumentType;
+
+  @UI.identification: [ {
+    position: 170
+  } ]
+  @UI.lineItem: [ {
+    position: 170
+  } ]
+  @UI.selectionField: [ {
+    position: 170
+  } ]
+  AmountInCompanyCodeCurrency;
+
+  @UI.identification: [ {
+    position: 180
+  } ]
+  @UI.lineItem: [ {
+    position: 180
+  } ]
+  @UI.selectionField: [ {
+    position: 180
+  } ]
+  QuantityInEntryUnit;
+
+  @UI.identification: [ {
+    position: 190
+  } ]
+  @UI.lineItem: [ {
+    position: 190
+  } ]
+  @UI.selectionField: [ {
+    position: 190
+  } ]
+  BaseUnit;
+
+  @UI.identification: [ {
+    position: 200
+  } ]
+  @UI.lineItem: [ {
+    position: 200
+  } ]
+  @UI.selectionField: [ {
+    position: 200
+  } ]
+  IN_HSNOrSACCode;
+
+  @UI.identification: [ {
+    position: 210
+  } ]
+  @UI.lineItem: [ {
+    position: 210
+  } ]
+  @UI.selectionField: [ {
+    position: 210
+  } ]
+  ChartOfAccounts;
+
+  @UI.identification: [ {
+    position: 220
+  } ]
+  @UI.lineItem: [ {
+    position: 220
+  } ]
+  @UI.selectionField: [ {
+    position: 220
+  } ]
+  PurchasingDocumentPriceUnit;
+
+  @UI.identification: [ {
+    position: 230
+  } ]
+  @UI.lineItem: [ {
+    position: 230
+  } ]
+  @UI.selectionField: [ {
+    position: 230
+  } ]
+  TransactionTypeDetermination;
+
+  @UI.identification: [ {
+    position: 240
+  } ]
+  @UI.lineItem: [ {
+    position: 240
+  } ]
+  @UI.selectionField: [ {
+    position: 240
+  } ]
+  SupplierName;
+
+  @UI.identification: [ {
+    position: 250
+  } ]
+  @UI.lineItem: [ {
+    position: 250
+  } ]
+  @UI.selectionField: [ {
+    position: 250
+  } ]
+  SupplierFullName;
+
+  @UI.identification: [ {
+    position: 260
+  } ]
+  @UI.lineItem: [ {
+    position: 260
+  } ]
+  @UI.selectionField: [ {
+    position: 260
+  } ]
+  TaxNumber3;
+
+  @UI.identification: [ {
+    position: 270
+  } ]
+  @UI.lineItem: [ {
+    position: 270
+  } ]
+  @UI.selectionField: [ {
+    position: 270
+  } ]
+  Region;
+
+  @UI.identification: [ {
+    position: 280
+  } ]
+  @UI.lineItem: [ {
+    position: 280
+  } ]
+  @UI.selectionField: [ {
+    position: 280
+  } ]
+  CityName;
+
+  @UI.identification: [ {
+    position: 290
+  } ]
+  @UI.lineItem: [ {
+    position: 290
+  } ]
+  @UI.selectionField: [ {
+    position: 290
+  } ]
+  PostalCode;
+
+  @UI.identification: [ {
+    position: 300
+  } ]
+  @UI.lineItem: [ {
+    position: 300
+  } ]
+  @UI.selectionField: [ {
+    position: 300
+  } ]
+  StreetName;
+
+  @UI.identification: [ {
+    position: 310
+  } ]
+  @UI.lineItem: [ {
+    position: 310
+  } ]
+  @UI.selectionField: [ {
+    position: 310
+  } ]
+  PhoneNumber1;
+
+  @UI.identification: [ {
+    position: 320
+  } ]
+  @UI.lineItem: [ {
+    position: 320
+  } ]
+  @UI.selectionField: [ {
+    position: 320
+  } ]
+  BusinessPartnerPanNumber;
+
+  @UI.identification: [ {
+    position: 330
+  } ]
+  @UI.lineItem: [ {
+    position: 330
+  } ]
+  @UI.selectionField: [ {
+    position: 330
+  } ]
+  EmailAddress;
+
+  @UI.identification: [ {
+    position: 340
+  } ]
+  @UI.lineItem: [ {
+    position: 340
+  } ]
+  @UI.selectionField: [ {
+    position: 340
+  } ]
+  AddressID;
+
+  @UI.identification: [ {
+    position: 350
+  } ]
+  @UI.lineItem: [ {
+    position: 350
+  } ]
+  @UI.selectionField: [ {
+    position: 350
+  } ]
+  StreetPrefixName1;
+
+  @UI.identification: [ {
+    position: 360
+  } ]
+  @UI.lineItem: [ {
+    position: 360
+  } ]
+  @UI.selectionField: [ {
+    position: 360
+  } ]
+  StreetPrefixName2;
+
+  @UI.identification: [ {
+    position: 370
+  } ]
+  @UI.lineItem: [ {
+    position: 370
+  } ]
+  @UI.selectionField: [ {
+    position: 370
+  } ]
+  StreetSuffixName1;
+
+  @UI.identification: [ {
+    position: 380
+  } ]
+  @UI.lineItem: [ {
+    position: 380
+  } ]
+  @UI.selectionField: [ {
+    position: 380
+  } ]
+  StreetSuffixName2;
+
+  @UI.identification: [ {
+    position: 390
+  } ]
+  @UI.lineItem: [ {
+    position: 390
+  } ]
+  @UI.selectionField: [ {
+    position: 390
+  } ]
+  DistrictName;
+
+  @UI.identification: [ {
+    position: 400
+  } ]
+  @UI.lineItem: [ {
+    position: 400
+  } ]
+  @UI.selectionField: [ {
+    position: 400
+  } ]
+  HouseNumber;
+
+  @UI.identification: [ {
+    position: 410
+  } ]
+  @UI.lineItem: [ {
+    position: 410
+  } ]
+  @UI.selectionField: [ {
+    position: 410
+  } ]
+  Building;
+
+  @UI.identification: [ {
+    position: 420
+  } ]
+  @UI.lineItem: [ {
+    position: 420
+  } ]
+  @UI.selectionField: [ {
+    position: 420
+  } ]
+  NetAmount;
+
+  @UI.identification: [ {
+    position: 430
+  } ]
+  @UI.lineItem: [ {
+    position: 430
+  } ]
+  @UI.selectionField: [ {
+    position: 430
+  } ]
+  NetPriceAmount;
+
+  @UI.identification: [ {
+    position: 440
+  } ]
+  @UI.lineItem: [ {
+    position: 440
+  } ]
+  @UI.selectionField: [ {
+    position: 440
+  } ]
+  ConsumptionTaxCtrlCode;
+
+  @UI.identification: [ {
+    position: 450
+  } ]
+  @UI.lineItem: [ {
+    position: 450
+  } ]
+  @UI.selectionField: [ {
+    position: 450
+  } ]
+  ProductDescription;
+
+  @UI.identification: [ {
+    position: 460
+  } ]
+  @UI.lineItem: [ {
+    position: 460
+  } ]
+  @UI.selectionField: [ {
+    position: 460
+  } ]
+  DocumentReferenceID;
+
+  @UI.identification: [ {
+    position: 470
+  } ]
+  @UI.lineItem: [ {
+    position: 470
+  } ]
+  @UI.selectionField: [ {
+    position: 470
+  } ]
+  GLAccountName;
+
+  @UI.identification: [ {
+    position: 480
+  } ]
+  @UI.lineItem: [ {
+    position: 480
+  } ]
+  @UI.selectionField: [ {
+    position: 480
+  } ]
+  CompnayName;
+
+  @UI.identification: [ {
+    position: 490
+  } ]
+  @UI.lineItem: [ {
+    position: 490
+  } ]
+  @UI.selectionField: [ {
+    position: 490
+  } ]
+  CompnayAddress;
+
+  @UI.identification: [ {
+    position: 500
+  } ]
+  @UI.lineItem: [ {
+    position: 500
+  } ]
+  @UI.selectionField: [ {
+    position: 500
+  } ]
+  GSTINNo;
+
+  @UI.identification: [ {
+    position: 510
+  } ]
+  @UI.lineItem: [ {
+    position: 510
+  } ]
+  @UI.selectionField: [ {
+    position: 510
+  } ]
+  CompanyEmail;
+
+
+  @UI.identification: [ {
+   position: 510
+  } ]
+  @UI.lineItem: [ {
+    position: 510
+  } ]
+  @UI.selectionField: [ {
+    position: 510
+  } ]
+  CompnayLogo;
+
+
+  @EndUserText.label: '_BaseEntity'
+  @UI.identification: [ {
+    position: 480 ,
+    label: '_BaseEntity'
+  } ]
+  @UI.lineItem: [ {
+    position: 480 ,
+    label: '_BaseEntity'
+  } ]
+  @UI.selectionField: [ {
+    position: 480
+  } ]
+  _BaseEntity;
+}

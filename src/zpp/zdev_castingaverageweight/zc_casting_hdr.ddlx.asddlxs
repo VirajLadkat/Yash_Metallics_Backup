@@ -1,0 +1,181 @@
+@Metadata.layer: #CORE
+@UI.headerInfo.title.type: #STANDARD
+@UI.headerInfo.title.value: 'Castweightdate'
+@UI.headerInfo.description.type: #STANDARD
+@UI.headerInfo.description.value: 'Castweightdate'
+
+annotate view ZC_CASTING_HDR with
+{
+  @EndUserText.label: 'UUID'
+  @UI.identification: [ {
+    position: 10,
+    label: 'UUID'
+  } ]
+  @UI.lineItem: [ {
+    position: 10,
+    label: 'UUID'
+  } ]
+  @UI.selectionField: [ {
+    position: 10
+  } ]
+  UUID;
+
+  @UI.facet: [ {
+    label: 'General Information',
+    id: 'GeneralInfo',
+    purpose: #STANDARD,
+    position: 20,
+    type: #IDENTIFICATION_REFERENCE
+  },
+  {
+    id            : '_Weights',
+    type          : #LINEITEM_REFERENCE,
+    label         : 'Weights',
+    position      : 11,
+    targetElement : '_Weights'
+  } ]
+
+  @EndUserText.label: 'Casting Weight Date'
+  @UI.identification: [ {
+    position: 20,
+    label: 'Casting Weight Date'
+  } ]
+  @UI.lineItem: [ {
+    position: 20,
+    label: 'Casting Weight Date'
+  } ]
+  @UI.selectionField: [ {
+    position: 20
+  } ]
+  Castweightdate;
+
+  @EndUserText.label: 'Plant'
+  @UI.identification: [ {
+    position: 30,
+    label: 'Plant'
+  } ]
+  @UI.lineItem: [ {
+    position: 30,
+    label: 'Plant'
+  } ]
+  @UI.selectionField: [ {
+    position: 30
+  } ]
+  Plant;
+
+  @EndUserText.label: 'Material'
+  @UI.identification: [ {
+    position: 40,
+    label: 'Material'
+  } ]
+  @UI.lineItem: [ {
+    position: 40,
+    label: 'Material'
+  } ]
+  @UI.selectionField: [ {
+    position: 40
+  } ]
+  Material;
+
+  @EndUserText.label: 'Material Description'
+  @UI.identification: [ {
+    position: 50,
+    label: 'Material Description'
+  } ]
+  @UI.lineItem: [ {
+    position: 50,
+    label: 'Material Description'
+  } ]
+  @UI.selectionField: [ {
+    position: 50
+  } ]
+  Materialdescription;
+
+  @EndUserText.label: 'Employee Name'
+  @UI.identification: [ {
+    position: 60,
+    label: 'Employee Name'
+  } ]
+  @UI.lineItem: [ {
+    position: 60,
+    label: 'Employee Name'
+  } ]
+  @UI.selectionField: [ {
+    position: 60
+  } ]
+  Employeename;
+  
+  @EndUserText.label: 'Remark'
+  @UI.identification: [ {
+    position: 61,
+    label: 'Remark'
+  } ]
+  @UI.lineItem: [ {
+    position: 61,
+    label: 'Remark'
+  } ]
+  @UI.selectionField: [ {
+    position: 61
+  } ]
+  Remark;
+
+  @EndUserText.label: 'Created At'
+  @UI.identification: [ {
+    position: 70
+  } ]
+  @UI.lineItem: [ {
+    position: 70
+  } ]
+  @UI.selectionField: [ {
+    position: 70
+  } ]
+  Createdat;
+
+  @EndUserText.label: 'Created By'
+  @UI.identification: [ {
+    position: 80
+  } ]
+  @UI.lineItem: [ {
+    position: 80
+  } ]
+  @UI.selectionField: [ {
+    position: 80
+  } ]
+  Createdby;
+
+  @EndUserText.label: 'Last Changed By'
+  @UI.identification: [ {
+    position: 90
+  } ]
+  @UI.lineItem: [ {
+    position: 90
+  } ]
+  @UI.selectionField: [ {
+    position: 90
+  } ]
+  Lastchangedby;
+
+  @EndUserText.label: 'Last Changed At'
+  @UI.identification: [ {
+    position: 100
+  } ]
+  @UI.lineItem: [ {
+    position: 100
+  } ]
+  @UI.selectionField: [ {
+    position: 100
+  } ]
+  Lastchangedat;
+
+  @EndUserText.label: 'Local Last Changed At'
+  @UI.identification: [ {
+    position: 110
+  } ]
+  @UI.lineItem: [ {
+    position: 110
+  } ]
+  @UI.selectionField: [ {
+    position: 110
+  } ]
+  Locallastchangedat;
+}

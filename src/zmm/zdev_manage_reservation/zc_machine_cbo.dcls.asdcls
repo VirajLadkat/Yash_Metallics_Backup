@@ -1,0 +1,6 @@
+@EndUserText.label: 'ZC_MACHINE_CBO'
+@MappingRole: true
+define role ZC_MACHINE_CBO {
+  grant select on ZC_MACHINE_CBO
+  where INHERITING CONDITIONS FROM ENTITY ZR_MACHINE_CBO REPLACING { ROOT WITH _BaseEntity };
+}

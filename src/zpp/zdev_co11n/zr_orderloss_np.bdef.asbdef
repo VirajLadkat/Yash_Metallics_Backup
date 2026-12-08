@@ -1,0 +1,103 @@
+managed implementation in class ZBP_R_ORDERLOSS_NP unique;
+strict ( 2 );
+with draft;
+extensible;
+define behavior for ZR_ORDERLOSS_NP alias ZrOrderlossNp
+persistent table ZDT_ORDERLOSS_NP
+extensible
+draft table ZRDERLOSS_NP_D
+etag master Locallastchangedat
+lock master total etag Locallastchangedat
+authorization master( global )
+{
+  field ( mandatory : create )
+   Productionorderno1,
+   Operationno,
+   Workcenter;
+
+  field ( readonly )
+   UUID,
+   Createdat,
+   Createdby,
+   Lastchangedby,
+   Lastchangedat,
+   Locallastchangedat;
+
+  field ( numbering : managed )
+   UUID;
+
+  field ( readonly : update )
+   Productionorderno1,
+   Operationno,
+   Workcenter;
+
+
+  create;
+  update;
+  delete;
+
+  association _OrderLoss { create; with draft;}
+
+  draft action Activate optimized;
+  draft action Discard;
+  draft action Edit;
+  draft action Resume;
+  draft determine action Prepare;
+
+
+  mapping for ZDT_ORDERLOSS_NP corresponding extensible
+  {
+    UUID = UUID;
+    Productionorderno1 = PRODUCTIONORDERNO1;
+    Operationno = OPERATIONNO;
+    Workcenter = WORKCENTER;
+    Confirmationno = CONFIRMATIONNO;
+    Confirmationgroup = CONFIRMATIONGROUP;
+    Createdat = CREATEDAT;
+    Createdby = CREATEDBY;
+    Lastchangedby = LASTCHANGEDBY;
+    Lastchangedat = LASTCHANGEDAT;
+    Locallastchangedat = LOCALLASTCHANGEDAT;
+  }
+
+}
+define behavior for ZR_ORDERLOSS_NC alias ZrOrderlossNc
+persistent table ZDT_ORDERLOSS_NC
+draft table ZRDERLOSS_NC_D
+lock dependent by _Head
+authorization dependent by _Head
+{
+  field ( readonly, numbering : managed )
+    Cuuid;
+
+  field ( readonly )
+    UUID,
+    Productionorderno1,
+    Operationno,
+    Workcenter,
+    CreatedBy,
+    CreatedAt,
+    LastChangedBy,
+    LastChangedAt;
+
+  update;
+  delete;
+
+  association _Head { with draft; }
+
+  mapping for ZDT_ORDERLOSS_NC corresponding
+  {
+    UUID               = UUID;
+    Productionorderno1 = PRODUCTIONORDERNO1;
+    Operationno        = OPERATIONNO;
+    Workcenter         = WORKCENTER;
+    Cuuid              = CUUID;
+    Lossname           = LOSSNAME;
+    Losstime           = LOSSTIME;
+    Remark             = REMARK;
+    CreatedBy          = CREATED_BY;
+    CreatedAt          = CREATED_AT;
+    LastChangedBy      = LAST_CHANGED_BY;
+    LastChangedAt      = LAST_CHANGED_AT;
+  }
+}

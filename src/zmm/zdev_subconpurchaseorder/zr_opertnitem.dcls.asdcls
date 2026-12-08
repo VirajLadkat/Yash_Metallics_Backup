@@ -1,0 +1,6 @@
+@EndUserText.label: 'ZR_OPERTNITEM'
+@MappingRole: true
+define role ZR_OPERTNITEM {
+  grant select on ZR_OPERTNITEM
+  where TRUE;
+}

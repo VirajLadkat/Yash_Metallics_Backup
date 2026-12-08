@@ -1,0 +1,27 @@
+@Metadata.layer: #CORE
+
+annotate entity ZI_SupplierAgingSummary with
+{
+  @UI.facet: [
+    {
+      id: 'SupplierAgingReport',
+      purpose: #STANDARD,
+      type: #LINEITEM_REFERENCE,
+      label: 'Supplier Documents',
+      position: 10,
+      targetElement: '_Details'
+    }
+  ]
+
+  @UI.selectionField: [{ position: 10 }]
+  Supplier;
+
+  @UI.selectionField: [{ position: 20 }]
+  SupplierName;
+
+  @UI.selectionField: [{ position: 30 }]
+  CompanyCode;
+
+  @UI.selectionField: [{ position: 40 }]
+  Plant;
+}

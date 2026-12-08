@@ -1,0 +1,36 @@
+{
+  "formatVersion": "2",
+  "header": {
+    "description": "An SAP Fiori application.",
+    "originalLanguage": "en",
+    "abapLanguageVersion": "cloudDevelopment"
+  },
+  "generalInformation": {
+    "appType": "ui5",
+    "catalogId": "SAP_TC_UI5_REPO_UIAD",
+    "targetMappingTitle": "GST Tax Rate"
+  },
+  "ui5AppDetails": {
+    "appId": "gsttaxrate"
+  },
+  "navigation": {
+    "targetMappingId": "UI5R_6EB286B86B8AC419431ADB30903F321351B48B6B_TM",
+    "semanticObject": "gst_taxrate",
+    "action": "Display",
+    "desktop": true,
+    "tablet": true,
+    "phone": true
+  },
+  "tiles": [
+    {
+      "id": "UI5R_6EB286B86B8AC419431ADB30903F321351B48B6B_AL",
+      "tileType": "static",
+      "isDefault": true,
+      "standard": {
+        "title": "GST Tax Rate",
+        "subtitle": "CBO",
+        "icon": "sap-icon://simple-payment"
+      }
+    }
+  ]
+}

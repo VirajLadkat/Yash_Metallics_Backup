@@ -1,0 +1,6 @@
+@EndUserText.label: 'ZR_VEHICLENOCBO'
+@MappingRole: true
+define role ZR_VEHICLENOCBO {
+  grant select on ZR_VEHICLENOCBO
+  where TRUE;
+}

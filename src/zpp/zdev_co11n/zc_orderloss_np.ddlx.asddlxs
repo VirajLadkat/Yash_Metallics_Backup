@@ -1,0 +1,101 @@
+@Metadata.layer: #CORE
+
+@UI.headerInfo: {
+  typeName: 'Order Loss',
+  typeNamePlural: 'Order Losses',
+  title: {
+    type: #STANDARD,
+    value: 'Productionorderno1'
+  },
+  description: {
+    type: #STANDARD,
+    value: 'Confirmationno'
+  }
+}
+
+annotate view ZC_ORDERLOSS_NP with
+{
+
+  @UI.facet: [
+
+    {
+      id       : 'Root',
+      type     : #COLLECTION,
+      label    : 'Order',
+      position : 10
+    },
+
+    {
+      id       : 'GeneralInfo',
+      parentId : 'Root',
+      type     : #IDENTIFICATION_REFERENCE,
+      label    : 'General Information',
+      position : 10
+    },
+
+    {
+      id            : 'LossData',
+      parentId      : 'Root',
+      type          : #LINEITEM_REFERENCE,
+      targetElement : '_OrderLoss',
+      label         : 'Loss Data',
+      position      : 20
+    }
+
+  ]
+
+  @EndUserText.label: 'UUID'
+  @UI.lineItem: [{ position: 10, label: 'UUID' }]
+  @UI.identification: [{ position: 10, label: 'UUID' }]
+  @UI.selectionField: [{ position: 10 }]
+  UUID;
+
+  @EndUserText.label: 'Production Order'
+  @UI.lineItem: [{ position: 20, label: 'Production Order' }]
+  @UI.identification: [{ position: 20, label: 'Production Order' }]
+  @UI.selectionField: [{ position: 20 }]
+  Productionorderno1;
+
+  @EndUserText.label: 'Operation'
+  @UI.lineItem: [{ position: 30, label: 'Operation' }]
+  @UI.identification: [{ position: 30, label: 'Operation' }]
+  @UI.selectionField: [{ position: 30 }]
+  Operationno;
+
+  @EndUserText.label: 'Work Center'
+  @UI.lineItem: [{ position: 40, label: 'Work Center' }]
+  @UI.identification: [{ position: 40, label: 'Work Center' }]
+  @UI.selectionField: [{ position: 40 }]
+  Workcenter;
+
+  @EndUserText.label: 'Confirmation Number'
+  @UI.lineItem: [{ position: 50, label: 'Confirmation Number' }]
+  @UI.identification: [{ position: 50, label: 'Confirmation Number' }]
+  Confirmationno;
+
+  @EndUserText.label: 'Confirmation Group'
+  @UI.lineItem: [{ position: 60, label: 'Confirmation Group' }]
+  @UI.identification: [{ position: 60, label: 'Confirmation Group' }]
+  Confirmationgroup;
+
+  @EndUserText.label: 'Created At'
+  @UI.identification: [{ position: 70, label: 'Created At' }]
+  Createdat;
+
+  @EndUserText.label: 'Created By'
+  @UI.identification: [{ position: 80, label: 'Created By' }]
+  Createdby;
+
+  @EndUserText.label: 'Last Changed By'
+  @UI.identification: [{ position: 90, label: 'Last Changed By' }]
+  Lastchangedby;
+
+  @EndUserText.label: 'Last Changed At'
+  @UI.identification: [{ position: 100, label: 'Last Changed At' }]
+  Lastchangedat;
+
+  @EndUserText.label: 'Local Last Changed At'
+  @UI.identification: [{ position: 110, label: 'Local Last Changed At' }]
+  Locallastchangedat;
+
+}

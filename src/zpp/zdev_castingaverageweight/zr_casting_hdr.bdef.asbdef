@@ -1,0 +1,124 @@
+managed implementation in class ZBP_R_CASTING_HDR unique;
+strict ( 2 );
+with draft;
+extensible;
+define behavior for ZR_CASTING_HDR alias ZrCastingHdr
+persistent table ZDT_CASTING_HDR
+extensible
+draft table ZCASTING_HDR_D
+etag master Locallastchangedat
+lock master total etag Locallastchangedat
+authorization master( global )
+{
+  field ( mandatory : create )
+   Castweightdate,
+   Plant,
+   Material;
+
+  field ( readonly )
+   UUID,
+   Createdat,
+   Createdby,
+   Lastchangedby,
+   Lastchangedat,
+   Locallastchangedat;
+
+  field ( numbering : managed )
+   UUID;
+
+  field ( readonly : update )
+   Castweightdate,
+   Plant,
+   Material;
+
+
+  create;
+  update;
+  delete;
+
+  draft action Activate optimized;
+  draft action Discard;
+  draft action Edit;
+  draft action Resume;
+  draft determine action Prepare;
+
+  association _Weights { create; with draft; }
+
+  mapping for ZDT_CASTING_HDR corresponding extensible
+  {
+    UUID = UUID;
+    Castweightdate = CASTWEIGHTDATE;
+    Plant = PLANT;
+    Material = MATERIAL;
+    Materialdescription = MATERIALDESCRIPTION;
+    Employeename = EMPLOYEENAME;
+    Remark= REMARK;
+    Createdat = CREATEDAT;
+    Createdby = CREATEDBY;
+    Lastchangedby = LASTCHANGEDBY;
+    Lastchangedat = LASTCHANGEDAT;
+    Locallastchangedat = LOCALLASTCHANGEDAT;
+  }
+
+}
+
+define behavior for ZR_CASTING_ITM alias ZrCastingItm
+persistent table ZDT_CASTING_ITM
+extensible
+draft table ZCASTING_ITM_D
+lock dependent by _Head
+authorization dependent by _Head
+{
+  field ( mandatory : create )
+   Castweightdate,
+   Plant,
+   Material,
+   Srno;
+
+  field ( readonly )
+   UUID,
+   Createdat,
+   Createdby,
+   Lastchangedby,
+   Lastchangedat,
+   Locallastchangedat;
+
+//  field ( numbering : managed )
+//   UUID;
+
+  field ( readonly : update )
+   Castweightdate,
+   Plant,
+   Material,
+   Srno;
+
+
+//  create;
+  update;
+  delete;
+
+//  draft action Activate optimized;
+//  draft action Discard;
+//  draft action Edit;
+//  draft action Resume;
+//  draft determine action Prepare;
+
+  association _Head { with draft; }
+
+  mapping for ZDT_CASTING_ITM corresponding extensible
+  {
+    UUID = UUID;
+    Castweightdate = CASTWEIGHTDATE;
+    Plant = PLANT;
+    Material = MATERIAL;
+    Srno = SRNO;
+    Weight = WEIGHT;
+    Weightunit = WEIGHTUNIT;
+    Createdat = CREATEDAT;
+    Createdby = CREATEDBY;
+    Lastchangedby = LASTCHANGEDBY;
+    Lastchangedat = LASTCHANGEDAT;
+    Locallastchangedat = LOCALLASTCHANGEDAT;
+  }
+
+}

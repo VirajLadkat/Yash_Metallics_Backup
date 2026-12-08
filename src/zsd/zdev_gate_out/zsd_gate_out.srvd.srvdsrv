@@ -1,0 +1,11 @@
+@EndUserText.label: 'Gate Out Service Definition'
+define service ZSD_GATE_OUT {
+  expose ZI_INVOICE_DETAILS;
+  expose ZI_PLANTVH_WITH_LOGO;
+  expose I_CompanyCodeStdVH;
+  expose ZI_GATE_OUT;
+  expose ZR_GATEPRSN_TMG;
+  expose ZI_MATDOCFORGATEOUT;
+  expose ZI_DISPLAY_GATEOUT;
+  expose ZI_OBD_DATA;
+}

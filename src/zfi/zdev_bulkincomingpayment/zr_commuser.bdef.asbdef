@@ -1,0 +1,49 @@
+managed implementation in class ZBP_R_COMMUSER unique;
+strict ( 2 );
+with draft;
+extensible;
+define behavior for ZR_COMMUSER alias ZrCommuser
+persistent table ZDT_COMMUSER
+extensible
+draft table ZCOMMUSER_D
+etag master Lastchangedat
+lock master total etag Lastchangedat
+authorization master( global )
+{
+  field ( mandatory : create )
+   Tenanturl,
+   Commuser;
+
+  field ( readonly )
+   Createdat,
+   Createdby,
+   Lastchangedby,
+   Lastchangedat;
+
+  field ( readonly : update )
+   Tenanturl,
+   Commuser;
+
+
+  create;
+  update;
+  delete;
+
+  draft action Activate optimized;
+  draft action Discard;
+  draft action Edit;
+  draft action Resume;
+  draft determine action Prepare;
+
+  mapping for ZDT_COMMUSER corresponding extensible
+  {
+    Tenanturl = TENANTURL;
+    Commuser = COMMUSER;
+    Password = PASSWORD;
+    Createdat = CREATEDAT;
+    Createdby = CREATEDBY;
+    Lastchangedby = LASTCHANGEDBY;
+    Lastchangedat = LASTCHANGEDAT;
+  }
+
+}

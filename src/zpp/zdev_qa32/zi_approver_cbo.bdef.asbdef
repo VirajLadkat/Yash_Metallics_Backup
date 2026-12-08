@@ -1,0 +1,53 @@
+managed implementation in class zbp_i_approver_cbo unique;
+strict ( 2 );
+with draft;
+extensible;
+define behavior for zi_approver_cbo alias ZiApproverCbo
+persistent table zdt_approver
+extensible
+draft table zdt_approver_d
+etag master Locallastchangedat
+lock master total etag Locallastchangedat
+authorization master( global )
+{
+  field ( mandatory : create )
+   Plant,
+   Approvermailid;
+
+  field ( readonly )
+   Createdat,
+   Createdby,
+   Lastchangedby,
+   Lastchangedat,
+   Locallastchangedat;
+
+  field ( readonly : update )
+   Plant,
+   Approvermailid;
+
+
+  create;
+  update;
+  delete;
+
+  draft action Activate optimized;
+  draft action Discard;
+  draft action Edit;
+  draft action Resume;
+  draft determine action Prepare;
+
+  mapping for zdt_approver corresponding extensible
+  {
+    Plant = PLANT;
+    Approvermailid = APPROVERMAILID;
+    Approvername = APPROVERNAME;
+    Approverlevel = APPROVERLEVEL;
+    Approverleveldescription = APPROVERLEVELDESCRIPTION;
+    Createdat = CREATEDAT;
+    Createdby = CREATEDBY;
+    Lastchangedby = LASTCHANGEDBY;
+    Lastchangedat = LASTCHANGEDAT;
+    Locallastchangedat = LOCALLASTCHANGEDAT;
+  }
+
+}

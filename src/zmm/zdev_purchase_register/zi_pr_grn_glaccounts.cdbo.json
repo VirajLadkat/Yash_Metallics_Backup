@@ -1,0 +1,50 @@
+{
+  "formatVersion": "1",
+  "header": {
+    "description": "ZI_PR_GRN_GLACCOUNTS for purchase register",
+    "originalLanguage": "en",
+    "abapLanguageVersion": "cloudDevelopment"
+  },
+  "generalInformation": {
+    "objectType": "DDLS",
+    "objectName": "ZI_PR_GRN_GLACCOUNTS"
+  },
+  "fields": [
+    {
+      "name": "COMPANYCODE",
+      "nature": "general"
+    },
+    {
+      "name": "ACCOUNTINGDOCUMENT",
+      "nature": "general"
+    },
+    {
+      "name": "FISCALYEAR",
+      "nature": "general"
+    },
+    {
+      "name": "ACCOUNTINGDOCUMENTITEM",
+      "nature": "general"
+    },
+    {
+      "name": "GLACCOUNT",
+      "nature": "general"
+    },
+    {
+      "name": "GLACCOUNTNAME",
+      "nature": "general"
+    },
+    {
+      "name": "GLACCOUNTLONGNAME",
+      "nature": "general"
+    },
+    {
+      "name": "TRANSACTIONTYPEDETERMINATION",
+      "nature": "general"
+    },
+    {
+      "name": "ACCOUNTINGDOCUMENTITEMTYPE",
+      "nature": "general"
+    }
+  ]
+}

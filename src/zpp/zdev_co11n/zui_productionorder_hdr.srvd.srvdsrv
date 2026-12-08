@@ -1,0 +1,7 @@
+@EndUserText.label: 'Service definition for Production order header'
+define service ZUI_PRODUCTIONORDER_HDR {
+  expose ZI_PRODUCTIONORDER_HDR;
+  expose ZI_EXPLODE_BOM_CDS;
+  expose ZI_BomData;
+  expose ZR_MAT_COMP;
+}

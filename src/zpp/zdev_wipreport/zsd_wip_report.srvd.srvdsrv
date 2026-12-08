@@ -1,0 +1,4 @@
+@EndUserText.label: 'WIP Report Service Definition'
+define service ZSD_WIP_REPORT {
+  expose ZC_WIP_REPORT;
+}

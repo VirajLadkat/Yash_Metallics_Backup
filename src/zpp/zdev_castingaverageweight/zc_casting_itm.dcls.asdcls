@@ -1,0 +1,6 @@
+@EndUserText.label: 'ZC_CASTING_ITM'
+@MappingRole: true
+define role ZC_CASTING_ITM {
+  grant select on ZC_CASTING_ITM
+  where INHERITING CONDITIONS FROM ENTITY ZR_CASTING_ITM REPLACING { ROOT WITH _BaseEntity };
+}

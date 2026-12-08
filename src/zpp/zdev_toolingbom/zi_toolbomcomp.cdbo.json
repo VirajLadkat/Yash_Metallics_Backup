@@ -1,0 +1,78 @@
+{
+  "formatVersion": "1",
+  "header": {
+    "description": "ZI_TOOLBOMCOMP CDBO",
+    "originalLanguage": "en",
+    "abapLanguageVersion": "cloudDevelopment"
+  },
+  "generalInformation": {
+    "objectType": "DDLS",
+    "objectName": "ZI_TOOLBOMCOMP"
+  },
+  "fields": [
+    {
+      "name": "HEADERID",
+      "nature": "general"
+    },
+    {
+      "name": "CHILDID",
+      "nature": "general"
+    },
+    {
+      "name": "BOMNO",
+      "nature": "general"
+    },
+    {
+      "name": "PRODUCT",
+      "nature": "general"
+    },
+    {
+      "name": "PLANT",
+      "nature": "general"
+    },
+    {
+      "name": "BASEQTY",
+      "nature": "general"
+    },
+    {
+      "name": "COMPONENT",
+      "nature": "general"
+    },
+    {
+      "name": "COMPONENTDESC",
+      "nature": "general"
+    },
+    {
+      "name": "UNITS",
+      "nature": "general"
+    },
+    {
+      "name": "NOOFINSERTS",
+      "nature": "general"
+    },
+    {
+      "name": "TOOLLIFECUTTINGEDGE",
+      "nature": "general"
+    },
+    {
+      "name": "NOOFCUTTINGEDGE",
+      "nature": "general"
+    },
+    {
+      "name": "CREATEDBY",
+      "nature": "general"
+    },
+    {
+      "name": "CREATEDAT",
+      "nature": "general"
+    },
+    {
+      "name": "LASTCHANGEDBY",
+      "nature": "general"
+    },
+    {
+      "name": "LASTCHANGEDAT",
+      "nature": "general"
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+@EndUserText.label: 'ZR_DISPATCHBY'
+@MappingRole: true
+define role ZR_DISPATCHBY {
+  grant select on ZR_DISPATCHBY
+  where TRUE;
+}

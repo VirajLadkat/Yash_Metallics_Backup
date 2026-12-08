@@ -1,0 +1,11 @@
+@EndUserText.label: 'Service Definition for Heat no Details'
+@ObjectModel: {
+  leadingEntity: {
+    name: 'ZC_HEAT_NO_DTLP'
+  }
+}
+define service ZSB_NEW_HEATNO_DETAIL
+  provider contracts odata_v4_ui {
+  expose ZC_HEAT_NO_DTLP  as HeatNoDetails;
+  expose ZC_HEAT_NO_CHDP1 as HeatNoComponents;
+}

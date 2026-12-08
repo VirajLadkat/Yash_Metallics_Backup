@@ -1,0 +1,54 @@
+managed implementation in class ZBP_R_DTINCOMINGGLS000 unique;
+strict ( 2 );
+with draft;
+extensible;
+define behavior for ZR_DTINCOMINGGLS000 alias ZrDtincominggls000
+persistent table ZDT_INCOMINGGLS
+extensible
+draft table ZDTNCMNGGLS000_D
+etag master Lastchangedat
+lock master total etag Lastchangedat
+authorization master( global )
+{
+  field ( mandatory : create )
+   Companycode,
+   Incominggl,
+   MainGL;
+
+  field ( readonly )
+   Createdat,
+   Createdby,
+   Lastchangedby,
+   Lastchangedat;
+
+  field ( readonly : update )
+   Companycode,
+   Incominggl;
+
+
+
+
+  create;
+  update;
+  delete;
+
+  draft action Activate optimized;
+  draft action Discard;
+  draft action Edit;
+  draft action Resume;
+  draft determine action Prepare;
+
+  mapping for ZDT_INCOMINGGLS corresponding extensible
+  {
+    Companycode = COMPANYCODE;
+    Incominggl = INCOMINGGL;
+    MainGL = MAINGL;
+    Housebank = HOUSEBANK;
+    Housebankaccount = HOUSEBANKACCOUNT;
+    Createdat = CREATEDAT;
+    Createdby = CREATEDBY;
+    Lastchangedby = LASTCHANGEDBY;
+    Lastchangedat = LASTCHANGEDAT;
+  }
+
+}

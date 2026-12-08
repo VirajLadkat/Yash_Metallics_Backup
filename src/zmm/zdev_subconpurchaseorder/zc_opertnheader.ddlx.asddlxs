@@ -1,0 +1,124 @@
+@Metadata.layer: #CORE
+@UI.headerInfo.title.type: #STANDARD
+@UI.headerInfo.title.value: 'Material'
+@UI.headerInfo.description.type: #STANDARD
+@UI.headerInfo.description.value: 'Material'
+annotate view ZC_OPERTNHEADER with
+{
+  @EndUserText.label: 'UUID'
+  @UI.identification: [ {
+    position: 10 , 
+    label: 'UUID'
+  } ]
+  @UI.lineItem: [ {
+    position: 10 , 
+    label: 'UUID'
+  },{ type: #FOR_ACTION, dataAction: 'UploadExcel',      label: 'Upload File',      invocationGrouping: #ISOLATED } ]
+  @UI.selectionField: [ {
+    position: 10 
+  } ]
+  UUID;
+  
+  @UI.facet: [ {
+    label: 'General Information', 
+    id: 'GeneralInfo', 
+    purpose: #STANDARD, 
+    position: 21 , 
+    type: #IDENTIFICATION_REFERENCE
+  }, 
+   {
+      id            : 'operations',
+      type          : #LINEITEM_REFERENCE,
+      label         : 'Operations',
+      position      : 22,
+      targetElement : '_Operations'
+    }
+  ]
+  
+  @EndUserText.label: 'Material'
+  @UI.identification: [ {
+    position: 20 , 
+    label: 'Material'
+  } ]
+  @UI.lineItem: [ {
+    position: 20 , 
+    label: 'Material'
+  } ]
+  @UI.selectionField: [ {
+    position: 20 
+  } ]
+  Material;
+  
+  @EndUserText.label: 'Supplier'
+  @UI.identification: [ {
+    position: 21 , 
+    label: 'Supplier'
+  } ]
+  @UI.lineItem: [ {
+    position: 21 , 
+    label: 'Supplier'
+  } ]
+  @UI.selectionField: [ {
+    position: 21 
+  } ]
+  Supplier;
+  
+   @EndUserText.label: 'Casting Vendor'
+  @UI.identification: [ {
+    position: 22 , 
+    label: 'Casting Vendor'
+  } ]
+  @UI.lineItem: [ {
+    position: 22 , 
+    label: 'CastingVendor'
+  } ]
+  @UI.selectionField: [ {
+    position: 22 
+  } ]
+  CastingVendor;
+  
+  
+  @UI.identification: [ {
+    position: 30 
+  } ]
+  @UI.lineItem: [ {
+    position: 30 
+  } ]
+  @UI.selectionField: [ {
+    position: 30 
+  } ]
+  Createdby;
+  
+  @UI.identification: [ {
+    position: 40 
+  } ]
+  @UI.lineItem: [ {
+    position: 40 
+  } ]
+  @UI.selectionField: [ {
+    position: 40 
+  } ]
+  Createdat;
+  
+  @UI.identification: [ {
+    position: 50 
+  } ]
+  @UI.lineItem: [ {
+    position: 50 
+  } ]
+  @UI.selectionField: [ {
+    position: 50 
+  } ]
+  Lastchangedby;
+  
+  @UI.identification: [ {
+    position: 60 
+  } ]
+  @UI.lineItem: [ {
+    position: 60 
+  } ]
+  @UI.selectionField: [ {
+    position: 60 
+  } ]
+  Lastchangedat;
+}

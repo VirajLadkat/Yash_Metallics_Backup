@@ -1,0 +1,167 @@
+@Metadata.layer: #CORE
+@UI.headerInfo.title.type: #STANDARD
+@UI.headerInfo.title.value: 'Productionorderno1'
+@UI.headerInfo.description.type: #STANDARD
+@UI.headerInfo.description.value: 'Productionorderno1'
+annotate view ZC_ORDERLOSSP with
+{
+  @EndUserText.label: 'UUID'
+  @UI.identification: [ {
+    position: 10 , 
+    label: 'UUID'
+  } ]
+  @UI.lineItem: [ {
+    position: 10 , 
+    label: 'UUID'
+  } ]
+  @UI.selectionField: [ {
+    position: 10 
+  } ]
+  UUID;
+  
+  @EndUserText.label: 'Productionorderno1'
+  @UI.facet: [ {
+    label: 'General Information', 
+    id: 'GeneralInfo', 
+    purpose: #STANDARD, 
+    position: 20 , 
+    type: #IDENTIFICATION_REFERENCE
+  } ]
+  @UI.identification: [ {
+    position: 20 , 
+    label: 'Productionorderno1'
+  } ]
+  @UI.lineItem: [ {
+    position: 20 , 
+    label: 'Productionorderno1'
+  } ]
+  @UI.selectionField: [ {
+    position: 20 
+  } ]
+  Productionorderno1;
+  
+  @EndUserText.label: 'Operationno'
+  @UI.identification: [ {
+    position: 30 , 
+    label: 'Operationno'
+  } ]
+  @UI.lineItem: [ {
+    position: 30 , 
+    label: 'Operationno'
+  } ]
+  @UI.selectionField: [ {
+    position: 30 
+  } ]
+  Operationno;
+  
+  @EndUserText.label: 'Workcenter'
+  @UI.identification: [ {
+    position: 40 , 
+    label: 'Workcenter'
+  } ]
+  @UI.lineItem: [ {
+    position: 40 , 
+    label: 'Workcenter'
+  } ]
+  @UI.selectionField: [ {
+    position: 40 
+  } ]
+  Workcenter;
+  
+  @EndUserText.label: 'Confirmationno'
+  @UI.identification: [ {
+    position: 50 , 
+    label: 'Confirmationno'
+  } ]
+  @UI.lineItem: [ {
+    position: 50 , 
+    label: 'Confirmationno'
+  } ]
+  @UI.selectionField: [ {
+    position: 50 
+  } ]
+  Confirmationno;
+  
+  @EndUserText.label: 'Confirmationgroup'
+  @UI.identification: [ {
+    position: 60 , 
+    label: 'Confirmationgroup'
+  } ]
+  @UI.lineItem: [ {
+    position: 60 , 
+    label: 'Confirmationgroup'
+  } ]
+  @UI.selectionField: [ {
+    position: 60 
+  } ]
+  Confirmationgroup;
+  
+  @UI.identification: [ {
+    position: 70 
+  } ]
+  @UI.lineItem: [ {
+    position: 70 
+  } ]
+  @UI.selectionField: [ {
+    position: 70 
+  } ]
+  Createdat;
+  
+  @UI.identification: [ {
+    position: 80 
+  } ]
+  @UI.lineItem: [ {
+    position: 80 
+  } ]
+  @UI.selectionField: [ {
+    position: 80 
+  } ]
+  Createdby;
+  
+  @UI.identification: [ {
+    position: 90 
+  } ]
+  @UI.lineItem: [ {
+    position: 90 
+  } ]
+  @UI.selectionField: [ {
+    position: 90 
+  } ]
+  Lastchangedby;
+  
+  @UI.identification: [ {
+    position: 100 
+  } ]
+  @UI.lineItem: [ {
+    position: 100 
+  } ]
+  @UI.selectionField: [ {
+    position: 100 
+  } ]
+  Lastchangedat;
+  
+  @UI.identification: [ {
+    position: 110 
+  } ]
+  @UI.lineItem: [ {
+    position: 110 
+  } ]
+  @UI.selectionField: [ {
+    position: 110 
+  } ]
+  Locallastchangedat;
+  
+  @EndUserText.label: '_BaseEntity'
+  @UI.identification: [ {
+    position: 120 , 
+    label: '_BaseEntity'
+  } ]
+  @UI.lineItem: [ {
+    position: 120 , 
+    label: '_BaseEntity'
+  } ]
+  @UI.selectionField: [ {
+    position: 120 
+  } ]
+  _BaseEntity;
+}

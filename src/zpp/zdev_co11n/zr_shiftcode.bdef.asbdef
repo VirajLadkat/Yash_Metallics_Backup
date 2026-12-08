@@ -1,0 +1,52 @@
+managed implementation in class ZBP_R_SHIFTCODE unique;
+strict ( 2 );
+with draft;
+extensible;
+define behavior for ZR_SHIFTCODE alias ZrShiftcode
+persistent table ZDT_SHIFTCODE
+extensible
+draft table ZDTSHIFTCODE_D
+etag master Locallastchangedat
+lock master total etag Locallastchangedat
+authorization master( global )
+{
+  field ( mandatory : create )
+   PeriodYear,
+   PeriodMonth,
+   ShiftCode;
+
+  field ( readonly )
+   Createdat,
+   Createdby,
+   Lastchangedby,
+   Lastchangedat,
+   Locallastchangedat;
+
+  field ( readonly : update )
+   PeriodYear,
+   PeriodMonth;
+
+
+  create;
+  update;
+  delete;
+
+  draft action Activate optimized;
+  draft action Discard;
+  draft action Edit;
+  draft action Resume;
+  draft determine action Prepare;
+
+  mapping for ZDT_SHIFTCODE corresponding extensible
+  {
+    PeriodYear = PERIOD_YEAR;
+    PeriodMonth = PERIOD_MONTH;
+    Shiftcode = SHIFTCODE;
+    Createdat = CREATEDAT;
+    Createdby = CREATEDBY;
+    Lastchangedby = LASTCHANGEDBY;
+    Lastchangedat = LASTCHANGEDAT;
+    Locallastchangedat = LOCALLASTCHANGEDAT;
+  }
+
+}

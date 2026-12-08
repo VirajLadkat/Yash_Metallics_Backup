@@ -1,0 +1,6 @@
+@EndUserText.label: 'ZC_SAVEBOXINV_C'
+@MappingRole: true
+define role ZC_SAVEBOXINV_C {
+  grant select on ZC_SAVEBOXINV_C
+  where INHERITING CONDITIONS FROM ENTITY ZR_SAVEBOXINV_C REPLACING { ROOT WITH _BaseEntity };
+}

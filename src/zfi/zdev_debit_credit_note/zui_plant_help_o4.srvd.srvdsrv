@@ -1,0 +1,13 @@
+@EndUserText: {
+  label: 'Service Definition for ZC_PLANT_HELP'
+}
+@ObjectModel: {
+  leadingEntity: {
+    name: 'ZC_PLANT_HELP'
+  }
+}
+define service ZUI_PLANT_HELP_O4
+  provider contracts odata_v4_ui {
+  expose ZC_PLANT_HELP;
+  expose ZR_ACCOUNTING_VH as DebitHelp;
+}

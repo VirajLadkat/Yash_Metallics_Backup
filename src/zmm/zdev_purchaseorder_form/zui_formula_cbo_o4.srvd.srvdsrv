@@ -1,0 +1,11 @@
+@EndUserText: {
+  label: 'Service Definition for ZC_FORMULA_CBO'
+}
+@ObjectModel: {
+  leadingEntity: {
+    name: 'ZC_FORMULA_CBO'
+  }
+}
+define service ZUI_FORMULA_CBO_O4 provider contracts odata_v4_ui {
+  expose ZC_FORMULA_CBO;
+}

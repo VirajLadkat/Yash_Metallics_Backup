@@ -1,0 +1,76 @@
+@Metadata.layer: #CUSTOMER
+@UI.headerInfo:
+{
+  typeName       : 'APPROVER',
+  typeNamePlural : 'Approver',
+  title          : { type: #STANDARD, value: 'Approvermailid' },
+  description    : { type: #STANDARD, value: 'Approverlevel' }
+}
+annotate entity zc_approver_cbo with
+{
+ 
+  @UI.facet: [
+        {
+          id            : 'ApproverHeader',
+          type          : #IDENTIFICATION_REFERENCE,       //for header level
+          label         : 'Header Information',
+          position      : 10
+        }
+//        {
+//          id            : 'SalesPlanItem',
+//          type          : #LINEITEM_REFERENCE,        // for item level
+//          label         : 'Sales Plan Items',
+//          position      : 20,
+//          targetElement : '_SalesItem'
+//        }
+        ]
+  @EndUserText.label: 'Plant'
+  @UI.identification: [ { position: 10 } ]
+  @UI.lineItem: [ { position: 10 } ]
+  @UI.selectionField: [ { position: 10 } ]
+  Plant;
+ 
+  @EndUserText.label: 'Approver Mail ID'
+  @UI.identification: [ { position: 20 } ]
+  @UI.lineItem: [ { position: 20 } ]
+  @UI.selectionField: [ { position: 20 } ]
+  Approvermailid;
+ 
+  @EndUserText.label: 'Approver Name'
+  @UI.identification: [ { position: 30 } ]
+  @UI.lineItem: [ { position: 30 } ]
+  @UI.selectionField: [ { position: 30 } ]
+  Approvername;
+ 
+ 
+  @EndUserText.label: 'Approver Level'
+  @UI.identification: [ { position: 40 } ]
+  @UI.lineItem: [ { position: 40 } ]
+  @UI.selectionField: [ { position: 40 } ]
+  Approverlevel;
+ 
+  @EndUserText.label: 'Approver Level Description'
+  @UI.identification: [ { position: 50 } ]
+  @UI.lineItem: [ { position: 50 } ]
+  @UI.selectionField: [ { position: 50 } ]
+  Approverleveldescription;
+ 
+  
+  @UI.identification: [ { position: 60 } ]
+  @UI.lineItem: [ { position: 60 } ]
+  Createdat;
+ 
+  @UI.identification: [ { position: 70 } ]
+  @UI.lineItem: [ { position: 70 } ]
+  Createdby;
+ 
+  @UI.identification: [ { position: 80 } ]
+  @UI.lineItem: [ { position: 80 } ]
+  Lastchangedby;
+ 
+  @UI.identification: [ { position: 90 } ]
+  @UI.lineItem: [ { position: 90 } ]
+  Lastchangedat;
+ 
+}
+ 

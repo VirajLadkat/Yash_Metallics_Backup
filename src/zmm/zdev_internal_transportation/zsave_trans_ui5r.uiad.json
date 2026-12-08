@@ -1,0 +1,35 @@
+{
+  "formatVersion": "2",
+  "header": {
+    "description": "An SAP Fiori application.",
+    "originalLanguage": "en",
+    "abapLanguageVersion": "cloudDevelopment"
+  },
+  "generalInformation": {
+    "appType": "ui5",
+    "catalogId": "SAP_TC_UI5_REPO_UIAD",
+    "targetMappingTitle": "Transportation Records"
+  },
+  "ui5AppDetails": {
+    "appId": "zsavetransportation"
+  },
+  "navigation": {
+    "targetMappingId": "ZSAVE_TRANS_UI5R_TM",
+    "semanticObject": "transportation_Records_cbo",
+    "action": "CBO",
+    "desktop": true,
+    "tablet": true,
+    "phone": true
+  },
+  "tiles": [
+    {
+      "id": "ZSAVE_TRANS_UI5R_AL",
+      "tileType": "static",
+      "isDefault": true,
+      "standard": {
+        "title": "Transportation Records",
+        "subtitle": "Manage Transportation Records CBO"
+      }
+    }
+  ]
+}

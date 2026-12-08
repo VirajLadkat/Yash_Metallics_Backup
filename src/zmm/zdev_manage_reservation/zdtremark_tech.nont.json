@@ -1,0 +1,11 @@
+{
+  "formatVersion": "1",
+  "header": {
+    "description": "SAP Object Node Type ZDTREMARK_TECH",
+    "originalLanguage": "en",
+    "abapLanguageVersion": "cloudDevelopment"
+  },
+  "name": "ZDTREMARK_TECH",
+  "sapObjectType": "ZDTREMARK_TECH",
+  "rootNode": true
+}

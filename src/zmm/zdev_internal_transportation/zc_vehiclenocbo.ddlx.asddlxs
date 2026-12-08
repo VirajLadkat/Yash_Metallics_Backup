@@ -1,0 +1,105 @@
+@Metadata.layer: #CORE
+@UI.headerInfo.title.type: #STANDARD
+@UI.headerInfo.title.value: 'VehicleNo'
+@UI.headerInfo.description.type: #STANDARD
+@UI.headerInfo.description.value: 'VehicleNo'
+annotate view ZC_VEHICLENOCBO with
+{
+  @UI.facet: [ {
+    label: 'General Information', 
+    id: 'GeneralInfo', 
+    purpose: #STANDARD, 
+    position: 10 , 
+    type: #IDENTIFICATION_REFERENCE
+  } ]
+  
+  @EndUserText.label: 'Serial No'
+  @UI.identification: [ {
+    position: 10 
+  } ]
+  @UI.lineItem: [ {
+    position: 10 
+  } ]
+  @UI.selectionField: [ {
+    position: 10 
+  } ]
+  Sr_NO;
+  
+//   @EndUserText.label: 'Transporter'
+//  @UI.identification: [ {
+//    position: 11 
+//  } ]
+//  @UI.lineItem: [ {
+//    position: 11 
+//  } ]
+//  @UI.selectionField: [ {
+//    position: 11 
+//  } ]
+//  TransporterName;
+  
+  @UI.identification: [ {
+    position: 12 
+  } ]
+  @UI.lineItem: [ {
+    position: 12 
+  } ]
+  @UI.selectionField: [ {
+    position: 12 
+  } ]
+  VehicleNo;
+  
+  @UI.identification: [ {
+    position: 20 
+  } ]
+  @UI.lineItem: [ {
+    position: 20 
+  } ]
+  @UI.selectionField: [ {
+    position: 20 
+  } ]
+  Createdby;
+  
+  @UI.identification: [ {
+    position: 30 
+  } ]
+  @UI.lineItem: [ {
+    position: 30 
+  } ]
+  @UI.selectionField: [ {
+    position: 30 
+  } ]
+  Createdat;
+  
+  @UI.identification: [ {
+    position: 40 
+  } ]
+  @UI.lineItem: [ {
+    position: 40 
+  } ]
+  @UI.selectionField: [ {
+    position: 40 
+  } ]
+  Lastchangedby;
+  
+  @UI.identification: [ {
+    position: 50 
+  } ]
+  @UI.lineItem: [ {
+    position: 50 
+  } ]
+  @UI.selectionField: [ {
+    position: 50 
+  } ]
+  Lastchangedat;
+  
+  @UI.identification: [ {
+    position: 60 
+  } ]
+  @UI.lineItem: [ {
+    position: 60 
+  } ]
+  @UI.selectionField: [ {
+    position: 60 
+  } ]
+  Locallastchangedat;
+}

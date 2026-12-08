@@ -1,0 +1,36 @@
+{
+  "formatVersion": "2",
+  "header": {
+    "description": "An SAP Fiori application.",
+    "originalLanguage": "en",
+    "abapLanguageVersion": "cloudDevelopment"
+  },
+  "generalInformation": {
+    "appType": "ui5",
+    "catalogId": "SAP_TC_UI5_REPO_UIAD",
+    "targetMappingTitle": "LR Number"
+  },
+  "ui5AppDetails": {
+    "appId": "lrnomassupload"
+  },
+  "navigation": {
+    "targetMappingId": "UI5R_4E4EFEAECB901D0E944A33F0C31B9ED361DA18EB_TM",
+    "semanticObject": "zlrno_mass_upload",
+    "action": "application",
+    "desktop": true,
+    "tablet": true,
+    "phone": true
+  },
+  "tiles": [
+    {
+      "id": "UI5R_4E4EFEAECB901D0E944A33F0C31B9ED361DA18EB_AL",
+      "tileType": "static",
+      "isDefault": true,
+      "standard": {
+        "title": "LR Number",
+        "subtitle": "Mass Upload",
+        "icon": "sap-icon://upload"
+      }
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "formatVersion": "1",
+  "header": {
+    "description": "SAP Object Node Type ZDEFC_REC",
+    "originalLanguage": "en",
+    "abapLanguageVersion": "cloudDevelopment"
+  },
+  "name": "ZDEFC_REC",
+  "sapObjectType": "ZDEFC_REC",
+  "rootNode": true
+}

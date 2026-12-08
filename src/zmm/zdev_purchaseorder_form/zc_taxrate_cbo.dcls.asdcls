@@ -1,0 +1,6 @@
+@EndUserText.label: 'ZC_TAXRATE_CBO'
+@MappingRole: true
+define role ZC_TAXRATE_CBO {
+  grant select on ZC_TAXRATE_CBO
+  where INHERITING CONDITIONS FROM ENTITY ZR_TAXRATE_CBO REPLACING { ROOT WITH _BaseEntity };
+}

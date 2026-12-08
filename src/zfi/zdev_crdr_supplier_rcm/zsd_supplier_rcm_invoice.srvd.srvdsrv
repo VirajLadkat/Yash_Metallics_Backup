@@ -1,0 +1,4 @@
+@EndUserText.label: 'Service Definition for Supplier RCM Invoice'
+define service ZSD_SUPPLIER_RCM_INVOICE {
+  expose ZR_RCM_SUPPLIER;
+}

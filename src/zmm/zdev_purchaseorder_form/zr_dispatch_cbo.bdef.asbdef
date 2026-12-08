@@ -1,0 +1,46 @@
+managed implementation in class ZBP_R_DISPATCH_CBO unique;
+strict ( 2 );
+with draft;
+extensible;
+define behavior for ZR_DISPATCH_CBO alias ZrDispatchCbo
+persistent table ZDT_DISPATCH_CBO
+extensible
+draft table ZDTDSPATCH_CBO_D
+etag master Lastchangedat
+lock master total etag Lastchangedat
+authorization master( global )
+{
+  field ( mandatory : create )
+   SrNo;
+
+  field ( readonly )
+   Createdat,
+   Createdby,
+   Lastchangedby,
+   Lastchangedat;
+
+  field ( readonly : update )
+   SrNo;
+
+
+  create;
+  update;
+  delete;
+
+  draft action Activate optimized;
+  draft action Discard;
+  draft action Edit;
+  draft action Resume;
+  draft determine action Prepare;
+
+  mapping for ZDT_DISPATCH_CBO corresponding extensible
+  {
+    SrNo = SR_NO;
+    Dispatch = DISPATCH;
+    Createdat = CREATEDAT;
+    Createdby = CREATEDBY;
+    Lastchangedby = LASTCHANGEDBY;
+    Lastchangedat = LASTCHANGEDAT;
+  }
+
+}

@@ -1,0 +1,366 @@
+@Metadata.layer: #CORE
+@UI.headerInfo.title.type: #STANDARD
+@UI.headerInfo.title.value: 'UUID'
+@UI.headerInfo.description.type: #STANDARD
+@UI.headerInfo.description.value: 'UUID'
+annotate view ZC_INT_SAV_CBO with
+{
+  @UI.facet: [ {
+    label: 'General Information', 
+    id: 'GeneralInfo', 
+    purpose: #STANDARD, 
+    position: 10 , 
+    type: #IDENTIFICATION_REFERENCE
+  } ]
+  
+  @UI.hidden: true
+  @EndUserText.label: 'UUID'
+  @UI.identification: [ {
+    position: 10 , 
+    label: 'UUID'
+  } ]
+  @UI.lineItem: [ {
+    position: 10 , 
+    label: 'UUID'
+  } ]
+  @UI.selectionField: [ {
+    position: 10 
+  } ]
+  UUID;
+  
+  @EndUserText.label: 'Transporter'
+  @UI.identification: [ {
+    position: 10 , 
+    label: 'Transporter'
+  } ]
+  @UI.lineItem: [ {
+    position: 10 , 
+    label: 'Transporter'
+  } ]
+  @UI.selectionField: [ {
+    position: 10
+  } ]
+  Supplier;
+  
+   @EndUserText.label: 'VehicleNo'
+  @UI.identification: [ {
+    position: 11 , 
+    label: 'VehicleNo'
+  } ]
+  @UI.lineItem: [ {
+    position: 11 , 
+    label: 'VehicleNo'
+  } ]
+  @UI.selectionField: [ {
+    position: 11 
+  } ]
+  VehicleNo;
+  
+   @EndUserText.label: 'CreatedOn'
+  @UI.identification: [ {
+    position: 12 , 
+    label: 'CreatedOn'
+  } ]
+  @UI.lineItem: [ {
+    position: 12 , 
+    label: 'CreatedOn'
+  } ]
+  @UI.selectionField: [ {
+    position: 12 
+  } ]
+  CreatedOn;
+  
+  @EndUserText.label: 'Document_No'
+  @UI.identification: [ {
+    position: 20 , 
+    label: 'Document_No'
+  } ]
+  @UI.lineItem: [ {
+    position: 20 , 
+    label: 'Document_No'
+  } ]
+  @UI.selectionField: [ {
+    position: 20 
+  } ]
+  DocumentNo;
+  
+  @EndUserText.label: 'DocIndicator'
+  @UI.identification: [ {
+    position: 30 , 
+    label: 'DocIndicator'
+  } ]
+  @UI.lineItem: [ {
+    position: 30 , 
+    label: 'DocIndicator'
+  } ]
+  @UI.selectionField: [ {
+    position: 30 
+  } ]
+  DocIndicator;
+  
+  @EndUserText.label: 'TransportDocNo'
+  @UI.identification: [ {
+    position: 40 , 
+    label: 'TransportDocNo'
+  } ]
+  @UI.lineItem: [ {
+    position: 40 , 
+    label: 'TransportDocNo'
+  } ]
+  @UI.selectionField: [ {
+    position: 40 
+  } ]
+  TransportDocNo;
+  
+  @EndUserText.label: 'DocumentYear'
+  @UI.identification: [ {
+    position: 60 , 
+    label: 'DocumentYear'
+  } ]
+  @UI.lineItem: [ {
+    position: 60 , 
+    label: 'DocumentYear'
+  } ]
+  @UI.selectionField: [ {
+    position: 60 
+  } ]
+  DocumentYear;
+  
+  @EndUserText.label: 'DocumentItem'
+  @UI.identification: [ {
+    position: 70 , 
+    label: 'DocumentItem'
+  } ]
+  @UI.lineItem: [ {
+    position: 70 , 
+    label: 'DocumentItem'
+  } ]
+  @UI.selectionField: [ {
+    position: 70 
+  } ]
+  DocumentItem;
+  
+  @EndUserText.label: 'Material'
+  @UI.identification: [ {
+    position: 80 , 
+    label: 'Material'
+  } ]
+  @UI.lineItem: [ {
+    position: 80 , 
+    label: 'Material'
+  } ]
+  @UI.selectionField: [ {
+    position: 80 
+  } ]
+  Material;
+  
+  @EndUserText.label: 'Quantity'
+  @UI.identification: [ {
+    position: 90 , 
+    label: 'Quantity'
+  } ]
+  @UI.lineItem: [ {
+    position: 90 , 
+    label: 'Quantity'
+  } ]
+  @UI.selectionField: [ {
+    position: 90 
+  } ]
+  Quantity;
+  
+  @UI.hidden: true
+  @EndUserText.label: 'RouteUUID'
+  @UI.identification: [ {
+    position: 100 , 
+    label: 'RouteUUID'
+  } ]
+  @UI.lineItem: [ {
+    position: 100 , 
+    label: 'RouteUUID'
+  } ]
+  @UI.selectionField: [ {
+    position: 100 
+  } ]
+  RouteUUID;
+  
+  @EndUserText.label: 'RouteFrom'
+  @UI.identification: [ {
+    position: 110 , 
+    label: 'RouteFrom'
+  } ]
+  @UI.lineItem: [ {
+    position: 110 , 
+    label: 'RouteFrom'
+  } ]
+  @UI.selectionField: [ {
+    position: 110 
+  } ]
+  RouteFrom;
+  
+  @EndUserText.label: 'RouteTo'
+  @UI.identification: [ {
+    position: 120 , 
+    label: 'RouteTo'
+  } ]
+  @UI.lineItem: [ {
+    position: 120 , 
+    label: 'RouteTo'
+  } ]
+  @UI.selectionField: [ {
+    position: 120 
+  } ]
+  RouteTo;
+  
+//  @EndUserText.label: 'VehicleNo'
+//  @UI.identification: [ {
+//    position: 121 , 
+//    label: 'VehicleNo'
+//  } ]
+//  @UI.lineItem: [ {
+//    position: 121 , 
+//    label: 'VehicleNo'
+//  } ]
+//  @UI.selectionField: [ {
+//    position: 121 
+//  } ]
+//  VehicleNo;
+  
+//  @EndUserText.label: 'Transporter'
+//  @UI.identification: [ {
+//    position: 122 , 
+//    label: 'Transporter'
+//  } ]
+//  @UI.lineItem: [ {
+//    position: 122 , 
+//    label: 'Transporter'
+//  } ]
+//  @UI.selectionField: [ {
+//    position: 122
+//  } ]
+//  Supplier;
+  
+  @EndUserText.label: 'Kms'
+  @UI.identification: [ {
+    position: 130 , 
+    label: 'Kms'
+  } ]
+  @UI.lineItem: [ {
+    position: 130 , 
+    label: 'Kms'
+  } ]
+  @UI.selectionField: [ {
+    position: 130 
+  } ]
+  Kms;
+  
+  @EndUserText.label: 'Price'
+  @UI.identification: [ {
+    position: 140 , 
+    label: 'Price'
+  } ]
+  @UI.lineItem: [ {
+    position: 140 , 
+    label: 'Price'
+  } ]
+  @UI.selectionField: [ {
+    position: 140 
+  } ]
+  Price;
+  
+  @EndUserText.label: 'PriceBasis'
+  @UI.identification: [ {
+    position: 150 , 
+    label: 'PriceBasis'
+  } ]
+  @UI.lineItem: [ {
+    position: 150 , 
+    label: 'PriceBasis'
+  } ]
+  @UI.selectionField: [ {
+    position: 150 
+  } ]
+  PriceBasis;
+  
+  @EndUserText.label: 'TotalAmount'
+  @UI.identification: [ {
+    position: 160 , 
+    label: 'TotalAmount'
+  } ]
+  @UI.lineItem: [ {
+    position: 160 , 
+    label: 'TotalAmount'
+  } ]
+  @UI.selectionField: [ {
+    position: 160 
+  } ]
+  TotalAmount;
+  
+//  @EndUserText.label: 'CreatedOn'
+//  @UI.identification: [ {
+//    position: 170 , 
+//    label: 'CreatedOn'
+//  } ]
+//  @UI.lineItem: [ {
+//    position: 170 , 
+//    label: 'CreatedOn'
+//  } ]
+//  @UI.selectionField: [ {
+//    position: 170 
+//  } ]
+//  CreatedOn;
+  
+  @UI.identification: [ {
+    position: 180 
+  } ]
+  @UI.lineItem: [ {
+    position: 180 
+  } ]
+  @UI.selectionField: [ {
+    position: 180 
+  } ]
+  CreatedBy;
+  
+  @UI.identification: [ {
+    position: 190 
+  } ]
+  @UI.lineItem: [ {
+    position: 190 
+  } ]
+  @UI.selectionField: [ {
+    position: 190 
+  } ]
+  CreatedAt;
+  
+  @UI.identification: [ {
+    position: 200 
+  } ]
+  @UI.lineItem: [ {
+    position: 200 
+  } ]
+  @UI.selectionField: [ {
+    position: 200 
+  } ]
+  LastChangedBy;
+  
+  @UI.identification: [ {
+    position: 210 
+  } ]
+  @UI.lineItem: [ {
+    position: 210 
+  } ]
+  @UI.selectionField: [ {
+    position: 210 
+  } ]
+  LastChangedAt;
+  
+  @UI.identification: [ {
+    position: 220 
+  } ]
+  @UI.lineItem: [ {
+    position: 220 
+  } ]
+  @UI.selectionField: [ {
+    position: 220 
+  } ]
+  LocalLastChangedAt;
+}

@@ -1,0 +1,4 @@
+@EndUserText.label: 'Service Definiton for Material Issue'
+define service ZSD_MATERIALISSUE {
+  expose ZC_MATERIALISSUE;
+}

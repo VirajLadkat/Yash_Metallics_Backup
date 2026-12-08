@@ -1,0 +1,102 @@
+{
+  "formatVersion": "1",
+  "header": {
+    "description": "ZI_PURCHASE_REGISTER_NEW with PO",
+    "originalLanguage": "en",
+    "abapLanguageVersion": "cloudDevelopment"
+  },
+  "generalInformation": {
+    "objectType": "DDLS",
+    "objectName": "ZI_PURCHASE_REGISTER_NEW"
+  },
+  "fields": [
+    {
+      "name": "MICRONO",
+      "nature": "general"
+    },
+    {
+      "name": "MIRODOCTYPE",
+      "nature": "general"
+    },
+    {
+      "name": "MIRODATE",
+      "nature": "general"
+    },
+    {
+      "name": "SUPPLIER",
+      "nature": "general"
+    },
+    {
+      "name": "PARTYBILLDATE",
+      "nature": "general"
+    },
+    {
+      "name": "COMPANYCODECURRENCY",
+      "nature": "general"
+    },
+    {
+      "name": "CGSTAMT",
+      "nature": "general"
+    },
+    {
+      "name": "SGSTAMT",
+      "nature": "general"
+    },
+    {
+      "name": "IGSTAMT",
+      "nature": "general"
+    },
+    {
+      "name": "CGSTRATE",
+      "nature": "general"
+    },
+    {
+      "name": "SGSTRATE",
+      "nature": "general"
+    },
+    {
+      "name": "IGSTRATE",
+      "nature": "general"
+    },
+    {
+      "name": "BASE_AMOUNT",
+      "nature": "general"
+    },
+    {
+      "name": "GROSS_AMOUNT",
+      "nature": "general"
+    },
+    {
+      "name": "NARRATION",
+      "nature": "general"
+    },
+    {
+      "name": "WITHHOLDINGTAXCOD_NAME",
+      "nature": "general"
+    },
+    {
+      "name": "TDSPERCENTAGE",
+      "nature": "general"
+    },
+    {
+      "name": "TDSAMT",
+      "nature": "general"
+    },
+    {
+      "name": "CGSTTDS",
+      "nature": "general"
+    },
+    {
+      "name": "SGSTTDS",
+      "nature": "general"
+    },
+    {
+      "name": "IGSTTDS",
+      "nature": "general"
+    },
+    {
+      "name": "GLACCOUNT",
+      "nature": "general"
+    }
+  ]
+}

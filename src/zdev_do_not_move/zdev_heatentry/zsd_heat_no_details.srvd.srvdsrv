@@ -1,0 +1,5 @@
+@EndUserText.label: 'Heat no Details'
+define service ZSD_HEAT_NO_DETAILS {
+  expose ZI_HEAT_NO_DETAILS;
+  expose ZI_HEAT_NODETAIL_C;
+}

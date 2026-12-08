@@ -1,0 +1,31 @@
+projection implementation in class ZBP_C_SAVEBOXINV unique;
+strict ( 2 );
+extensible;
+use draft;
+use side effects;
+define behavior for ZC_SAVEBOXINV alias ZcSaveboxinv
+extensible
+use etag
+{
+  use create;
+  use update;
+  use delete;
+
+  use action GenerateBoxes;
+  use action Edit;
+  use action Activate;
+  use action Discard;
+  use action Resume;
+  use action Prepare;
+
+  use association _childs { create; with draft; }
+
+}
+define behavior for ZC_SAVEBOXINV_C
+{
+  use update;
+  use delete;
+
+  // Required — exposes the to-parent lock relation
+  use association _Heads { with draft; }
+}

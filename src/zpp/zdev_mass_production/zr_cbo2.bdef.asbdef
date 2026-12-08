@@ -1,0 +1,47 @@
+managed implementation in class ZBP_CBO2 unique;
+strict ( 2 );
+with draft;
+extensible;
+define behavior for ZR_CBO2 alias ZrCbo2
+persistent table ZDT_CBO2
+extensible
+draft table ZDT_CBO2_D
+etag master Lastchangedat
+lock master total etag Lastchangedat
+authorization master( global )
+{
+  field ( readonly )
+   Uiid,
+   Createdat,
+   Createdby,
+   Lastchangedby,
+   Lastchangedat;
+
+  field ( numbering : managed )
+   Uiid;
+
+
+  create;
+  update;
+  delete;
+
+  draft action Activate optimized;
+  draft action Discard;
+  draft action Edit;
+  draft action Resume;
+  draft determine action Prepare;
+
+  mapping for ZDT_CBO2 corresponding extensible
+  {
+    Uiid = UIID;
+    Plant = PLANT;
+    Workcenter = WORKCENTER;
+    Shifttime = SHIFTTIME;
+    uom = UOM;
+    Createdat = CREATEDAT;
+    Createdby = CREATEDBY;
+    Lastchangedby = LASTCHANGEDBY;
+    Lastchangedat = LASTCHANGEDAT;
+  }
+
+}

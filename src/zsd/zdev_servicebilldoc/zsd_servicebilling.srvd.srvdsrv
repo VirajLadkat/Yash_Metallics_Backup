@@ -1,0 +1,6 @@
+@EndUserText.label: 'Service Definition for Service Billing'
+define service ZSD_SERVICEBILLING {
+  expose ZI_servicebilling as serviceBillingData;
+  expose I_Customer_VH     as customerValueHelp;
+  expose I_Plant           as Plants;
+}

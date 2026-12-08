@@ -1,0 +1,6 @@
+@EndUserText.label: 'ZR_HEAT_NO_DTLP'
+@MappingRole: true
+define role ZR_HEAT_NO_DTLP {
+  grant select on ZR_HEAT_NO_DTLP
+  where TRUE;
+}

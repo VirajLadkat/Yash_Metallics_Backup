@@ -1,0 +1,268 @@
+@Metadata.layer: #CORE
+@UI.headerInfo.title.type: #STANDARD
+@UI.headerInfo.title.value: 'Salesdocument'
+@UI.headerInfo.description.type: #STANDARD
+@UI.headerInfo.description.value: 'Salesdocument'
+annotate view ZC_DTCUSTRETURN with
+{
+  @EndUserText.label: 'Uiid'
+  @UI.identification: [ {
+    position: 10 , 
+    label: 'Uiid'
+  } ]
+  @UI.lineItem: [ {
+    position: 10 , 
+    label: 'Uiid'
+  } ]
+  @UI.selectionField: [ {
+    position: 10 
+  } ]
+  Uiid;
+  
+  @EndUserText.label: 'Salesdocument'
+  @UI.facet: [ {
+    label: 'General Information', 
+    id: 'GeneralInfo', 
+    purpose: #STANDARD, 
+    position: 20 , 
+    type: #IDENTIFICATION_REFERENCE
+  } ]
+  @UI.identification: [ {
+    position: 20 , 
+    label: 'Salesdocument'
+  } ]
+  @UI.lineItem: [ {
+    position: 20 , 
+    label: 'Salesdocument'
+  } ]
+  @UI.selectionField: [ {
+    position: 20 
+  } ]
+  Salesdocument;
+  
+  @EndUserText.label: 'Salesdocumentitem'
+  @UI.identification: [ {
+    position: 30 , 
+    label: 'Salesdocumentitem'
+  } ]
+  @UI.lineItem: [ {
+    position: 30 , 
+    label: 'Salesdocumentitem'
+  } ]
+  @UI.selectionField: [ {
+    position: 30 
+  } ]
+  Salesdocumentitem;
+  
+  @EndUserText.label: 'Inspectionlot'
+  @UI.identification: [ {
+    position: 40 , 
+    label: 'Inspectionlot'
+  } ]
+  @UI.lineItem: [ {
+    position: 40 , 
+    label: 'Inspectionlot'
+  } ]
+  @UI.selectionField: [ {
+    position: 40 
+  } ]
+  Inspectionlot;
+  
+  @EndUserText.label: 'Customer'
+  @UI.identification: [ {
+    position: 50 , 
+    label: 'Customer'
+  } ]
+  @UI.lineItem: [ {
+    position: 50 , 
+    label: 'Customer'
+  } ]
+  @UI.selectionField: [ {
+    position: 50 
+  } ]
+  Customer;
+  
+  @EndUserText.label: 'Customername'
+  @UI.identification: [ {
+    position: 60 , 
+    label: 'Customername'
+  } ]
+  @UI.lineItem: [ {
+    position: 60 , 
+    label: 'Customername'
+  } ]
+  @UI.selectionField: [ {
+    position: 60 
+  } ]
+  Customername;
+  
+  @EndUserText.label: 'Plant'
+  @UI.identification: [ {
+    position: 70 , 
+    label: 'Plant'
+  } ]
+  @UI.lineItem: [ {
+    position: 70 , 
+    label: 'Plant'
+  } ]
+  @UI.selectionField: [ {
+    position: 70 
+  } ]
+  Plant;
+  
+  @EndUserText.label: 'Product'
+  @UI.identification: [ {
+    position: 80 , 
+    label: 'Product'
+  } ]
+  @UI.lineItem: [ {
+    position: 80 , 
+    label: 'Product'
+  } ]
+  @UI.selectionField: [ {
+    position: 80 
+  } ]
+  Product;
+  
+  @EndUserText.label: 'Productdes'
+  @UI.identification: [ {
+    position: 90 , 
+    label: 'Productdes'
+  } ]
+  @UI.lineItem: [ {
+    position: 90 , 
+    label: 'Productdes'
+  } ]
+  @UI.selectionField: [ {
+    position: 90 
+  } ]
+  Productdes;
+  
+  @EndUserText.label: 'Orderquantity'
+  @UI.identification: [ {
+    position: 100 , 
+    label: 'Orderquantity'
+  } ]
+  @UI.lineItem: [ {
+    position: 100 , 
+    label: 'Orderquantity'
+  } ]
+  @UI.selectionField: [ {
+    position: 100 
+  } ]
+  Orderquantity;
+  
+  @EndUserText.label: 'Date1'
+  @UI.identification: [ {
+    position: 110 , 
+    label: 'Date1'
+  } ]
+  @UI.lineItem: [ {
+    position: 110 , 
+    label: 'Date1'
+  } ]
+  @UI.selectionField: [ {
+    position: 110 
+  } ]
+  Date1;
+  
+  @EndUserText.label: 'Storagelocation'
+  @UI.identification: [ {
+    position: 120 , 
+    label: 'Storagelocation'
+  } ]
+  @UI.lineItem: [ {
+    position: 120 , 
+    label: 'Storagelocation'
+  } ]
+  @UI.selectionField: [ {
+    position: 120 
+  } ]
+  Storagelocation;
+  
+  @EndUserText.label: 'Description'
+  @UI.identification: [ {
+    position: 130 , 
+    label: 'Description'
+  } ]
+  @UI.lineItem: [ {
+    position: 130 , 
+    label: 'Description'
+  } ]
+  @UI.selectionField: [ {
+    position: 130 
+  } ]
+  Description;
+  
+  @EndUserText.label: 'Materialdocument'
+  @UI.identification: [ {
+    position: 140 , 
+    label: 'Materialdocument'
+  } ]
+  @UI.lineItem: [ {
+    position: 140 , 
+    label: 'Materialdocument'
+  } ]
+  @UI.selectionField: [ {
+    position: 140 
+  } ]
+  Materialdocument;
+  
+  @UI.identification: [ {
+    position: 150 
+  } ]
+  @UI.lineItem: [ {
+    position: 150 
+  } ]
+  @UI.selectionField: [ {
+    position: 150 
+  } ]
+  Createdat;
+  
+  @UI.identification: [ {
+    position: 160 
+  } ]
+  @UI.lineItem: [ {
+    position: 160 
+  } ]
+  @UI.selectionField: [ {
+    position: 160 
+  } ]
+  Createdby;
+  
+  @UI.identification: [ {
+    position: 170 
+  } ]
+  @UI.lineItem: [ {
+    position: 170 
+  } ]
+  @UI.selectionField: [ {
+    position: 170 
+  } ]
+  Lastchangedby;
+  
+  @UI.identification: [ {
+    position: 180 
+  } ]
+  @UI.lineItem: [ {
+    position: 180 
+  } ]
+  @UI.selectionField: [ {
+    position: 180 
+  } ]
+  Lastchangedat;
+  
+  @EndUserText.label: '_BaseEntity'
+  @UI.identification: [ {
+    position: 190 , 
+    label: '_BaseEntity'
+  } ]
+  @UI.lineItem: [ {
+    position: 190 , 
+    label: '_BaseEntity'
+  } ]
+  @UI.selectionField: [ {
+    position: 190 
+  } ]
+  _BaseEntity;
+}

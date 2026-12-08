@@ -1,0 +1,10 @@
+@EndUserText.label: 'Budget Report Service Binding'
+define service ZSD_BUDGET_REPORT {
+  expose ZI_PROJECT;
+  expose ZI_PROJANDWBS;
+  expose ZI_PRAMOUNT;
+  expose ZI_POAMOUNT;
+  expose ZI_POACTUAL;
+  expose ZI_FINCPLNENTRYITEM;
+  expose ZI_BUDGETREPORT_CALC;
+}

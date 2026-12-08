@@ -1,0 +1,23 @@
+@EndUserText.label: 'Service Definition for Subcon Purchase Order'
+define service ZSD_SubconPurchaseOrder {
+  expose I_Plant                      as Plants;
+  expose I_Supplier                   as SuppliersList;
+  expose ZI_GetAddressByPlant         as GetAddressByPlant;
+  expose I_PurchasingGroup            as PurchasingGroupList;
+  expose I_PurchasingOrganization     as PurchasingOrganization;
+  expose I_PaymentTerms               as PaymentTerms;
+  expose I_StorageLocation            as StorageLocationVH;
+  expose I_TaxCode                    as TaxCodes;
+  expose ZI_PricingElement            as ItemPricingElement;
+  expose I_ConditionTypeText          as conditionTypeDescription;
+  expose I_Currency                   as Currency;
+  expose I_UnitOfMeasure              as UnitOfMeasure;
+  expose I_AE_CnsmpnTaxCtrlCodeTxt    as ControlCode;
+  expose I_PurchasingInfoRecordApi01  as PurchasingInfoRecord;
+  expose I_PurgInfoRecdPriceCndnAPI01 as PurInforRecordPrice;
+  expose ZI_BOMCOMPONENTS             as BomComponents;
+  expose ZI_PODetails                 as PODetails;
+  expose ZI_PurchaseOrderData         as PurchaseOrderData;
+  expose I_CompanyCode                as CompanyCode;
+  expose ZI_SubcontractingPRItems     as SubcontractingPR;
+}

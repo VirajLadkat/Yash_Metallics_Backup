@@ -1,0 +1,12 @@
+@EndUserText: {
+  label: 'Service Definition for ZC_PRUSER'
+}
+@ObjectModel: {
+  leadingEntity: {
+    name: 'ZC_PRUSER'
+  }
+}
+define service ZUI_PRUSER_O4
+  provider contracts odata_v4_ui {
+  expose ZC_PRUSER;
+}

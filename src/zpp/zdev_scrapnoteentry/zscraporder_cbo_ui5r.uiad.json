@@ -1,0 +1,35 @@
+{
+  "formatVersion": "2",
+  "header": {
+    "description": "SCRAP ORDER CBO",
+    "originalLanguage": "en",
+    "abapLanguageVersion": "cloudDevelopment"
+  },
+  "generalInformation": {
+    "appType": "ui5",
+    "catalogId": "SAP_TC_UI5_REPO_UIAD",
+    "targetMappingTitle": "PP SCRAP ORDER"
+  },
+  "ui5AppDetails": {
+    "appId": "zscrapordercbo"
+  },
+  "navigation": {
+    "targetMappingId": "UI5R_2D416A7C6A2F57C569D43D4CBE7D3BF8F9595308_TM",
+    "semanticObject": "scraporder_cbo",
+    "action": "CBO",
+    "desktop": true,
+    "tablet": true,
+    "phone": true
+  },
+  "tiles": [
+    {
+      "id": "UI5R_2D416A7C6A2F57C569D43D4CBE7D3BF8F9595308_AL",
+      "tileType": "static",
+      "isDefault": true,
+      "standard": {
+        "title": "PP SCRAP ORDER",
+        "subtitle": "CBO"
+      }
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "formatVersion": "1",
+  "header": {
+    "description": "ZI_OUTGOING_CHECKS",
+    "originalLanguage": "en",
+    "abapLanguageVersion": "cloudDevelopment"
+  },
+  "generalInformation": {
+    "objectType": "DDLS",
+    "objectName": "ZI_OUTGOING_CHECKS"
+  },
+  "fields": [
+    {
+      "name": "PAYMENTCOMPANYCODE",
+      "nature": "general"
+    },
+    {
+      "name": "HOUSEBANK",
+      "nature": "general"
+    },
+    {
+      "name": "HOUSEBANKACCOUNT",
+      "nature": "general"
+    },
+    {
+      "name": "PAYMENTMETHOD",
+      "nature": "general"
+    },
+    {
+      "name": "OUTGOINGCHEQUE",
+      "nature": "general"
+    },
+    {
+      "name": "PAYMENTDOCUMENT",
+      "nature": "general"
+    },
+    {
+      "name": "CHEQUEPAYMENTDATE",
+      "nature": "general"
+    },
+    {
+      "name": "PAIDAMOUNTINPAYTCURRENCY",
+      "nature": "general"
+    },
+    {
+      "name": "SUPPLIER",
+      "nature": "general"
+    },
+    {
+      "name": "PAYMENTCURRENCY",
+      "nature": "general"
+    },
+    {
+      "name": "PAYEENAME",
+      "nature": "general"
+    },
+    {
+      "name": "PAYEEADDITIONALNAME",
+      "nature": "general"
+    }
+  ]
+}

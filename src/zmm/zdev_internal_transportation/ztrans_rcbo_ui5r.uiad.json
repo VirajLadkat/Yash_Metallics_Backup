@@ -1,0 +1,35 @@
+{
+  "formatVersion": "2",
+  "header": {
+    "description": "Transportation CBO",
+    "originalLanguage": "en",
+    "abapLanguageVersion": "cloudDevelopment"
+  },
+  "generalInformation": {
+    "appType": "ui5",
+    "catalogId": "SAP_TC_UI5_REPO_UIAD",
+    "targetMappingTitle": "Transportation CBO"
+  },
+  "ui5AppDetails": {
+    "appId": "managetransportationroutes.transportcbo"
+  },
+  "navigation": {
+    "targetMappingId": "ZTRANS_RCBO_UI5R_TM",
+    "semanticObject": "manage_transporation_routes",
+    "action": "CBO",
+    "desktop": true,
+    "tablet": true,
+    "phone": true
+  },
+  "tiles": [
+    {
+      "id": "ZTRANS_RCBO_UI5R_AL",
+      "tileType": "static",
+      "isDefault": true,
+      "standard": {
+        "title": "Transportation CBO",
+        "subtitle": "Manage Transportation Routes"
+      }
+    }
+  ]
+}

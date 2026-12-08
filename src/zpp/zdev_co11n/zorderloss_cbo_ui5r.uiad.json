@@ -1,0 +1,35 @@
+{
+  "formatVersion": "2",
+  "header": {
+    "description": "An SAP Fiori application.",
+    "originalLanguage": "en",
+    "abapLanguageVersion": "cloudDevelopment"
+  },
+  "generalInformation": {
+    "appType": "ui5",
+    "catalogId": "SAP_TC_UI5_REPO_UIAD",
+    "targetMappingTitle": "Order Loss Data"
+  },
+  "ui5AppDetails": {
+    "appId": "zorderlosscbo"
+  },
+  "navigation": {
+    "targetMappingId": "UI5R_41F137D3C0437570B95D7CA8571AE4CE50BACD06_TM",
+    "semanticObject": "zorderlosscbo",
+    "action": "orderlosscbo",
+    "desktop": true,
+    "tablet": true,
+    "phone": true
+  },
+  "tiles": [
+    {
+      "id": "UI5R_41F137D3C0437570B95D7CA8571AE4CE50BACD06_AL",
+      "tileType": "static",
+      "isDefault": true,
+      "standard": {
+        "title": "Order Loss Data",
+        "subtitle": "CBO"
+      }
+    }
+  ]
+}

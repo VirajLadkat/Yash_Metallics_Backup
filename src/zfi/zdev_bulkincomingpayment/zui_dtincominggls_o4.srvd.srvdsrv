@@ -1,0 +1,11 @@
+@EndUserText: {
+  label: 'Service Definition for ZC_DTINCOMINGGLS000'
+}
+@ObjectModel: {
+  leadingEntity: {
+    name: 'ZC_DTINCOMINGGLS000'
+  }
+}
+define service ZUI_DTINCOMINGGLS_O4 provider contracts odata_v4_ui {
+  expose ZC_DTINCOMINGGLS000;
+}

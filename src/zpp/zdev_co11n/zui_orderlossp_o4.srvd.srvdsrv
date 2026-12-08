@@ -1,0 +1,11 @@
+@EndUserText: {
+  label: 'Service Definition for ZC_ORDERLOSSP'
+}
+@ObjectModel: {
+  leadingEntity: {
+    name: 'ZC_ORDERLOSSP'
+  }
+}
+define service ZUI_ORDERLOSSP_O4 provider contracts odata_v4_ui {
+  expose ZC_ORDERLOSSP;
+}

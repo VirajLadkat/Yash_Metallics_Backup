@@ -1,0 +1,11 @@
+{
+  "formatVersion": "1",
+  "header": {
+    "description": "SAP Object Node Type ZDTVEHICLENOCBO",
+    "originalLanguage": "en",
+    "abapLanguageVersion": "cloudDevelopment"
+  },
+  "name": "ZDTVEHICLENOCBO",
+  "sapObjectType": "ZDTVEHICLENOCBO",
+  "rootNode": true
+}

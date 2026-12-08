@@ -1,0 +1,5 @@
+@EndUserText.label: 'Service Definition for MSME Report'
+define service ZSD_MSMEReport {
+  expose ZC_MSMEItems;
+  expose ZC_MSMESupplierSummary as MSMESupplierSummary;
+}

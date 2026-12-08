@@ -1,0 +1,4 @@
+@EndUserText.label: 'service definiton for heat entry'
+define service ZSD_HEATENTRY {
+  expose ZI_Heat_PRD_ORDER;
+}

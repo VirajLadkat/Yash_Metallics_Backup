@@ -1,0 +1,9 @@
+@EndUserText.label: 'Analytical Dashboard Service Definition'
+define service ZSD_ANALYTICALPP {
+  expose ZI_AnalyticalPP1;
+  expose ZI_AnalyticalPP2;
+  expose ZI_AnalyticalPP3;
+  expose ZI_AnalyticalPP4;
+  expose ZI_AnalyticalPP5;
+  expose ZI_AnalyticalPP6;
+}

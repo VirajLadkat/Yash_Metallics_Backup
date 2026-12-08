@@ -1,0 +1,36 @@
+{
+  "formatVersion": "2",
+  "header": {
+    "description": "An SAP Fiori application.",
+    "originalLanguage": "en",
+    "abapLanguageVersion": "cloudDevelopment"
+  },
+  "generalInformation": {
+    "appType": "ui5",
+    "catalogId": "SAP_TC_UI5_REPO_UIAD",
+    "targetMappingTitle": "PRT"
+  },
+  "ui5AppDetails": {
+    "appId": "prttoolsreport"
+  },
+  "navigation": {
+    "targetMappingId": "ZPRTTOOLSREPORT_UI5R_TM",
+    "semanticObject": "zprttoolsreport",
+    "action": "Report",
+    "desktop": true,
+    "tablet": true,
+    "phone": true
+  },
+  "tiles": [
+    {
+      "id": "ZPRTTOOLSREPORT_UI5R_AL",
+      "tileType": "static",
+      "isDefault": true,
+      "standard": {
+        "title": "PRT",
+        "subtitle": "Report",
+        "icon": "sap-icon://document-text"
+      }
+    }
+  ]
+}

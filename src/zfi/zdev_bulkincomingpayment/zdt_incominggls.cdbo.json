@@ -1,0 +1,34 @@
+{
+  "formatVersion": "1",
+  "header": {
+    "description": "Incoming GLs",
+    "originalLanguage": "en",
+    "abapLanguageVersion": "cloudDevelopment"
+  },
+  "generalInformation": {
+    "objectType": "TABL",
+    "objectName": "ZDT_INCOMINGGLS"
+  },
+  "fields": [
+    {
+      "name": "CLIENT",
+      "nature": "general"
+    },
+    {
+      "name": "COMPANYCODE",
+      "nature": "general"
+    },
+    {
+      "name": "INCOMINGGL",
+      "nature": "general"
+    },
+    {
+      "name": "HOUSEBANK",
+      "nature": "general"
+    },
+    {
+      "name": "HOUSEBANKACCOUNT",
+      "nature": "general"
+    }
+  ]
+}

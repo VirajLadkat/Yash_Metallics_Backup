@@ -1,0 +1,35 @@
+{
+  "formatVersion": "2",
+  "header": {
+    "description": "An SAP Fiori application.",
+    "originalLanguage": "en",
+    "abapLanguageVersion": "cloudDevelopment"
+  },
+  "generalInformation": {
+    "appType": "ui5",
+    "catalogId": "SAP_TC_UI5_REPO_UIAD",
+    "targetMappingTitle": "ZMD61"
+  },
+  "ui5AppDetails": {
+    "appId": "zmd61cbo"
+  },
+  "navigation": {
+    "targetMappingId": "UI5R_DA0B7592A9F8DDB5F8070528C44DB08CCA8558CB_TM",
+    "semanticObject": "zmd61",
+    "action": "CBO",
+    "desktop": true,
+    "tablet": true,
+    "phone": true
+  },
+  "tiles": [
+    {
+      "id": "UI5R_DA0B7592A9F8DDB5F8070528C44DB08CCA8558CB_AL",
+      "tileType": "static",
+      "isDefault": true,
+      "standard": {
+        "title": "ZMD61",
+        "subtitle": "CBO"
+      }
+    }
+  ]
+}

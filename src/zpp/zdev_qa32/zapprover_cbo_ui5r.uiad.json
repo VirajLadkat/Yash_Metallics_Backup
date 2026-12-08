@@ -1,0 +1,35 @@
+{
+  "formatVersion": "2",
+  "header": {
+    "description": "An SAP Fiori application.",
+    "originalLanguage": "en",
+    "abapLanguageVersion": "cloudDevelopment"
+  },
+  "generalInformation": {
+    "appType": "ui5",
+    "catalogId": "SAP_TC_UI5_REPO_UIAD",
+    "targetMappingTitle": "QA32 Approver"
+  },
+  "ui5AppDetails": {
+    "appId": "approvercbo"
+  },
+  "navigation": {
+    "targetMappingId": "UI5R_024087229853A4386C3279CD0326B7D9CF707CF5_TM",
+    "semanticObject": "zapprover_cbo",
+    "action": "CBO",
+    "desktop": true,
+    "tablet": true,
+    "phone": true
+  },
+  "tiles": [
+    {
+      "id": "UI5R_024087229853A4386C3279CD0326B7D9CF707CF5_AL",
+      "tileType": "static",
+      "isDefault": true,
+      "standard": {
+        "title": "QA32 Approver",
+        "subtitle": "Custom Business Object"
+      }
+    }
+  ]
+}

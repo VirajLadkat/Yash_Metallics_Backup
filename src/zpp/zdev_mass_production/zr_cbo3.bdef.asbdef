@@ -1,0 +1,47 @@
+managed implementation in class ZBP_R_CBO3 unique;
+strict ( 2 );
+with draft;
+extensible;
+define behavior for ZR_CBO3 alias ZrCbo3
+persistent table ZDT_CBO3
+extensible
+draft table ZDT_CBO3_D
+etag master Lastchangedat
+lock master total etag Lastchangedat
+authorization master( global )
+{
+  field ( readonly )
+   Uiid,
+   Createdat,
+   Createdby,
+   Lastchangedby,
+   Lastchangedat;
+
+  field ( numbering : managed )
+   Uiid;
+
+
+  create;
+  update;
+  delete;
+
+  draft action Activate optimized;
+  draft action Discard;
+  draft action Edit;
+  draft action Resume;
+  draft determine action Prepare;
+
+  mapping for ZDT_CBO3 corresponding extensible
+  {
+    Uiid = UIID;
+    Ordertype = ORDERTYPE;
+    Operation = OPERATION;
+    Operationtext = OPERATIONTEXT;
+    Plant = PLANT;
+    Createdat = CREATEDAT;
+    Createdby = CREATEDBY;
+    Lastchangedby = LASTCHANGEDBY;
+    Lastchangedat = LASTCHANGEDAT;
+  }
+
+}

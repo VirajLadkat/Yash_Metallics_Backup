@@ -1,0 +1,6 @@
+@EndUserText.label: 'ZC_PURCH_OP_I'
+@MappingRole: true
+define role ZC_PURCH_OP_I {
+  grant select on ZC_PURCH_OP_I
+  where INHERITING CONDITIONS FROM ENTITY ZR_PURCH_OP_I REPLACING { ROOT WITH _BaseEntity };
+}

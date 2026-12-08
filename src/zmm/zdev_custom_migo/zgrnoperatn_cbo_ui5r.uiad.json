@@ -1,0 +1,35 @@
+{
+  "formatVersion": "2",
+  "header": {
+    "description": "An SAP Fiori application.",
+    "originalLanguage": "en",
+    "abapLanguageVersion": "cloudDevelopment"
+  },
+  "generalInformation": {
+    "appType": "ui5",
+    "catalogId": "SAP_TC_UI5_REPO_UIAD",
+    "targetMappingTitle": "GRN Purchase Order Operations Data"
+  },
+  "ui5AppDetails": {
+    "appId": "grnpooperationdatacbo"
+  },
+  "navigation": {
+    "targetMappingId": "ZGRNOPERATN_CBO_UI5R_TM",
+    "semanticObject": "grnoperationscbo",
+    "action": "display",
+    "desktop": true,
+    "tablet": true,
+    "phone": true
+  },
+  "tiles": [
+    {
+      "id": "ZGRNOPERATN_CBO_UI5R_AL",
+      "tileType": "static",
+      "isDefault": true,
+      "standard": {
+        "title": "GRN Purchase Order Operations Data",
+        "subtitle": "CBO"
+      }
+    }
+  ]
+}

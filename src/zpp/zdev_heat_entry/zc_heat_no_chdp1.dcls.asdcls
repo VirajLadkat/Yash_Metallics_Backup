@@ -1,0 +1,6 @@
+@EndUserText.label: 'ZC_HEAT_NO_CHDP1'
+@MappingRole: true
+define role ZC_HEAT_NO_CHDP1 {
+  grant select on ZC_HEAT_NO_CHDP1
+  where INHERITING CONDITIONS FROM ENTITY ZR_HEAT_NO_CHDP REPLACING { ROOT WITH _BaseEntity };
+}

@@ -1,0 +1,6 @@
+@EndUserText.label: 'ZR_FORMULA_CBO'
+@MappingRole: true
+define role ZR_FORMULA_CBO {
+  grant select on ZR_FORMULA_CBO
+  where TRUE;
+}

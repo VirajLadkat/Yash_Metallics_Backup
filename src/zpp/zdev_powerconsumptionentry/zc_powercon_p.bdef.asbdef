@@ -1,0 +1,57 @@
+//projection implementation in class ZBP_C_POWERCON_P unique;
+//strict ( 2 );
+//extensible;
+//use draft;
+//use side effects;
+//define behavior for ZC_POWERCON_P alias ZcPowerconP
+//extensible
+//use etag
+//{
+//  use create;
+//  use update;
+//  use delete;
+//
+//
+//
+//  use action Edit;
+//  use action Activate;
+//  use action Discard;
+//  use action Resume;
+//  use action Prepare;
+//
+//
+//}
+
+projection implementation in class ZBP_C_POWERCON_P unique;
+strict ( 2 );
+extensible;
+use draft;
+use side effects;
+
+define behavior for ZC_POWERCON_P alias ZcPowerconP
+extensible
+use etag
+{
+  use create;
+  use update;
+  use delete;
+
+  use action Edit;
+  use action Activate;
+  use action Discard;
+  use action Resume;
+  use action Prepare;
+
+//  " 1. Enable the parent-to-child creation path via draft association
+  use association _Furnaces { create; with draft; }
+}
+
+//" 2. Define the explicit behavior for your child entity target
+define behavior for ZC_POWERCON_C alias ZcPowerconC
+{
+  use update;
+  use delete;
+
+//  " Link back to the parent header projection view
+  use association _Head { with draft; }
+}

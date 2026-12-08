@@ -1,0 +1,68 @@
+managed implementation in class ZBP_R_TRANSPORTCBO unique;
+strict ( 2 );
+with draft;
+extensible;
+define behavior for ZR_TRANSPORTCBO alias ZrTransportcbo
+persistent table ZDT_TRANSPORTCBO
+extensible
+draft table ZDTTRNSPORTCBO_D
+etag master LocalLastChangedAt
+lock master total etag LastChangedAt
+authorization master( global )
+{
+  field ( readonly )
+   UUID,
+   CreatedBy,
+   CreatedAt,
+   LastChangedBy,
+   LastChangedAt,
+   LocalLastChangedAt;
+
+  field ( numbering : managed )
+   UUID;
+
+  field ( mandatory )
+   RouteFrom,
+   RouteTo,
+   Price,
+   PriceBasis;
+
+  create;
+  update;
+  delete;
+
+  determination setDefaults on modify { create; }
+
+  validation validateMandatory  on save { create; update; }
+  validation validatePriceBasis on save { create; field PriceBasis; }
+  validation validateDuplicate  on save { create; field RouteFrom, RouteTo, PriceBasis; }
+
+  draft action Activate optimized;
+  draft action Discard;
+  draft action Edit;
+  draft action Resume;
+  draft determine action Prepare
+  {
+    validation validateMandatory;
+    validation validatePriceBasis;
+    validation validateDuplicate;
+  }
+
+  mapping for ZDT_TRANSPORTCBO corresponding extensible
+  {
+    UUID = UUID;
+    RouteFrom = ROUTE_FROM;
+    RouteTo = ROUTE_TO;
+    Kms = KMS;
+    Price = PRICE;
+    Currency = CURRENCY;
+    PriceBasis = PRICE_BASIS;
+    IsActive = IS_ACTIVE;
+    CreatedBy = CREATED_BY;
+    CreatedAt = CREATED_AT;
+    LastChangedBy = LAST_CHANGED_BY;
+    LastChangedAt = LAST_CHANGED_AT;
+    LocalLastChangedAt = LOCAL_LAST_CHANGED_AT;
+  }
+
+}

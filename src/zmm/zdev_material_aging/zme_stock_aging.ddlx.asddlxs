@@ -1,0 +1,104 @@
+@Metadata.layer: #CUSTOMER
+
+@UI.presentationVariant: [{
+    visualizations: [{ type: #AS_LINEITEM }]
+}]
+
+annotate entity ZC_STOCK_AGING with 
+{
+  @UI.facet: [
+    {
+      id       : 'GENERAL',
+      purpose  : #STANDARD,
+      type     : #IDENTIFICATION_REFERENCE,
+      label    : 'General Information',
+      position : 10
+    }
+  ]
+  
+  @UI.lineItem: [{ position: 10 }]
+  @UI.identification: [{ position: 10 }]
+  @UI.selectionField: [{ element: 'SelectionDate' , position: 10 }]
+  SelectionDate;
+
+  @UI.lineItem: [{ position: 20 }]
+  @UI.identification: [{ position: 20 }]
+  @UI.selectionField: [{ element: 'Product' , position: 20 }]
+  Product;
+  
+  @UI.lineItem: [{ position: 30 }]
+  @UI.identification: [{ position: 30 }]
+  @UI.selectionField: [{ element: 'Plant' , position: 30 }]
+  Plant;
+  
+  @UI.lineItem: [{ position: 40 }]
+  @UI.identification: [{ position: 40 }]
+  @UI.selectionField: [{ element: 'StorageLocation' , position: 40 }]
+  StorageLocation;
+  
+  @UI.lineItem: [{ position: 50 }]
+  @UI.identification: [{ position: 50 }]
+  // FIXED: Changed element from 'Plant' to 'MaterialType'
+  @UI.selectionField: [{ element: 'MaterialType' , position: 50 }] 
+  MaterialType;
+  
+  @UI.lineItem: [{ position: 60 }]
+  @UI.identification: [{ position: 60 }]
+  ProductName;
+  
+  @UI.lineItem: [{ position: 70 }]
+  @UI.identification: [{ position: 70 }]
+  BaseUnit;
+  
+  @UI.lineItem: [{ position: 80 }]
+  @UI.identification: [{ position: 80 }]
+  Currency;
+  
+  @UI.lineItem: [{ position: 90 }]
+  @UI.identification: [{ position: 90 }]
+  Lt30Qty;
+  
+  @UI.lineItem: [{ position: 100 }]
+  @UI.identification: [{ position: 100 }]
+  Lt30Amt;
+  
+  @UI.lineItem: [{ position: 110 }]
+  @UI.identification: [{ position: 110 }]
+  Bt3160Qty;
+  
+  @UI.lineItem: [{ position: 120 }]
+  @UI.identification: [{ position: 120 }]
+  Bt3160Amt;
+  
+  @UI.lineItem: [{ position: 130 }]
+  @UI.identification: [{ position: 130 }]
+  Bt6190Qty;
+  
+  @UI.lineItem: [{ position: 140 }]
+  @UI.identification: [{ position: 140 }]
+  Bt6190Amt;
+  
+  @UI.lineItem: [{ position: 150 }]
+  @UI.identification: [{ position: 150 }]
+  Bt91180Qty;
+  
+  @UI.lineItem: [{ position: 160 }]
+  @UI.identification: [{ position: 160 }]
+  Bt91180Amt;
+  
+  @UI.lineItem: [{ position: 170 }]
+  @UI.identification: [{ position: 170 }]
+  Bt181365Qty;
+  
+  @UI.lineItem: [{ position: 180 }]
+  @UI.identification: [{ position: 180 }]
+  Bt181365Amt;
+  
+  @UI.lineItem: [{ position: 190 }]
+  @UI.identification: [{ position: 190 }]
+  Gt365Qty;
+  
+  @UI.lineItem: [{ position: 200 }]
+  @UI.identification: [{ position: 200 }]
+  Gt365Amt;
+}

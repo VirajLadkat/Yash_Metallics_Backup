@@ -1,0 +1,4 @@
+@EndUserText.label: 'Service Definition for MSME Supplier Debit Credit'
+define service ZSD_MSMESupplierDRCR {
+  expose ZC_MSMESupplierDrCr as SupplierDrCr;
+}

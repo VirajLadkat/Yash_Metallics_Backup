@@ -1,0 +1,58 @@
+{
+  "formatVersion": "1",
+  "header": {
+    "description": "Line Rejection CBO",
+    "originalLanguage": "en",
+    "abapLanguageVersion": "cloudDevelopment"
+  },
+  "generalInformation": {
+    "objectType": "TABL",
+    "objectName": "ZDT_LINEREJ"
+  },
+  "fields": [
+    {
+      "name": "CLIENT",
+      "nature": "general"
+    },
+    {
+      "name": "MANUFACTURINGORDER",
+      "nature": "general"
+    },
+    {
+      "name": "OPERATIONORPHASE",
+      "nature": "general"
+    },
+    {
+      "name": "CONFIRMATIONGROUP",
+      "nature": "general"
+    },
+    {
+      "name": "ORDERCONFIRMATION",
+      "nature": "general"
+    },
+    {
+      "name": "TOTALWEIGHT",
+      "nature": "general"
+    },
+    {
+      "name": "MATERIALDOCUMENT",
+      "nature": "general"
+    },
+    {
+      "name": "CREATEDAT",
+      "nature": "general"
+    },
+    {
+      "name": "CREATEDBY",
+      "nature": "general"
+    },
+    {
+      "name": "LASTCHANGEDBY",
+      "nature": "general"
+    },
+    {
+      "name": "LASTCHANGEDAT",
+      "nature": "general"
+    }
+  ]
+}

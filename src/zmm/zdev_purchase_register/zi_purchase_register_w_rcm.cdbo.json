@@ -1,0 +1,162 @@
+{
+  "formatVersion": "1",
+  "header": {
+    "description": "ZI_PURCHASE_REGISTER_W_RCM CDBO",
+    "originalLanguage": "en",
+    "abapLanguageVersion": "cloudDevelopment"
+  },
+  "generalInformation": {
+    "objectType": "DDLS",
+    "objectName": "ZI_PURCHASE_REGISTER_W_RCM"
+  },
+  "fields": [
+    {
+      "name": "COMPANYCODE",
+      "nature": "general"
+    },
+    {
+      "name": "ACCOUNTINGDOCUMENT",
+      "nature": "general"
+    },
+    {
+      "name": "FISCALYEAR",
+      "nature": "general"
+    },
+    {
+      "name": "ACCOUNTINGDOCUMENTITEM",
+      "nature": "general"
+    },
+    {
+      "name": "FINANCIALACCOUNTTYPE",
+      "nature": "general"
+    },
+    {
+      "name": "ORIGINALREFERENCEDOCUMENT",
+      "nature": "general"
+    },
+    {
+      "name": "MIRODOCTYPE",
+      "nature": "general"
+    },
+    {
+      "name": "MIRODATE",
+      "nature": "general"
+    },
+    {
+      "name": "PAYMENTDATE",
+      "nature": "general"
+    },
+    {
+      "name": "PARTYBILLDATE",
+      "nature": "general"
+    },
+    {
+      "name": "PROFITCENTER",
+      "nature": "general"
+    },
+    {
+      "name": "BUSINESSPLACE",
+      "nature": "general"
+    },
+    {
+      "name": "PRODUCT",
+      "nature": "general"
+    },
+    {
+      "name": "PRODUCTDESCRIPTION",
+      "nature": "general"
+    },
+    {
+      "name": "BASEUNIT",
+      "nature": "general"
+    },
+    {
+      "name": "QUANTITY",
+      "nature": "general"
+    },
+    {
+      "name": "CLEARINGACCOUNTINGDOCUMENT",
+      "nature": "general"
+    },
+    {
+      "name": "PLANT",
+      "nature": "general"
+    },
+    {
+      "name": "SUPPLIER",
+      "nature": "general"
+    },
+    {
+      "name": "SUPPLIERNAME",
+      "nature": "general"
+    },
+    {
+      "name": "BUSINESSPARTNERPANNUMBER",
+      "nature": "general"
+    },
+    {
+      "name": "TAXNUMBER3",
+      "nature": "general"
+    },
+    {
+      "name": "NARRATION",
+      "nature": "general"
+    },
+    {
+      "name": "WITHHOLDINGTAXCOD_NAME",
+      "nature": "general"
+    },
+    {
+      "name": "TAXITEMGROUP",
+      "nature": "general"
+    },
+    {
+      "name": "TAXCODE",
+      "nature": "general"
+    },
+    {
+      "name": "TRANSACTIONTYPEDETERMINATION",
+      "nature": "general"
+    },
+    {
+      "name": "TRANSACTIONCURRENCY",
+      "nature": "general"
+    },
+    {
+      "name": "WITHHOLDINGTAXCODE",
+      "nature": "general"
+    },
+    {
+      "name": "WITHHOLDINGTAXTYPE",
+      "nature": "general"
+    },
+    {
+      "name": "WITHHOLDINGTAXPERCENT",
+      "nature": "general"
+    },
+    {
+      "name": "CONDITIONRATERATIO",
+      "nature": "general"
+    },
+    {
+      "name": "ABSOLUTEAMOUNTINTRANSACCRCY",
+      "nature": "general"
+    },
+    {
+      "name": "AMOUNTINTRANSACTIONCURRENCY",
+      "nature": "general"
+    },
+    {
+      "name": "GLACCOUNT",
+      "nature": "general"
+    },
+    {
+      "name": "GLACCOUNTLONGNAME",
+      "nature": "general"
+    },
+    {
+      "name": "IN_HSNORSACCODE",
+      "nature": "general"
+    }
+  ]
+}

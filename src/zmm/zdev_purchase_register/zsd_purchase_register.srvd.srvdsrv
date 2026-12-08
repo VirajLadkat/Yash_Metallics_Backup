@@ -1,0 +1,7 @@
+@EndUserText.label: 'ZSD_PURCHASE_REGISTER service definition'
+define service ZSD_PURCHASE_REGISTER {
+  expose ZI_PURCHASE_REGISTER_TAX_BASE;
+  expose ZI_PURCHASE_REGISTER_WO_PO;
+  expose ZI_PURCHASE_REGISTER_W_RCM;
+  expose ZI_PR_GRN_GLACCOUNTS;
+}

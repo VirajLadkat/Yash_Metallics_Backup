@@ -1,0 +1,11 @@
+@EndUserText: {
+  label: 'Service Definition for ZC_DISPATCH_CBO'
+}
+@ObjectModel: {
+  leadingEntity: {
+    name: 'ZC_DISPATCH_CBO'
+  }
+}
+define service ZUI_DISPATCH_CBO_O4 provider contracts odata_v4_ui {
+  expose ZC_DISPATCH_CBO;
+}

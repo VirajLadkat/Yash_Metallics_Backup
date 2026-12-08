@@ -1,0 +1,15 @@
+@EndUserText: {
+  label: 'Service Definition for ZC_MELTINGPRODORDER_CONF'
+}
+@ObjectModel: {
+  leadingEntity: {
+    name: 'ZC_MELTINGPRODORDER_CONF'
+  }
+}
+define service ZUI_MELTINGPRODORDER_CONF_O4
+  provider contracts odata_v4_ui {
+  expose ZC_MELTINGPRODORDER_CONF;
+  expose I_WorkCenter             as WorkCenter;
+  expose ZC_PRODUCTIONORDER_HDR   as productionOrderData;
+  expose ZC_ZCO11NHEATNOLOGIC;
+}

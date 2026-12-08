@@ -1,0 +1,48 @@
+managed implementation in class ZBP_R_HEAT_USR_DTL unique;
+strict ( 2 );
+with draft;
+extensible;
+define behavior for ZR_HEAT_USR_DTL alias ZrHeatUsrDtl
+persistent table ZDT_HEAT_USR_DTL
+extensible
+draft table ZDTHEAT_USR_DT_D
+etag master Lastchangedat
+lock master total etag Lastchangedat
+authorization master( global )
+{
+  field ( mandatory : create )
+   User1,
+   Plant;
+
+  field ( readonly )
+   Createdat,
+   Createdby,
+   Lastchangedby,
+   Lastchangedat;
+
+  field ( readonly : update )
+   User1,
+   Plant;
+
+
+  create;
+  update;
+  delete;
+
+  draft action Activate optimized;
+  draft action Discard;
+  draft action Edit;
+  draft action Resume;
+  draft determine action Prepare;
+
+  mapping for ZDT_HEAT_USR_DTL corresponding extensible
+  {
+    User1 = USER1;
+    Plant = PLANT;
+    Createdat = CREATEDAT;
+    Createdby = CREATEDBY;
+    Lastchangedby = LASTCHANGEDBY;
+    Lastchangedat = LASTCHANGEDAT;
+  }
+
+}

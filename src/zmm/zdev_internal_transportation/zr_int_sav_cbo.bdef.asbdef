@@ -1,0 +1,67 @@
+managed implementation in class ZBP_R_INT_SAV_CBO unique;
+strict ( 2 );
+extensible;
+define behavior for ZR_INT_SAV_CBO alias ZrIntSavCbo
+with unmanaged save with full data
+extensible
+etag master LocalLastChangedAt
+lock master
+authorization master( global )
+{
+  field ( readonly )
+   UUID,
+   TransportDocNo,
+   CreatedOn,
+   CreatedBy,
+   CreatedAt,
+   LastChangedBy,
+   LastChangedAt,
+   LocalLastChangedAt;
+
+  field ( numbering : managed )
+   UUID;
+
+  field ( mandatory : create )
+   DocIndicator,
+   DocumentItem,
+   RouteFrom,
+   RouteTo,
+   Price,
+   PriceBasis;
+
+  create;
+  update;
+  delete;
+
+  validation validateDuplicate on save { create; }
+
+  mapping for ZDT_INT_SAV_CBO corresponding extensible
+  {
+    UUID = UUID;
+    TransportDocNo = TRANSPORT_DOC_NO;
+    DocIndicator = DOC_INDICATOR;
+    DocumentNo  = DOCUMENT_NO ;
+    DocumentYear  = DOCUMENT_YEAR;
+    DocumentItem = DOCUMENT_ITEM;
+    Material = MATERIAL;
+    Quantity = QUANTITY;
+    QuantityUnit = QUANTITY_UNIT;
+    RouteUUID = ROUTE_UUID;
+    RouteFrom = ROUTE_FROM;
+    RouteTo = ROUTE_TO;
+    vehicleno = VEHICLENO ;
+    Supplier = SUPPLIER ;
+    Kms = KMS;
+    Price = PRICE;
+    Currency = CURRENCY;
+    PriceBasis = PRICE_BASIS;
+    TotalAmount = TOTAL_AMOUNT;
+    CreatedOn = CREATED_ON;
+    CreatedBy = CREATED_BY;
+    CreatedAt = CREATED_AT;
+    LastChangedBy = LAST_CHANGED_BY;
+    LastChangedAt = LAST_CHANGED_AT;
+    LocalLastChangedAt = LOCAL_LAST_CHANGED_AT;
+  }
+
+}

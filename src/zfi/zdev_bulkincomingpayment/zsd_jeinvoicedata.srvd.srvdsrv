@@ -1,0 +1,5 @@
+@EndUserText.label: 'Service Deginition for Journal entry invoice data'
+define service ZSD_JEInvoiceData {
+  expose ZC_JECLR_DATA   as journalentryData;
+  expose ZC_INVOICEITEMS as invoiceitems;
+}

@@ -1,0 +1,6 @@
+@EndUserText.label: 'ZC_GATEPRSN_TMG'
+@MappingRole: true
+define role ZC_GATEPRSN_TMG {
+  grant select on ZC_GATEPRSN_TMG
+  where INHERITING CONDITIONS FROM ENTITY ZR_GATEPRSN_TMG REPLACING { ROOT WITH _BaseEntity };
+}

@@ -1,0 +1,6 @@
+@EndUserText.label: 'Service Definiton for Internal Subcon Tracking Saved CBO'
+define service ZSD_DISP_CBO {
+  expose ZC_DISPMEMO_CBO as DispMemo;
+  expose ZC_DISPMEMO_ITM as DispMemoItem;
+  expose ZC_DISPMEMO_PRC as DispMemoProcess;
+}

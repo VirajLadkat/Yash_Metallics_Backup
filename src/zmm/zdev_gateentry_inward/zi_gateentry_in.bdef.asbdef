@@ -1,0 +1,277 @@
+//managed implementation in class zbp_i_gateentry_in unique;
+//strict ( 2 );
+//with draft;
+//
+//define behavior for ZI_GATEENTRY_IN alias GateEntryIn
+//persistent table zdt_gateentry_in
+//draft table zdtgateentr_d
+//lock master total etag Locallastchangedat
+//authorization master ( instance )
+//etag master Locallastchangedat
+//{
+//  create ( authorization : global );
+//  update;
+//  delete;
+//
+//  field ( mandatory : create ) Gateentrynumber;
+//  field ( readonly : update )  Gateentrynumber;
+//
+//  association _Item    { create; with draft; }
+//  association _Component { create; with draft; }
+//
+//  draft action Activate optimized;
+//  draft action Discard;
+//  draft action Edit;
+//  draft action Resume;
+//  draft determine action Prepare;
+//
+//  mapping for zdt_gateentry_in corresponding
+//  {
+//    Gateentrynumber          = gateentrynumber;
+//    Purchaseorder            = purchaseorder;
+//    Dcnumber                 = dcnumber;
+//    Plant                    = plant;
+//    Suppliername             = suppliername;
+//    Gatenumber               = gatenumber;
+//    Shift                    = shift;
+//    Gateentrydate            = gateentrydate;
+//    Gateentrytime            = gateentrytime;
+//    Gateperson               = gateperson;
+//    Challandate              = challandate;
+//    Pucvalidity              = pucvalidity;
+//    Drivername               = drivername;
+//    Transportername          = transportername;
+//    Supplierinvoicenumber    = supplierinvoicenumber;
+//    Supplierinvoicedate      = supplierinvoicedate;
+//    Transporterinvoicenumber = transporterinvoicenumber;
+//    Insurancevalidity        = insurancevalidity;
+//    Drivermobilenumber       = drivermobilenumber;
+//    Vehicletype              = vehicletype;
+//    Ewaybillnumber           = ewaybillnumber;
+//    Ewaybilldate             = ewaybilldate;
+//    Einvoicenumber           = einvoicenumber;
+//    Einvoicedate             = einvoicedate;
+//    Modeoftransport          = modeoftransport;
+//    Fromdestination          = fromdestination;
+//    Vehiclenumber            = vehiclenumber;
+//    Createdby                = createdby;
+//    Createdat                = createdat;
+//    Lastchangedby            = lastchangedby;
+//    Lastchangedat            = lastchangedat;
+//    Locallastchangedat       = locallastchangedat;
+//  }
+//}
+//
+//define behavior for ZI_GTENTRY_ITEM alias GateEntryItem
+//persistent table zdt_gtentry_item
+//draft table zdtgtentryit_d
+//lock dependent by _Head
+//authorization dependent by _Head
+//etag master Lastchangedat
+//{
+//  update;
+//  delete;
+//
+//  field ( readonly ) Gateentrynumber, Poitem;
+//
+//  association _Head { with draft; }
+//
+//  mapping for zdt_gtentry_item corresponding
+//  {
+//    Gateentrynumber      = gateentrynumber;
+//    Poitem               = poitem;
+//    Purchaseorder        = purchaseorder;
+//    Purchaseordertype    = purchaseordertype;
+//    Material             = material;
+//    Materialdescription  = materialdescription;
+//    Podate               = podate;
+//    Quantityunit         = quantityunit;
+//    Poquantity           = poquantity;
+//    Scheduledquantity    = scheduledquantity;
+//    Invoicequantity      = invoicequantity;
+//    Balancequantity      = balancequantity;
+//    Receivedquantity     = receivedquantity;
+//    Unitprice            = unitprice;
+//    Total                = total;
+//    Componentissuenumber = componentissuenumber;
+//    Createdby            = createdby;
+//    Createdat            = createdat;
+//    Lastchangedby        = lastchangedby;
+//    Lastchangedat        = lastchangedat;
+//    Locallastchangedat   = locallastchangedat;
+//  }
+//}
+//
+//define behavior for ZI_GTNTRY_CMPNT alias GateEntryComponent
+//persistent table zdt_gtntry_cmpnt
+//draft table zdtgtntrycpn_d
+//lock dependent by _Head
+//authorization dependent by _Head
+//etag master Lastchangedat
+//{
+//  update;
+//  delete;
+//
+//  field ( readonly ) Indexno, Gateentrynumber, Componentcode;
+//
+//  association _Head { with draft; }
+//
+//  mapping for zdt_gtntry_cmpnt corresponding
+//  {
+//    Indexno                  = indexno;
+//    Gateentrynumber          = gateentrynumber;
+//    Componentcode            = componentcode;
+//    Componentname            = componentname;
+//    Componentquantity        = componentquantity;
+//    Unitofmeasure            = unitofmeasure;
+//    Componentissuenumber     = componentissuenumber;
+//    Componentissueitemnumber = componentissueitemnumber;
+//    Createdby                = createdby;
+//    Createdat                = createdat;
+//    Lastchangedby            = lastchangedby;
+//    Lastchangedat            = lastchangedat;
+//    Locallastchangedat       = locallastchangedat;
+//  }
+//}
+
+managed implementation in class zbp_i_gateentry_in unique;
+strict ( 2 );
+with draft;
+
+define behavior for ZI_GATEENTRY_IN alias GateEntryIn
+persistent table zdt_gateentry_in
+draft table zdtgateentr_d
+lock master total etag Locallastchangedat
+authorization master ( instance )
+etag master Locallastchangedat
+{
+  create ( authorization : global );
+  update;
+  delete;
+
+  // Key = Gate Entry + PO (one header row per PO)
+  field ( mandatory : create ) Gateentrynumber, Purchaseorder;
+  field ( readonly : update )  Gateentrynumber, Purchaseorder;
+
+  association _Item    { create; with draft; }
+  association _Component { create; with draft; }
+
+  draft action Activate optimized;
+  draft action Discard;
+  draft action Edit;
+  draft action Resume;
+  draft determine action Prepare;
+
+  mapping for zdt_gateentry_in corresponding
+  {
+    Gateentrynumber          = gateentrynumber;
+    Purchaseorder            = purchaseorder;
+    Dcnumber                 = dcnumber;
+    Plant                    = plant;
+    Suppliername             = suppliername;
+    Gatenumber               = gatenumber;
+    Shift                    = shift;
+    Gateentrydate            = gateentrydate;
+    Gateentrytime            = gateentrytime;
+    Gateperson               = gateperson;
+    Challandate              = challandate;
+    Pucvalidity              = pucvalidity;
+    Drivername               = drivername;
+    Transportername          = transportername;
+    Supplierinvoicenumber    = supplierinvoicenumber;
+    DeliveryNote             = deliverynote;
+    Supplierinvoicedate      = supplierinvoicedate;
+    Transporterinvoicenumber = transporterinvoicenumber;
+    Insurancevalidity        = insurancevalidity;
+    Drivermobilenumber       = drivermobilenumber;
+    Vehicletype              = vehicletype;
+    Ewaybillnumber           = ewaybillnumber;
+    Ewaybilldate             = ewaybilldate;
+    Einvoicenumber           = einvoicenumber;
+    Einvoicedate             = einvoicedate;
+    Modeoftransport          = modeoftransport;
+    Fromdestination          = fromdestination;
+    Vehiclenumber            = vehiclenumber;
+    Createdby                = createdby;
+    Createdat                = createdat;
+    Lastchangedby            = lastchangedby;
+    Lastchangedat            = lastchangedat;
+    Locallastchangedat       = locallastchangedat;
+  }
+}
+
+define behavior for ZI_GTENTRY_ITEM alias GateEntryItem
+persistent table zdt_gtentry_item
+draft table zdtgtentryit_d
+lock dependent by _Head
+authorization dependent by _Head
+etag master Lastchangedat
+{
+  update;
+  delete;
+
+  field ( readonly ) Gateentrynumber, Purchaseorder, Poitem, Scheduleline;
+
+  association _Head { with draft; }
+
+  mapping for zdt_gtentry_item corresponding
+  {
+    Gateentrynumber      = gateentrynumber;
+    Poitem               = poitem;
+    Scheduleline         = scheduleline;
+    Purchaseorder        = purchaseorder;
+    Purchaseordertype    = purchaseordertype;
+    Material             = material;
+    Materialdescription  = materialdescription;
+    Podate               = podate;
+    Quantityunit         = quantityunit;
+    Poquantity           = poquantity;
+    Scheduledquantity    = scheduledquantity;
+    Invoicequantity      = invoicequantity;
+    Balancequantity      = balancequantity;
+    Receivedquantity     = receivedquantity;
+    Unitprice            = unitprice;
+    Total                = total;
+    Componentissuenumber = componentissuenumber;
+    Createdby            = createdby;
+    Createdat            = createdat;
+    Lastchangedby        = lastchangedby;
+    Lastchangedat        = lastchangedat;
+    Locallastchangedat   = locallastchangedat;
+  }
+}
+
+define behavior for ZI_GTNTRY_CMPNT alias GateEntryComponent
+persistent table zdt_gtntry_cmpnt
+draft table zdtgtntrycpn_d
+lock dependent by _Head
+authorization dependent by _Head
+etag master Lastchangedat
+{
+  update;
+  delete;
+
+  // Purchaseorder links the component to its header row (parent association)
+  field ( readonly ) Indexno, Gateentrynumber, Componentcode, Purchaseorder;
+
+  association _Head { with draft; }
+
+  mapping for zdt_gtntry_cmpnt corresponding
+  {
+    Indexno                  = indexno;
+    Gateentrynumber          = gateentrynumber;
+    Componentcode            = componentcode;
+    Purchaseorder            = purchaseorder;
+    Poitem                   = poitem;
+    Componentname            = componentname;
+    Componentquantity        = componentquantity;
+    Unitofmeasure            = unitofmeasure;
+    Componentissuenumber     = componentissuenumber;
+    Componentissueitemnumber = componentissueitemnumber;
+    Createdby                = createdby;
+    Createdat                = createdat;
+    Lastchangedby            = lastchangedby;
+    Lastchangedat            = lastchangedat;
+    Locallastchangedat       = locallastchangedat;
+  }
+}

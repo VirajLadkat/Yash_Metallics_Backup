@@ -1,0 +1,88 @@
+@Metadata.layer: #CUSTOMER
+@UI.headerInfo:
+{
+  typeName       : 'Heat No Header',
+  typeNamePlural : 'Heat No Headers',
+  title          : { type: #STANDARD, value: 'Serialno1' },
+  description    : { type: #STANDARD, value: 'Serialno1' }
+}
+annotate entity ZC_HEATNODETAIL with
+{
+
+  @UI.facet: [
+    {
+      id       : 'HeaderInfo',
+      type     : #IDENTIFICATION_REFERENCE,
+      label    : 'Heat No',
+      position : 10
+    },
+    {
+      id            : 'heatnocomp',
+      type          : #LINEITEM_REFERENCE,
+      label         : 'Heat No Component',
+      position      : 20,
+      targetElement : '_Heatnocomponent'
+    }
+  ]
+
+  @UI.identification: [{ position: 10, label: 'Header ID' }]
+  @UI.lineItem: [{ position: 10, label: 'Header ID' }]
+  Headerid;
+
+  @UI.identification: [{ position: 20, label: 'Production Order No' }]
+  @UI.lineItem: [{ position: 20, label: 'Production Order No' }]
+  Productionorderno1;
+
+  @UI.identification: [{ position: 30, label: 'Date' }]
+  @UI.lineItem: [{ position: 30, label: 'Date' }]
+  Date1;
+
+  @UI.identification: [{ position: 40, label: 'Plant' }]
+  @UI.lineItem: [{ position: 40, label: 'Plant' }]
+  Plant1;
+
+  @UI.identification: [{ position: 50, label: 'Material' }]
+  @UI.lineItem: [{ position: 50, label: 'Material' }]
+  Material1;
+
+  @UI.identification: [{ position: 60, label: 'Material Description' }]
+  @UI.lineItem: [{ position: 60, label: 'Material Description' }]
+  Materialdesc1;
+
+  @UI.identification: [{ position: 70, label: 'Heat Quantity' }]
+  @UI.lineItem: [{ position: 70, label: 'Heat Quantity' }]
+  Heatqty1;
+
+  @UI.identification: [{ position: 80, label: 'Unit' }]
+  @UI.lineItem: [{ position: 80, label: 'Unit' }]
+  Units1;
+
+  @UI.identification: [{ position: 90, label: 'No Of Heat' }]
+  @UI.lineItem: [{ position: 90, label: 'No Of Heat' }]
+  Noofheat1;
+
+  @UI.identification: [{ position: 100, label: 'Heat Number' }]
+  @UI.lineItem: [{ position: 100, label: 'Heat Number' }]
+  Heatno1;
+
+  @UI.identification: [{ position: 110, label: 'User' }]
+  @UI.lineItem: [{ position: 110, label: 'User' }]
+  User1;
+
+  @UI.identification: [{ position: 120, label: 'Time' }]
+  @UI.lineItem: [{ position: 120, label: 'Time' }]
+  Time1;
+
+  @UI.identification: [{ position: 130, label: 'Serial Number' }]
+  @UI.lineItem: [{ position: 130, label: 'Serial Number' }]
+  Serialno1;
+
+  @UI.identification: [{ position: 140, label: 'Heat Unit Consumption' }]
+  @UI.lineItem: [{ position: 140, label: 'Heat Unit Consumption' }]
+  Heatunitconsumption1;
+
+  @UI.identification: [{ position: 150, label: 'Shift' }]
+  @UI.lineItem: [{ position: 150, label: 'Shift' }]
+  Shift1;
+
+}

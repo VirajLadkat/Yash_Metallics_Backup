@@ -1,0 +1,6 @@
+@EndUserText.label: 'ZR_PLANTFURNACE'
+@MappingRole: true
+define role ZR_PLANTFURNACE {
+  grant select on ZR_PLANTFURNACE
+  where TRUE;
+}

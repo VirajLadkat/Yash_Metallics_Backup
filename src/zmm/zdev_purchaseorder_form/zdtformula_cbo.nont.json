@@ -1,0 +1,11 @@
+{
+  "formatVersion": "1",
+  "header": {
+    "description": "SAP Object Node Type ZDTFORMULA_CBO",
+    "originalLanguage": "en",
+    "abapLanguageVersion": "cloudDevelopment"
+  },
+  "name": "ZDTFORMULA_CBO",
+  "sapObjectType": "ZDTFORMULA_CBO",
+  "rootNode": true
+}

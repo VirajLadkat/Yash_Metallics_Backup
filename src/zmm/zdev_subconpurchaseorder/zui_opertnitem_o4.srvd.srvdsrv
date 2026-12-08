@@ -1,0 +1,11 @@
+@EndUserText: {
+  label: 'Service Definition for ZC_OPERTNITEM'
+}
+@ObjectModel: {
+  leadingEntity: {
+    name: 'ZC_OPERTNITEM'
+  }
+}
+define service ZUI_OPERTNITEM_O4 provider contracts odata_v4_ui {
+  expose ZC_OPERTNITEM;
+}

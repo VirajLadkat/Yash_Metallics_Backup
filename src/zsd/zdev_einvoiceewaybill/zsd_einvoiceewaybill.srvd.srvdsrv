@@ -1,0 +1,11 @@
+@EndUserText.label: 'Service Definition for E Invoice EWay bill'
+define service ZSD_EInvoiceewayBill {
+  expose ZI_BillingDocuments;
+  expose ZI_OutbDeliveryData;
+  expose I_Plant;
+  expose I_CompanyCode;
+  expose ZI_InvoiceItemDetails    as InvoiceItemDetails;
+  expose ZC_PLANTGSTDATA          as PlantGstData;
+  expose ZI_OUTBDELIVERYITEM_DATA;
+  expose I_Customer;
+}

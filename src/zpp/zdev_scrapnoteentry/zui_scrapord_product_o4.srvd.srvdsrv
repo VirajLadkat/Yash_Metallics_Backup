@@ -1,0 +1,12 @@
+@EndUserText: {
+  label: 'Service Definition for ZC_SCRAPORD_PRODUCT'
+}
+@ObjectModel: {
+  leadingEntity: {
+    name: 'ZC_SCRAPORD_PRODUCT'
+  }
+}
+define service ZUI_SCRAPORD_PRODUCT_O4
+  provider contracts odata_v4_ui {
+  expose ZC_SCRAPORD_PRODUCT as ProductHelp;
+}

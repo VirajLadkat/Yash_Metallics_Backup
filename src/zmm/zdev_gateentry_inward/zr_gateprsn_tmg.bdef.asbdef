@@ -1,0 +1,50 @@
+managed implementation in class ZBP_R_GATEPRSN_TMG unique;
+strict ( 2 );
+with draft;
+extensible;
+define behavior for ZR_GATEPRSN_TMG alias ZrGateprsnTmg
+persistent table ZDT_GATEPRSN_TMG
+extensible
+draft table ZDTGTEPRSN_TMG_D
+etag master Lastchangedat
+lock master total etag Locallastchangedat
+authorization master( global )
+{
+  field ( mandatory : create )
+   Plant,
+   Gatepersonname;
+
+  field ( readonly )
+   Createdby,
+   Createdat,
+   Lastchangedby,
+   Lastchangedat,
+   Locallastchangedat;
+
+  field ( readonly : update )
+   Plant,
+   Gatepersonname;
+
+
+  create;
+  update;
+  delete;
+
+  draft action Activate optimized;
+  draft action Discard;
+  draft action Edit;
+  draft action Resume;
+  draft determine action Prepare;
+
+  mapping for ZDT_GATEPRSN_TMG corresponding extensible
+  {
+    Plant = PLANT;
+    Gatepersonname = GATEPERSONNAME;
+    Createdby = CREATEDBY;
+    Createdat = CREATEDAT;
+    Lastchangedby = LASTCHANGEDBY;
+    Lastchangedat = LASTCHANGEDAT;
+    Locallastchangedat = LOCALLASTCHANGEDAT;
+  }
+
+}

@@ -1,0 +1,60 @@
+managed implementation in class ZBP_R_ORDERLOSSP unique;
+strict ( 2 );
+with draft;
+extensible;
+define behavior for ZR_ORDERLOSSP alias ZrOrderlossp
+persistent table ZDT_ORDERLOSSP
+extensible
+draft table ZORDERLOSSP_D
+etag master Locallastchangedat
+lock master total etag Locallastchangedat
+authorization master( global )
+{
+  field ( mandatory : create )
+   Productionorderno1,
+   Operationno,
+   Workcenter;
+
+  field ( readonly )
+   UUID,
+   Createdat,
+   Createdby,
+   Lastchangedby,
+   Lastchangedat,
+   Locallastchangedat;
+
+  field ( numbering : managed )
+   UUID;
+
+  field ( readonly : update )
+   Productionorderno1,
+   Operationno,
+   Workcenter;
+
+
+  create;
+  update;
+  delete;
+
+  draft action Activate optimized;
+  draft action Discard;
+  draft action Edit;
+  draft action Resume;
+  draft determine action Prepare;
+
+  mapping for ZDT_ORDERLOSSP corresponding extensible
+  {
+    UUID = UUID;
+    Productionorderno1 = PRODUCTIONORDERNO1;
+    Operationno = OPERATIONNO;
+    Workcenter = WORKCENTER;
+    Confirmationno = CONFIRMATIONNO;
+    Confirmationgroup = CONFIRMATIONGROUP;
+    Createdat = CREATEDAT;
+    Createdby = CREATEDBY;
+    Lastchangedby = LASTCHANGEDBY;
+    Lastchangedat = LASTCHANGEDAT;
+    Locallastchangedat = LOCALLASTCHANGEDAT;
+  }
+
+}

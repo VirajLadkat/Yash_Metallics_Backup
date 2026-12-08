@@ -1,0 +1,4 @@
+@EndUserText.label: 'Service Definition fro credit note cds'
+define service ZUI_CREDIT_NOTE_O4 {
+  expose ZI_CREDIT_NOTE;
+}

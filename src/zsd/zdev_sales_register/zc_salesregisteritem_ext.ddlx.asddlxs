@@ -1,0 +1,505 @@
+@Metadata.layer: #CUSTOMER
+
+@UI.presentationVariant: [{
+    visualizations: [{ type: #AS_LINEITEM }],
+    qualifier: 'default'
+}]
+
+@UI.headerInfo: {
+    typeName: 'Sales Register',
+    typeNamePlural: 'Sales Register Items',
+    title: {
+        value: 'BillingDocument',
+        type: #STANDARD
+    },
+    description: {
+        value: 'BillingDocumentItem'
+    }
+}
+//
+//annotate entity ZC_SalesRegisterItem
+//    with 
+//{
+//    @EndUserText.label: 'Distribution Channel'
+//    @UI.lineItem: [{ position: 10 }]
+//    @UI.identification: [{ position: 10 }]
+//    Distribution_channel;
+//
+//    @EndUserText.label: 'Division'
+//    @UI.lineItem: [{ position: 20 }]
+//    @UI.identification: [{ position: 20 }]
+//    Division;
+//
+//    @EndUserText.label: 'Sales Order No.'
+//    @UI.lineItem: [{ position: 30 }]
+//    @UI.identification: [{ position: 30 }]
+//    SalesOrderNumber;
+//
+//    @EndUserText.label: 'Delivery No.'
+//    @UI.lineItem: [{ position: 40 }]
+//    @UI.identification: [{ position: 40 }]
+//    DeliveryNumber;
+//
+//    @EndUserText.label: 'Inv No.'
+//    @UI.lineItem: [{ position: 50 }]
+//    @UI.identification: [{ position: 50 }]
+//    BillingDocument;
+//
+//    @EndUserText.label: 'Doc.Type'
+//    @UI.lineItem: [{ position: 60 }]
+//    @UI.identification: [{ position: 60 }]
+//    DocumentType;
+//
+//    @EndUserText.label: 'Inv Date'
+//    @UI.lineItem: [{ position: 70 }]
+//    @UI.identification: [{ position: 70 }]
+//    Creationdate;
+//
+//    @EndUserText.label: 'Generation Date'
+//    @UI.lineItem: [{ position: 80 }]
+//    @UI.identification: [{ position: 80 }]
+//    GenerationDate;
+//
+//    @EndUserText.label: 'Gate Outward No.'
+//    @UI.lineItem: [{ position: 90 }]
+//    @UI.identification: [{ position: 90 }]
+//    gateoutno;
+//
+//    @EndUserText.label: 'Gate Outward Date'
+//    @UI.lineItem: [{ position: 100 }]
+//    @UI.identification: [{ position: 100 }]
+//    gateoutdate;
+//
+//    @EndUserText.label: 'Customer Name'
+//    @UI.lineItem: [{ position: 110 }]
+//    @UI.identification: [{ position: 110 }]
+//    Customer_name;
+//
+//    @EndUserText.label: 'Group Name'
+//    @UI.lineItem: [{ position: 120 }]
+//    @UI.identification: [{ position: 120 }]
+//    CustomerGroupCode;
+//
+//    @EndUserText.label: 'Plant Code'
+//    @UI.lineItem: [{ position: 130 }]
+//    @UI.identification: [{ position: 130 }]
+//    PlantCode;
+//
+//    @EndUserText.label: 'Vendor Code'
+//    @UI.lineItem: [{ position: 140 }]
+//    @UI.identification: [{ position: 140 }]
+//    VendorCode;
+//
+//    @EndUserText.label: 'Customer Po. No.'
+//    @UI.lineItem: [{ position: 150 }]
+//    @UI.identification: [{ position: 150 }]
+//    CustomerPONumber;
+//
+//    @EndUserText.label: 'GSTIN'
+//    @UI.lineItem: [{ position: 160 }]
+//    @UI.identification: [{ position: 160 }]
+//    GSTIN;
+//
+//    @EndUserText.label: 'Invoice Item Number'
+//    @UI.lineItem: [{ position: 161 }]
+//    @UI.identification: [{ position: 161 }]
+//    BillingDocumentItem;
+//
+//    @EndUserText.label: 'Description'
+//    @UI.lineItem: [{ position: 170 }]
+//    @UI.identification: [{ position: 170 }]
+//    ItemDescription;
+//
+//    @EndUserText.label: 'Part No.'
+//    @UI.lineItem: [{ position: 180 }]
+//    @UI.identification: [{ position: 180 }]
+//    PartNumber;
+//
+//    @EndUserText.label: 'Weight'
+//    @UI.lineItem: [{ position: 190 }]
+//    @UI.identification: [{ position: 190 }]
+//    Weight;
+//
+//    @EndUserText.label: 'Quantity'
+//    @UI.lineItem: [{ position: 200 }]
+//    @UI.identification: [{ position: 200 }]
+//    Quantity;
+//
+//    @EndUserText.label: 'Total Wt.'
+//    @UI.lineItem: [{ position: 210 }]
+//    @UI.identification: [{ position: 210 }]
+//    TotalWeight;
+//
+//    @EndUserText.label: 'Rate'
+//    @UI.lineItem: [{ position: 220 }]
+//    @UI.identification: [{ position: 220 }]
+//    BasicRate;
+//
+//    @EndUserText.label: 'Unit'
+//    @UI.lineItem: [{ position: 230 }]
+//    @UI.identification: [{ position: 230 }]
+//    Unit;
+//
+//    @EndUserText.label: 'Basic Amount'
+//    @UI.lineItem: [{ position: 240 }]
+//    @UI.identification: [{ position: 240 }]
+//    BasicAmount;
+//
+//    @EndUserText.label: 'Asse. Amount'
+//    @UI.lineItem: [{ position: 250 }]
+//    @UI.identification: [{ position: 250 }]
+//    AssessedAmount;
+//
+//    @EndUserText.label: 'Tax Rate'
+//    @UI.lineItem: [{ position: 260 }]
+//    @UI.identification: [{ position: 260 }]
+//    Taxrate;
+//
+//    @EndUserText.label: 'CGST'
+//    @UI.lineItem: [{ position: 270 }]
+//    @UI.identification: [{ position: 270 }]
+//    CGSTAmount;
+//
+//    @EndUserText.label: 'SGST'
+//    @UI.lineItem: [{ position: 280 }]
+//    @UI.identification: [{ position: 280 }]
+//    SGSTAmount;
+//
+//    @EndUserText.label: 'IGST'
+//    @UI.lineItem: [{ position: 290 }]
+//    @UI.identification: [{ position: 290 }]
+//    IGSTAmount;
+//
+//    @EndUserText.label: 'Total Tax Value'
+//    @UI.lineItem: [{ position: 300 }]
+//    @UI.identification: [{ position: 300 }]
+//    TotalTaxAmount;
+//    
+//    @EndUserText.label: 'TCS'
+//    @UI.lineItem: [{ position: 310 }]
+//    @UI.identification: [{ position: 310 }]
+//    TCSamount;
+//    
+//    @EndUserText.label: 'TCS Rate'
+//    @UI.lineItem: [{ position: 320 }]
+//    @UI.identification: [{ position: 320 }]
+//    TCSrate;
+//
+//    @EndUserText.label: 'Rounding'
+//    @UI.lineItem: [{ position: 330 }]
+//    @UI.identification: [{ position: 330 }]
+//    Roundingamount;
+//
+//    @EndUserText.label: 'Total'
+//    @UI.lineItem: [{ position: 340 }]
+//    @UI.identification: [{ position: 340 }]
+//    TotalAmount;
+//
+//    @EndUserText.label: 'Sales Account'
+//    @UI.lineItem: [{ position: 350 }]
+//    @UI.identification: [{ position: 350 }]
+//    salesAccount;
+//
+//    @EndUserText.label: 'Vehicle No.'
+//    @UI.lineItem: [{ position: 360 }]
+//    @UI.identification: [{ position: 360 }]
+//    vehicleno;
+//
+//    @EndUserText.label: 'Transporter Name'
+//    @UI.lineItem: [{ position: 370 }]
+//    @UI.identification: [{ position: 370 }]
+//    Transportname;
+//
+//    @EndUserText.label: 'Chapter No / HSN No'
+//    @UI.lineItem: [{ position: 380 }]
+//    @UI.identification: [{ position: 380 }]
+//    ChapterHSNNumber;
+//    
+//    @EndUserText.label: 'ASN No'
+//    @UI.lineItem: [{ position: 381 }]
+//    @UI.identification: [{ position: 381 }]
+//    Asn_no;
+//    
+//
+//     @EndUserText.label: 'Grn No.'
+//    @UI.lineItem: [{ position: 390 }]
+//    @UI.identification: [{ position: 390 }]
+//    Grn_no;
+//
+//    @EndUserText.label: 'Grn Date'
+//    @UI.lineItem: [{ position: 400 }]
+//    @UI.identification: [{ position: 400 }]
+//    Grn_date;
+//
+//    @EndUserText.label: 'GRR Qty'
+//    @UI.lineItem: [{ position: 410 }]
+//    @UI.identification: [{ position: 410 }]
+//    Grn_Qty;
+//
+//    @EndUserText.label: 'LR No.'
+//    @UI.lineItem: [{ position: 420 }]
+//    @UI.identification: [{ position: 420 }]
+//    Lr_no;
+//
+//    @EndUserText.label: 'LR Date'
+//    @UI.lineItem: [{ position: 430 }]
+//    @UI.identification: [{ position: 430 }]
+//    Lr_date;
+//
+//    @EndUserText.label: 'Bill Pass No'
+//    @UI.lineItem: [{ position: 440 }]
+//    @UI.identification: [{ position: 440 }]
+//    billpasno;
+//
+//    @EndUserText.label: 'Bill Pass Date'
+//    @UI.lineItem: [{ position: 450 }]
+//    @UI.identification: [{ position: 450 }]
+//    billpasdate;
+//
+//    @EndUserText.label: 'Currency'
+//    @UI.lineItem: [{ position: 460 }]
+//    @UI.identification: [{ position: 460 }]
+//    Currency;
+//
+//    @EndUserText.label: 'Currency Rate'
+//    @UI.lineItem: [{ position: 470 }]
+//    @UI.identification: [{ position: 470 }]
+//    CurrencyRate;
+//
+//    @EndUserText.label: 'FC Rate'
+//    @UI.lineItem: [{ position: 480 }]
+//    @UI.identification: [{ position: 480 }]
+//    FCRate;
+//
+//    @EndUserText.label: 'FC Amount'
+//    @UI.lineItem: [{ position: 490 }]
+//    @UI.identification: [{ position: 490 }]
+//    FCAmount;
+//
+//    @EndUserText.label: 'Port Name'
+//    @UI.lineItem: [{ position: 500 }]
+//    @UI.identification: [{ position: 500 }]
+//    portname;
+//
+//    @EndUserText.label: 'Remark'
+//    @UI.lineItem: [{ position: 510 }]
+//    @UI.identification: [{ position: 510 }]
+//    Remark;
+//
+//}
+
+annotate entity ZC_SalesRegisterItem
+with
+{
+    @EndUserText.label: 'Billing Document'
+    @UI.lineItem: [{ position: 9 }]
+    BillingDocument;
+    
+    @EndUserText.label: 'Invoice Date'
+    @UI.lineItem: [{ position: 10 }]
+    Creationdate;
+
+    @EndUserText.label: 'Plant Code'
+    @UI.lineItem: [{ position: 20 }]
+    PlantCode;
+
+    @EndUserText.label: 'Distribution Channel'
+    @UI.lineItem: [{ position: 30 }]
+    Distribution_channel;
+
+    @EndUserText.label: 'Division'
+    @UI.lineItem: [{ position: 40 }]
+    Division;
+
+    @EndUserText.label: 'Document Type'
+    @UI.lineItem: [{ position: 50 }]
+    DocumentType;
+
+    @EndUserText.label: 'Sales Order No.'
+    @UI.lineItem: [{ position: 60 }]
+    SalesOrderNumber;
+
+    @EndUserText.label: 'Delivery No.'
+    @UI.lineItem: [{ position: 70 }]
+    DeliveryNumber;
+
+    @EndUserText.label: 'Generation Date'
+    @UI.lineItem: [{ position: 80 }]
+    GenerationDate;
+
+    @EndUserText.label: 'Gate Outward No.'
+    @UI.lineItem: [{ position: 90 }]
+    gateoutno;
+
+    @EndUserText.label: 'Gate Outward Date'
+    @UI.lineItem: [{ position: 100 }]
+    gateoutdate;
+
+    @EndUserText.label: 'Customer Name'
+    @UI.lineItem: [{ position: 110 }]
+    Customer_name;
+
+    @EndUserText.label: 'Group Name'
+    @UI.lineItem: [{ position: 120 }]
+    CustomerGroupCode;
+
+    @EndUserText.label: 'Vendor Code'
+    @UI.lineItem: [{ position: 130 }]
+    VendorCode;
+
+    @EndUserText.label: 'Customer Po. No.'
+    @UI.lineItem: [{ position: 140 }]
+    CustomerPONumber;
+
+    @EndUserText.label: 'GSTIN'
+    @UI.lineItem: [{ position: 150 }]
+    GSTIN;
+
+    @EndUserText.label: 'Invoice Item Number'
+    @UI.lineItem: [{ position: 160 }]
+    BillingDocumentItem;
+
+    @EndUserText.label: 'Description'
+    @UI.lineItem: [{ position: 170 }]
+    ItemDescription;
+
+    @EndUserText.label: 'Part No.'
+    @UI.lineItem: [{ position: 180 }]
+    PartNumber;
+
+    @EndUserText.label: 'Weight'
+    @UI.lineItem: [{ position: 190 }]
+    Weight;
+
+    @EndUserText.label: 'Quantity'
+    @UI.lineItem: [{ position: 200 }]
+    Quantity;
+
+    @EndUserText.label: 'Total Wt.'
+    @UI.lineItem: [{ position: 210 }]
+    TotalWeight;
+
+    @EndUserText.label: 'Rate'
+    @UI.lineItem: [{ position: 220 }]
+    BasicRate;
+
+    @EndUserText.label: 'Unit'
+    @UI.lineItem: [{ position: 230 }]
+    Unit;
+
+    @EndUserText.label: 'Rounding'
+    @UI.lineItem: [{ position: 240 }]
+    Roundingamount;
+
+    @EndUserText.label: 'Basic Amount'
+    @UI.lineItem: [{ position: 250 }]
+    BasicAmount;
+
+    @EndUserText.label: 'Asse. Amount'
+    @UI.lineItem: [{ position: 260 }]
+    AssessedAmount;
+
+    @EndUserText.label: 'Tax Rate'
+    @UI.lineItem: [{ position: 270 }]
+    Taxrate;
+
+    @EndUserText.label: 'CGST'
+    @UI.lineItem: [{ position: 280 }]
+    CGSTAmount;
+
+    @EndUserText.label: 'SGST'
+    @UI.lineItem: [{ position: 290 }]
+    SGSTAmount;
+
+    @EndUserText.label: 'IGST'
+    @UI.lineItem: [{ position: 300 }]
+    IGSTAmount;
+
+    @EndUserText.label: 'TCS'
+    @UI.lineItem: [{ position: 310 }]
+    TCSamount;
+
+    @EndUserText.label: 'TCS Rate'
+    @UI.lineItem: [{ position: 320 }]
+    TCSrate;
+
+    @EndUserText.label: 'Total Tax Value'
+    @UI.lineItem: [{ position: 330 }]
+    TotalTaxAmount;
+
+    @EndUserText.label: 'Total'
+    @UI.lineItem: [{ position: 340 }]
+    TotalAmount;
+
+    @EndUserText.label: 'Sales Account'
+    @UI.lineItem: [{ position: 350 }]
+    salesAccount;
+
+    @EndUserText.label: 'Vehicle No.'
+    @UI.lineItem: [{ position: 360 }]
+    vehicleno;
+
+    @EndUserText.label: 'Transporter Name'
+    @UI.lineItem: [{ position: 370 }]
+    Transportname;
+
+    @EndUserText.label: 'Chapter No / HSN No'
+    @UI.lineItem: [{ position: 380 }]
+    ChapterHSNNumber;
+
+    @EndUserText.label: 'ASN No'
+    @UI.lineItem: [{ position: 390 }]
+    Asn_no;
+
+    @EndUserText.label: 'Grn No.'
+    @UI.lineItem: [{ position: 400 }]
+    Grn_no;
+
+    @EndUserText.label: 'Grn Date'
+    @UI.lineItem: [{ position: 410 }]
+    Grn_date;
+
+    @EndUserText.label: 'GRR Qty'
+    @UI.lineItem: [{ position: 420 }]
+    Grn_Qty;
+
+    @EndUserText.label: 'LR No.'
+    @UI.lineItem: [{ position: 430 }]
+    Lr_no;
+
+    @EndUserText.label: 'LR Date'
+    @UI.lineItem: [{ position: 440 }]
+    Lr_date;
+
+    @EndUserText.label: 'Bill Pass No.'
+    @UI.lineItem: [{ position: 450 }]
+    billpasno;
+
+    @EndUserText.label: 'Bill Pass Date'
+    @UI.lineItem: [{ position: 460 }]
+    billpasdate;
+
+    @EndUserText.label: 'Currency'
+    @UI.lineItem: [{ position: 470 }]
+    Currency;
+
+    @EndUserText.label: 'Currency Rate'
+    @UI.lineItem: [{ position: 480 }]
+    CurrencyRate;
+
+    @EndUserText.label: 'FC Rate'
+    @UI.lineItem: [{ position: 490 }]
+    FCRate;
+
+    @EndUserText.label: 'FC Amount'
+    @UI.lineItem: [{ position: 500 }]
+    FCAmount;
+
+    @EndUserText.label: 'Port Name'
+    @UI.lineItem: [{ position: 510 }]
+    portname;
+
+    @EndUserText.label: 'Remark'
+    @UI.lineItem: [{ position: 520 }]
+    Remark;
+};

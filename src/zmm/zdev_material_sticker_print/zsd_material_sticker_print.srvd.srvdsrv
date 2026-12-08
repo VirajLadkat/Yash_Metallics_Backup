@@ -1,0 +1,4 @@
+@EndUserText.label: 'Material Sticker Print Service Definition'
+define service ZSD_MATERIAL_STICKER_PRINT {
+  expose ZI_MATERIALDATA;
+}

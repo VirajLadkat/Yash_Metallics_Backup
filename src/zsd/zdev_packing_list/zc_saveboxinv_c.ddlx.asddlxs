@@ -1,0 +1,223 @@
+@Metadata.layer: #CORE
+@UI.headerInfo.title.type: #STANDARD
+@UI.headerInfo.title.value: 'UUID'
+@UI.headerInfo.description.type: #STANDARD
+@UI.headerInfo.description.value: 'UUID'
+annotate view ZC_SAVEBOXINV_C with
+{
+  @UI.facet: [ {
+    label: 'General Information', 
+    id: 'GeneralInfo', 
+    purpose: #STANDARD, 
+    position: 10 , 
+    type: #IDENTIFICATION_REFERENCE
+  } ]
+  @EndUserText.label: 'UUID'
+  @UI.identification: [ {
+    position: 10 , 
+    label: 'UUID'
+  } ]
+  @UI.lineItem: [ {
+    position: 10 , 
+    label: 'UUID'
+  } ]
+  @UI.selectionField: [ {
+    position: 10 
+  } ]
+  UUID;
+  
+  @EndUserText.label: 'Cuuid'
+  @UI.identification: [ {
+    position: 20 , 
+    label: 'Cuuid'
+  } ]
+  @UI.lineItem: [ {
+    position: 20 , 
+    label: 'Cuuid'
+  } ]
+  @UI.selectionField: [ {
+    position: 20 
+  } ]
+  Cuuid;
+  
+  @EndUserText.label: 'Dates'
+  @UI.identification: [ {
+    position: 30 , 
+    label: 'Dates'
+  } ]
+  @UI.lineItem: [ {
+    position: 30 , 
+    label: 'Dates'
+  } ]
+  @UI.selectionField: [ {
+    position: 30 
+  } ]
+  Dates;
+  
+  @EndUserText.label: 'CustomerName'
+  @UI.identification: [ {
+    position: 40 , 
+    label: 'CustomerName'
+  } ]
+  @UI.lineItem: [ {
+    position: 40 , 
+    label: 'CustomerName'
+  } ]
+  @UI.selectionField: [ {
+    position: 40 
+  } ]
+  CustomerName;
+  
+  @UI.identification: [ {
+    position: 50 
+  } ]
+  @UI.lineItem: [ {
+    position: 50 
+  } ]
+  @UI.selectionField: [ {
+    position: 50 
+  } ]
+  BoxName;
+  
+  @EndUserText.label: 'BoxSerialno'
+  @UI.identification: [ {
+    position: 60 , 
+    label: 'BoxSerialno'
+  } ]
+  @UI.lineItem: [ {
+    position: 60 , 
+    label: 'BoxSerialno'
+  } ]
+  @UI.selectionField: [ {
+    position: 60 
+  } ]
+  BoxSerialno;
+  
+  @EndUserText.label: 'BoxQuantity'
+  @UI.identification: [ {
+    position: 70 , 
+    label: 'BoxQuantity'
+  } ]
+  @UI.lineItem: [ {
+    position: 70 , 
+    label: 'BoxQuantity'
+  } ]
+  @UI.selectionField: [ {
+    position: 70 
+  } ]
+  BoxQuantity;
+  
+  @EndUserText.label: 'ItemWeight'
+  @UI.identification: [ {
+    position: 80 , 
+    label: 'ItemWeight'
+  } ]
+  @UI.lineItem: [ {
+    position: 80 , 
+    label: 'ItemWeight'
+  } ]
+  @UI.selectionField: [ {
+    position: 80 
+  } ]
+  ItemWeight;
+  
+  @EndUserText.label: 'BoxWeight'
+  @UI.identification: [ {
+    position: 90 , 
+    label: 'BoxWeight'
+  } ]
+  @UI.lineItem: [ {
+    position: 90 , 
+    label: 'BoxWeight'
+  } ]
+  @UI.selectionField: [ {
+    position: 90 
+  } ]
+  BoxWeight;
+  
+  @EndUserText.label: 'PackingNo'
+  @UI.identification: [ {
+    position: 100 , 
+    label: 'PackingNo'
+  } ]
+  @UI.lineItem: [ {
+    position: 100 , 
+    label: 'PackingNo'
+  } ]
+  @UI.selectionField: [ {
+    position: 100 
+  } ]
+  PackingNo;
+  
+  @EndUserText.label: 'NetWeight'
+  @UI.identification: [ {
+    position: 110 , 
+    label: 'NetWeight'
+  } ]
+  @UI.lineItem: [ {
+    position: 110 , 
+    label: 'NetWeight'
+  } ]
+  @UI.selectionField: [ {
+    position: 110 
+  } ]
+  NetWeight;
+  
+  @EndUserText.label: 'GrossWeight'
+  @UI.identification: [ {
+    position: 120 , 
+    label: 'GrossWeight'
+  } ]
+  @UI.lineItem: [ {
+    position: 120 , 
+    label: 'GrossWeight'
+  } ]
+  @UI.selectionField: [ {
+    position: 120 
+  } ]
+  GrossWeight;
+  
+  @UI.identification: [ {
+    position: 130 
+  } ]
+  @UI.lineItem: [ {
+    position: 130 
+  } ]
+  @UI.selectionField: [ {
+    position: 130 
+  } ]
+  Createdat;
+  
+  @UI.identification: [ {
+    position: 140 
+  } ]
+  @UI.lineItem: [ {
+    position: 140 
+  } ]
+  @UI.selectionField: [ {
+    position: 140 
+  } ]
+  Createdby;
+  
+  @UI.identification: [ {
+    position: 150 
+  } ]
+  @UI.lineItem: [ {
+    position: 150 
+  } ]
+  @UI.selectionField: [ {
+    position: 150 
+  } ]
+  Lastchangedby;
+  
+  @UI.identification: [ {
+    position: 160 
+  } ]
+  @UI.lineItem: [ {
+    position: 160 
+  } ]
+  @UI.selectionField: [ {
+    position: 160 
+  } ]
+  Lastchangedat;
+}

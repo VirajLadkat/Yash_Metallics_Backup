@@ -1,0 +1,6 @@
+@EndUserText.label: 'ZC_DISPMEMO_PRC'
+@MappingRole: true
+define role ZC_DISPMEMO_PRC {
+  grant select on ZC_DISPMEMO_PRC
+  where INHERITING CONDITIONS FROM ENTITY ZR_DISPMEMO_PRC REPLACING { ROOT WITH _BaseEntity };
+}

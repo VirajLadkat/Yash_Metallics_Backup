@@ -1,0 +1,35 @@
+{
+  "formatVersion": "2",
+  "header": {
+    "description": "HEAT COMPONENT CBO",
+    "originalLanguage": "en",
+    "abapLanguageVersion": "cloudDevelopment"
+  },
+  "generalInformation": {
+    "appType": "ui5",
+    "catalogId": "SAP_TC_UI5_REPO_UIAD",
+    "targetMappingTitle": "Heat Component"
+  },
+  "ui5AppDetails": {
+    "appId": "zheatcomponentcbo"
+  },
+  "navigation": {
+    "targetMappingId": "UI5R_99D8E6B25A9DD0E3FCA4E10850BFA27F831187EC_TM",
+    "semanticObject": "zheat_component",
+    "action": "CBO",
+    "desktop": true,
+    "tablet": true,
+    "phone": true
+  },
+  "tiles": [
+    {
+      "id": "UI5R_99D8E6B25A9DD0E3FCA4E10850BFA27F831187EC_AL",
+      "tileType": "static",
+      "isDefault": true,
+      "standard": {
+        "title": "Heat Component",
+        "subtitle": "CBO"
+      }
+    }
+  ]
+}

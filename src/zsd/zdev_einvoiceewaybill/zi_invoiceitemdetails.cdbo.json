@@ -1,0 +1,74 @@
+{
+  "formatVersion": "1",
+  "header": {
+    "description": "Invoice Item Details",
+    "originalLanguage": "en",
+    "abapLanguageVersion": "cloudDevelopment"
+  },
+  "generalInformation": {
+    "objectType": "DDLS",
+    "objectName": "ZI_INVOICEITEMDETAILS"
+  },
+  "fields": [
+    {
+      "name": "BILLINGDOCUMENT",
+      "nature": "general"
+    },
+    {
+      "name": "BILLINGDOCUMENTITEM",
+      "nature": "general"
+    },
+    {
+      "name": "PRODUCT",
+      "nature": "general"
+    },
+    {
+      "name": "PRODUCTDESCRIPTION",
+      "nature": "general"
+    },
+    {
+      "name": "HSNCODE",
+      "nature": "general"
+    },
+    {
+      "name": "BILLINGQUANTITY",
+      "nature": "general"
+    },
+    {
+      "name": "BILLINGQUANTITYUNIT",
+      "nature": "general"
+    },
+    {
+      "name": "TRANSACTIONCURRENCY",
+      "nature": "general"
+    },
+    {
+      "name": "UNITPRICE",
+      "nature": "general"
+    },
+    {
+      "name": "ASSESIBLEAMOUNT",
+      "nature": "general"
+    },
+    {
+      "name": "CGSTAMOUNT",
+      "nature": "general"
+    },
+    {
+      "name": "SGSTAMOUNT",
+      "nature": "general"
+    },
+    {
+      "name": "IGSTAMOUNT",
+      "nature": "general"
+    },
+    {
+      "name": "TOTALINVOICEAMOUNT",
+      "nature": "general"
+    },
+    {
+      "name": "TOTALGSTRATE",
+      "nature": "general"
+    }
+  ]
+}

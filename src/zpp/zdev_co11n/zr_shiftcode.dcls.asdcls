@@ -1,0 +1,6 @@
+@EndUserText.label: 'ZR_SHIFTCODE'
+@MappingRole: true
+define role ZR_SHIFTCODE {
+  grant select on ZR_SHIFTCODE
+  where TRUE;
+}

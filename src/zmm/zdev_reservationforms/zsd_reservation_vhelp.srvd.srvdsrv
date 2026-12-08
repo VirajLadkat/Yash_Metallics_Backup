@@ -1,0 +1,4 @@
+@EndUserText.label: 'Service Definiton for Reservation Number VH'
+define service Zsd_reservation_vhelp {
+  expose ZPC_MATERIALWISE_FORM;
+}
